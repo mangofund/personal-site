@@ -52,20 +52,24 @@ onUnmounted(() => { if (hcStop) hcStop() })
 <!-- LATEST-START:以下由 scripts/gen-seo.mjs 构建时自动生成,勿手工改 -->
     <div class="home-head">
       <h1>最新文章</h1>
-      <nav class="home-topics" aria-label="文章栏目"><a class="home-topic" href="/archive?category=AI">AI<span>71</span></a><a class="home-topic" href="/investment/">投资<span>28</span></a><a class="home-topic" href="/thinking/">思考<span>7</span></a><a class="home-topic is-all" href="/archive">全部 107 篇 →</a></nav>
+      <nav class="home-topics" aria-label="文章栏目"><a class="home-topic" href="/archive?category=AI">AI<span>71</span></a><a class="home-topic" href="/investment/">投资<span>29</span></a><a class="home-topic" href="/thinking/">思考<span>7</span></a><a class="home-topic is-all" href="/archive">全部 108 篇 →</a></nav>
     </div>
     <div class="article-list latest-grid">
     <div class="home-carousel" data-carousel>
       <div class="hc-stage">
-        <a class="hc-slide is-active" href="/investment/deposit-50-trillion"><img class="hc-img" src="/images/2026-11-29-deposit-50-trillion-cover-photo.jpg" alt="50 万亿存款到期，九成留在了银行？" loading="eager" fetchpriority="high" decoding="async" /></a>
+        <a class="hc-slide is-active" href="/investment/lab-monkey-260k"><img class="hc-img" src="/images/lab-monkey-260k/cover.jpg" alt="实验猴一只报价26万元" loading="eager" fetchpriority="high" decoding="async" /></a>
+        <a class="hc-slide" href="/investment/deposit-50-trillion"><img class="hc-img" src="/images/2026-11-29-deposit-50-trillion-cover-photo.jpg" alt="50 万亿存款到期，九成留在了银行？" loading="lazy" decoding="async" /></a>
         <a class="hc-slide" href="/investment/chinext-rally-1161"><img class="hc-img" src="/images/2026-11-28-chinext-rally-cover-photo.jpg" alt="创业板一天涨11.61%，年内还跌23.7%" loading="lazy" decoding="async" /></a>
-        <a class="hc-slide" href="/ai/trends/gpt6-quantum-gravity"><img class="hc-img" src="/images/2026-11-27-gpt6-quantum-gravity-cover-shi-tu.jpg" alt="斯坦福学者用GPT-6花了4亿token探路量子引力" loading="lazy" decoding="async" /></a>
         <button class="hc-arrow hc-prev" type="button" aria-label="上一篇">‹</button>
         <button class="hc-arrow hc-next" type="button" aria-label="下一篇">›</button>
         <div class="hc-dots"><button class="hc-dot is-active" type="button" aria-label="第 1 篇"></button><button class="hc-dot" type="button" aria-label="第 2 篇"></button><button class="hc-dot" type="button" aria-label="第 3 篇"></button></div>
       </div>
       <div class="hc-panels">
-        <a class="hc-panel is-active" href="/investment/deposit-50-trillion">
+        <a class="hc-panel is-active" href="/investment/lab-monkey-260k">
+          <span class="article-card-meta"><span class="article-card-cat">投资</span><time datetime="2026-11-29">2026.11.29</time></span>
+          <strong>实验猴一只报价26万元</strong><small>一只食蟹猴报价 26 万元，58 只就是 1508 万。价格一年半翻了近三倍，背后是母猴老龄化、供应断档与创新药订单回暖。</small>
+        </a>
+        <a class="hc-panel" href="/investment/deposit-50-trillion">
           <span class="article-card-meta"><span class="article-card-cat">投资</span><time datetime="2026-11-29">2026.11.29</time></span>
           <strong>50 万亿存款到期，九成留在了银行？</strong><small>2026 年约 50 万亿定期存款到期，约九成留在银行体系。但三家机构口径不同，温彬的 90%–95% 只算前三季度居民资金。本文拆解“九成”到底怎么算、流出的钱去了哪。</small>
         </a>
@@ -73,19 +77,15 @@ onUnmounted(() => { if (hcStop) hcStop() })
           <span class="article-card-meta"><span class="article-card-cat">投资</span><time datetime="2026-11-28">2026.11.28</time></span>
           <strong>创业板一天涨11.61%，年内还跌23.7%</strong><small>11 月 27 日，创业板单日暴涨 11.61%，但年内仍跌 23.7%。午间国常会首次同时点名国家队与中央汇金的类平准基金，把一场超跌反弹点成了全市场井喷。本文拆解这次表述新在哪、类平准基金怎么运转，以及“抄底力度已超 924”这个说法到底站不站得住脚。</small>
         </a>
-        <a class="hc-panel" href="/ai/trends/gpt6-quantum-gravity">
-          <span class="article-card-meta"><span class="article-card-cat">AI</span><time datetime="2026-11-27">2026.11.27</time></span>
-          <strong>斯坦福学者用GPT-6花了4亿token探路量子引力</strong><small>斯坦福学者 Chandrasekaran 用 GPT-6 Astra 烧掉 4 亿 token，交出一份 83 页的量子引力候选方案。账其实不贵，框架也不是大一统——它离真正的检验还隔着三道墙。</small>
-        </a>
       </div>
     </div>
+      <a class="article-card" href="/ai/trends/gpt6-quantum-gravity">
+        <img class="article-card-thumb" src="/images/2026-11-27-gpt6-quantum-gravity-cover-shi-tu.jpg" alt="斯坦福学者用GPT-6花了4亿token探路量子引力" loading="lazy" decoding="async" />
+        <div class="article-card-body"><span class="article-card-meta"><span class="article-card-cat">AI</span><time datetime="2026-11-27">2026.11.27</time></span><strong>斯坦福学者用GPT-6花了4亿token探路量子引力</strong></div>
+      </a>
       <a class="article-card" href="/investment/spacex-two-shares-trump-account">
         <img class="article-card-thumb" src="/images/spacex-two-shares-trump-account/cover.jpg" alt="马斯克送孩子的两股SpaceX股票，到底值多少钱" loading="lazy" decoding="async" />
         <div class="article-card-body"><span class="article-card-meta"><span class="article-card-cat">投资</span><time datetime="2026-11-27">2026.11.27</time></span><strong>马斯克送孩子的两股SpaceX股票，到底值多少钱</strong></div>
-      </a>
-      <a class="article-card" href="/investment/trump-shenzhen-tariffs">
-        <img class="article-card-thumb" src="/images/trump-tariffs/cover.jpg" alt="特朗普刚夸完深圳，转身就想对华加20%关税？" loading="lazy" decoding="async" />
-        <div class="article-card-body"><span class="article-card-meta"><span class="article-card-cat">投资</span><time datetime="2026-11-26">2026.11.26</time></span><strong>特朗普刚夸完深圳，转身就想对华加20%关税？</strong></div>
       </a>
       <a class="article-card" href="/ai/trends/claude-search-surge">
         <img class="article-card-thumb" src="/images/claude-search-surge/fig01_gt_compare.png" alt="Claude 搜索热度是 OpenAI 的 13 倍？开发者为什么都在用 Claude" loading="lazy" decoding="async" />
@@ -97,12 +97,12 @@ onUnmounted(() => { if (hcStop) hcStop() })
       </a>
     </div>
     <ul class="latest-rows">
+      <li><a href="/investment/trump-shenzhen-tariffs"><span class="latest-row-head"><span class="latest-row-title">特朗普刚夸完深圳，转身就想对华加20%关税？</span><span class="latest-row-date">· <time datetime="2026-11-26">2026.11.26</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/trump-tariffs/cover.jpg" alt="特朗普刚夸完深圳，转身就想对华加20%关税？" loading="lazy" decoding="async" /><span class="latest-row-desc">特朗普刚夸完深圳干净无瑕，六天后 USTR 就对华提出最高 20% 的关税方案。20% 从哪来、手机和餐盘为什么待遇不同、40% 又在什么情况下才会用？</span></span></a></li>
       <li><a href="/investment/liang-wenfeng-deepseek-valuation"><span class="latest-row-head"><span class="latest-row-title">梁文锋身价飙升到550亿美元，持股变少但钱变多了</span><span class="latest-row-date">· <time datetime="2026-11-26">2026.11.26</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/liang-wenfeng/cover.jpg" alt="梁文锋身价飙升到550亿美元，持股变少但钱变多了" loading="lazy" decoding="async" /><span class="latest-row-desc">梁文锋持股从 81.65% 降到 67.4%，身家却从 360 亿美元涨到 550 亿美元。涨的不是他收到的钱，是投资人重新给 DeepSeek 定的价。</span></span></a></li>
       <li><a href="/investment/spacex-starmind"><span class="latest-row-head"><span class="latest-row-title">SpaceX获批部署百万颗卫星，什么样的AI生意值得搬上太空?</span><span class="latest-row-date">· <time datetime="2026-11-26">2026.11.26</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/2026-11-26-spacex-starmind-cover-photo.jpg" alt="SpaceX获批部署百万颗卫星，什么样的AI生意值得搬上太空?" loading="lazy" decoding="async" /><span class="latest-row-desc">FCC 附条件批准 SpaceX 部署最多 100 万颗计算卫星 Starmind，美国历史上首个太空数据中心星座授权。本文从第一颗卫星的生意算起：谁愿意付钱，把一道原本可以在地面算的题送上天？</span></span></a></li>
       <li><a href="/ai/trends/tesla-fsd-duan-yongping"><span class="latest-row-head"><span class="latest-row-title">特斯拉FSD年度最好的免费代言：段永平雇了一个月薪99美元没驾照的“司机”</span><span class="latest-row-date">· <time datetime="2026-11-26">2026.11.26</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/tesla-fsd-duan/cover.jpg" alt="特斯拉FSD年度最好的免费代言：段永平雇了一个月薪99美元没驾照的“司机”" loading="lazy" decoding="async" /><span class="latest-row-desc">段永平在雪球上说，自己的司机没驾照，一个月 99 美元。FSD 从新鲜感变成日常习惯，再变成租车时的必要条件——特斯拉卖的可能是一份数字劳动力。</span></span></a></li>
       <li><a href="/thinking/life/dan-koe-deep-work-routine"><span class="latest-row-head"><span class="latest-row-title">Dan Koe：改变我人生的深度工作法（每天早上 1 小时）</span><span class="latest-row-date">· <time datetime="2026-11-26">2026.11.26</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/dan-koe-deep-work/cover.jpg" alt="Dan Koe：改变我人生的深度工作法（每天早上 1 小时）" loading="lazy" decoding="async" /><span class="latest-row-desc">Dan Koe：如果你能花 8 小时帮别人实现梦想，就能花 1 小时实现自己的梦想。每天早上 1 小时深度工作，365 小时改变人生。全文翻译，附版权说明。</span></span></a></li>
       <li><a href="/investment/asset-allocation/fu-peng-market-crash"><span class="latest-row-head"><span class="latest-row-title">《付鹏深度访谈》完整解读版</span><span class="latest-row-date">· <time datetime="2026-11-26">2026.11.26</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/fu-peng-v2-cover.jpg" alt="《付鹏深度访谈》完整解读版" loading="lazy" decoding="async" /><span class="latest-row-desc">为什么每次市场崩盘，大多数人都跑不掉？付鹏在《不会就问》完整访谈中，从 2015 年提前撤出、杠杆链条、AI 产业周期，一路拆解到财富积累的底层规律。</span></span></a></li>
-      <li><a href="/investment/openai-125t-valuation"><span class="latest-row-head"><span class="latest-row-title">OpenAI估值低了1500亿美元，谁拿回了定价权？</span><span class="latest-row-date">· <time datetime="2026-11-25">2026.11.25</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/2026-11-25-openai-125t-valuation-cover-photo.jpg" alt="OpenAI估值低了1500亿美元，谁拿回了定价权？" loading="lazy" decoding="async" /><span class="latest-row-desc">OpenAI一个季度做了100亿美元收入，经调整经营亏损却达到109亿美元，而新投资人愿意给它的投前估值，仍有1.25万亿美元。本文从这组反差出发，拆解定价权、收入结构与五年业绩兑现。</span></span></a></li>
     </ul>
     <!-- LATEST-END -->
   </section>
