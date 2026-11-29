@@ -1108,6 +1108,12 @@
 /investment/crypto/
   Cache-Control: public, max-age=0, must-revalidate
 
+/investment/deposit-50-trillion
+  Cache-Control: public, max-age=0, must-revalidate
+
+/investment/deposit-50-trillion/
+  Cache-Control: public, max-age=0, must-revalidate
+
 /investment/hk-stocks
   Cache-Control: public, max-age=0, must-revalidate
 
