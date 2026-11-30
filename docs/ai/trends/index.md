@@ -10,6 +10,7 @@ updated: 2026-11-25
 
 ## 文章列表
 
+- [Uber 每月如何评估 100 万次 Agent Skill 调用](/ai/trends/uber-agent-skills-evals) · 2026.11.30
 - [苹果折叠屏直播时裂开漏液，15999元的首代产品为什么这么脆？](/ai/trends/iphone-duo-screen-crack) · 2026.11.30
 - [斯坦福学者用GPT-6花了4亿token探路量子引力](/ai/trends/gpt6-quantum-gravity) · 2026.11.27
 - [特斯拉FSD年度最好的免费代言：段永平雇了一个月薪99美元没驾照的“司机”](/ai/trends/tesla-fsd-duan-yongping) · 2026.11.26

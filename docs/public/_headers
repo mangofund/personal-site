@@ -523,6 +523,12 @@
 /ai/trends/trump-huang-return/
   Cache-Control: public, max-age=0, must-revalidate
 
+/ai/trends/uber-agent-skills-evals
+  Cache-Control: public, max-age=0, must-revalidate
+
+/ai/trends/uber-agent-skills-evals/
+  Cache-Control: public, max-age=0, must-revalidate
+
 /ai/trends/us-market-crash-retail
   Cache-Control: public, max-age=0, must-revalidate
 
