@@ -1,9 +1,24 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-30T15:00:18.662031Z",
+  "generatedAt": "2026-11-30T18:01:25.563225Z",
   "source": "mei-ri-tui-song",
-  "count": 179,
+  "count": 180,
   "items": [
+    {
+      "key": "alerts|AVGO|2026-12-01",
+      "id": 180,
+      "category": "alerts",
+      "slot": "AVGO",
+      "pushDate": "2026-12-01",
+      "title": "异动提醒 · 博通（AVGO）",
+      "summary": "AVGO +5.07%",
+      "body": "博通（AVGO）今天涨了 5.07%，现价 328.17 美元。\n\n上个交易日收盘 312.34 美元，今天开盘 323.03 美元，盘中最高 328.75 美元。\n\n这波不是博通一家在涨，美光涨 7.67%，Nebius 涨 9.14%，半导体板块今天整体在反弹。\n\n博通过去 5 个交易日还跌了 5.33%，今天这根阳线，是把前几天的跌幅收回来一部分。\n\n下个财报在 12 月 9 日前后，今天的新闻里没看到博通单独的消息。",
+      "metrics": null,
+      "status": "ok",
+      "statusNote": null,
+      "fetchedAt": "2026-11-30T17:40:37.556Z",
+      "isPinned": false
+    },
     {
       "key": "alerts|MU|2026-11-30",
       "id": 179,
