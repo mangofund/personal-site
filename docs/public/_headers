@@ -253,6 +253,12 @@
 /ai/trends/ai-short-drama-chouhu/
   Cache-Control: public, max-age=0, must-revalidate
 
+/ai/trends/ai-steals-google-ecommerce-business
+  Cache-Control: public, max-age=0, must-revalidate
+
+/ai/trends/ai-steals-google-ecommerce-business/
+  Cache-Control: public, max-age=0, must-revalidate
+
 /ai/trends/anthropic-amd-cuda-moat
   Cache-Control: public, max-age=0, must-revalidate
 
