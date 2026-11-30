@@ -223,6 +223,12 @@
 /ai/products/
   Cache-Control: public, max-age=0, must-revalidate
 
+/ai/trends/addy-osmani-critical-thinking
+  Cache-Control: public, max-age=0, must-revalidate
+
+/ai/trends/addy-osmani-critical-thinking/
+  Cache-Control: public, max-age=0, must-revalidate
+
 /ai/trends/ai-datacenter-diesel-generator
   Cache-Control: public, max-age=0, must-revalidate
 

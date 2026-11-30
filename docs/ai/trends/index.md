@@ -10,6 +10,7 @@ updated: 2026-11-25
 
 ## 文章列表
 
+- [Agent 干的活越多，批判性思维越不能丢](/ai/trends/addy-osmani-critical-thinking) · 2026.11.30
 - [AI正在抢走谷歌和电商平台的生意](/ai/trends/ai-steals-google-ecommerce-business) · 2026.11.30
 - [Cybertruck销量近乎腰斩后，特斯拉又涨价了](/ai/trends/cybertruck-sales-halved-price-hike) · 2026.11.30
 - [Uber 每月如何评估 100 万次 Agent Skill 调用](/ai/trends/uber-agent-skills-evals) · 2026.11.30
