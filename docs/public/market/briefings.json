@@ -1,9 +1,39 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-30T08:00:25.375878Z",
+  "generatedAt": "2026-11-30T15:00:18.662031Z",
   "source": "mei-ri-tui-song",
-  "count": 177,
+  "count": 179,
   "items": [
+    {
+      "key": "alerts|MU|2026-11-30",
+      "id": 179,
+      "category": "alerts",
+      "slot": "MU",
+      "pushDate": "2026-11-30",
+      "title": "异动提醒 · 美光（MU）",
+      "summary": "MU +6.68%",
+      "body": "美光（MU）现价 690.16 美元，单日 +6.68%。\n上一交易日收盘 646.95 美元，今天开盘 674.75 美元，盘中最高 691.10 美元。\n存储涨价行情没停。周五刚涨 7.6%，今天继续冲。\nSK 海力士也涨了 6%，分析师说 AI 明年可能吃掉三分之一 DRAM 产能。",
+      "metrics": null,
+      "status": "ok",
+      "statusNote": null,
+      "fetchedAt": "2026-11-30T14:41:31.777Z",
+      "isPinned": false
+    },
+    {
+      "key": "alerts|NBIS|2026-11-30",
+      "id": 178,
+      "category": "alerts",
+      "slot": "NBIS",
+      "pushDate": "2026-11-30",
+      "title": "异动提醒 · Nebius（NBIS）",
+      "summary": "NBIS +5.11%",
+      "body": "Nebius（NBIS）现价 94.04 美元，单日 +5.11%。\n上一交易日收盘 89.46 美元，今天开盘 89.53 美元，盘中最高 94.17 美元。\nAI 板块整体反弹，Neocloud 板块跟涨，黄仁勋复职后这类 AI 基建股回暖。",
+      "metrics": null,
+      "status": "ok",
+      "statusNote": null,
+      "fetchedAt": "2026-11-30T14:41:31.704Z",
+      "isPinned": false
+    },
     {
       "key": "gold|close|2026-11-30",
       "id": 177,
