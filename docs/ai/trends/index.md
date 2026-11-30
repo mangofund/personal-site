@@ -10,6 +10,7 @@ updated: 2026-11-25
 
 ## 文章列表
 
+- [Cybertruck销量近乎腰斩后，特斯拉又涨价了](/ai/trends/cybertruck-sales-halved-price-hike) · 2026.11.30
 - [Uber 每月如何评估 100 万次 Agent Skill 调用](/ai/trends/uber-agent-skills-evals) · 2026.11.30
 - [苹果折叠屏直播时裂开漏液，15999元的首代产品为什么这么脆？](/ai/trends/iphone-duo-screen-crack) · 2026.11.30
 - [斯坦福学者用GPT-6花了4亿token探路量子引力](/ai/trends/gpt6-quantum-gravity) · 2026.11.27
