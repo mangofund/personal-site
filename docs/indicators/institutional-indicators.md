@@ -1,5 +1,5 @@
 ---
-title: 机构指标清单
+title: 机构指标
 description: 53 个机构投资者与对冲基金跟踪的指标：情绪、广度、波动、信用、流动性、仓位、宏观、估值、金融条件与黄金，每项写清信号含义、买卖触发线、免费来源与最新读数。读数为 2026-12-01 调研时点值，非实时。
 tags: [指标, 机构投资者, 对冲基金, VIX, 恐贪指数, 信用利差, 美联储]
 aside: false
@@ -8,7 +8,7 @@ pageClass: unnoticed-page
 updated: '2026-12-01'
 ---
 
-# 机构指标清单
+# 机构指标
 
 <InstitutionalIndicatorsBoard />
 

@@ -37,4 +37,4 @@ updated: '2026-11-25'
 
 ## 相关工具
 
-机构投资者看市场的另一套指标：[机构指标清单](/indicators/institutional-indicators)，53 个机构与对冲基金跟踪的指标，每项写清信号含义、买卖触发线与最新读数。
+机构投资者看市场的另一套指标：[机构指标](/indicators/institutional-indicators)，53 个机构与对冲基金跟踪的指标，每项写清信号含义、买卖触发线与最新读数。

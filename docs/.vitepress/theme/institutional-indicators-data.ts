@@ -1,4 +1,4 @@
-// 机构指标清单：53 个指标（核实于 2026-12-01）
+// 机构指标：53 个指标（核实于 2026-12-01）
 // 数据来源：~/workspace/research_notes/institutional-indicators-buy-sell-20261201-0954/report.md
 // 逐项照搬报告；报告未给当前读数的项 reading 为 null，不编数。
 // 读数均为 2026-12-01 调研时点值，非实时。
