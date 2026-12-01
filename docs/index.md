@@ -52,20 +52,24 @@ onUnmounted(() => { if (hcStop) hcStop() })
 <!-- LATEST-START:以下由 scripts/gen-seo.mjs 构建时自动生成,勿手工改 -->
     <div class="home-head">
       <h1>最新文章</h1>
-      <nav class="home-topics" aria-label="文章栏目"><a class="home-topic" href="/archive?category=AI">AI<span>80</span></a><a class="home-topic" href="/investment/">投资<span>30</span></a><a class="home-topic" href="/thinking/">思考<span>7</span></a><a class="home-topic is-all" href="/archive">全部 119 篇 →</a></nav>
+      <nav class="home-topics" aria-label="文章栏目"><a class="home-topic" href="/archive?category=AI">AI<span>81</span></a><a class="home-topic" href="/investment/">投资<span>30</span></a><a class="home-topic" href="/thinking/">思考<span>7</span></a><a class="home-topic is-all" href="/archive">全部 120 篇 →</a></nav>
     </div>
     <div class="article-list latest-grid">
     <div class="home-carousel" data-carousel>
       <div class="hc-stage">
-        <a class="hc-slide is-active" href="/radar/issues/2026-W49"><div class="hc-img article-card-placeholder"></div></a>
+        <a class="hc-slide is-active" href="/ai/trends/anthropic-lattice-bitcoin"><img class="hc-img" src="/images/anthropic-lattice-bitcoin/cover.jpg" alt="Anthropic发布了格密码的论文，可以破解加密货币吗？" loading="eager" fetchpriority="high" decoding="async" /></a>
+        <a class="hc-slide" href="/radar/issues/2026-W49"><div class="hc-img article-card-placeholder"></div></a>
         <a class="hc-slide" href="/ai/trends/chatgpt-4th-anniversary"><img class="hc-img" src="/images/2026-12-01-chatgpt-4th-anniversary-cover-photo-16x9.jpg" alt="ChatGPT四周年：AI已经改变了世界，AGI还要等多久？" loading="lazy" decoding="async" /></a>
-        <a class="hc-slide" href="/ai/trends/anthropic-lattice-crypto"><img class="hc-img" src="/images/2026-12-01-anthropic-lattice-crypto-cover-photo-16x9.jpg" alt="Anthropic发现格密码新算法，现有加密安全吗？" loading="lazy" decoding="async" /></a>
         <button class="hc-arrow hc-prev" type="button" aria-label="上一篇">‹</button>
         <button class="hc-arrow hc-next" type="button" aria-label="下一篇">›</button>
         <div class="hc-dots"><button class="hc-dot is-active" type="button" aria-label="第 1 篇"></button><button class="hc-dot" type="button" aria-label="第 2 篇"></button><button class="hc-dot" type="button" aria-label="第 3 篇"></button></div>
       </div>
       <div class="hc-panels">
-        <a class="hc-panel is-active" href="/radar/issues/2026-W49">
+        <a class="hc-panel is-active" href="/ai/trends/anthropic-lattice-bitcoin">
+          <span class="article-card-meta"><span class="article-card-cat">AI</span><time datetime="2026-12-01">2026.12.01</time></span>
+          <strong>Anthropic发布了格密码的论文，可以破解加密货币吗？</strong><small>Anthropic 的格密码论文没有破解比特币，也没有改变比特币的量子威胁时间表。但破 secp256k1 的门槛已经降到 50 万个量子比特以下，AI 也开始参与密码分析了。</small>
+        </a>
+        <a class="hc-panel" href="/radar/issues/2026-W49">
           <span class="article-card-meta"><span class="article-card-cat">雷达</span><time datetime="2026-12-01">2026.12.01</time></span>
           <strong>雷达 2026-W49：8 个真实产品功能缺口与 MVP 创意</strong><small>2026-W49 产品缺口周报（覆盖 桌面端 / iOS / 浏览器插件 / Web / Android）：本周（2026-W49）从 223 条公开社区与商店信号中筛选出 8 个高确定性产品缺口：头部工具停服迁移（Arc 12 月下线）、多平台 AI 对话割裂、重型笔记软件移动端臃肿，以及 Google…</small>
         </a>
@@ -73,19 +77,15 @@ onUnmounted(() => { if (hcStop) hcStop() })
           <span class="article-card-meta"><span class="article-card-cat">AI</span><time datetime="2026-12-01">2026.12.01</time></span>
           <strong>ChatGPT四周年：AI已经改变了世界，AGI还要等多久？</strong><small>ChatGPT 发布四周年：从一个聊天窗口到 12 亿周活用户、持续工作的数字员工。AGI 还要等多久？先看四年里真正改变了什么。</small>
         </a>
-        <a class="hc-panel" href="/ai/trends/anthropic-lattice-crypto">
-          <span class="article-card-meta"><span class="article-card-cat">AI</span><time datetime="2026-12-01">2026.12.01</time></span>
-          <strong>Anthropic发现格密码新算法，现有加密安全吗？</strong><small>Anthropic 公布四篇格密码论文，AI 参与发现新算法并完成 Lean 4 形式化证明。RSA 没被破解，ML-KEM 与 ML-DSA 也未被实际攻破，但 2^1000 次量子操作的门槛之外，密码学的长期安全边界需要重新评估。</small>
-        </a>
       </div>
     </div>
+      <a class="article-card" href="/ai/trends/anthropic-lattice-crypto">
+        <img class="article-card-thumb" src="/images/2026-12-01-anthropic-lattice-crypto-cover-photo-16x9.jpg" alt="Anthropic发现格密码新算法，现有加密安全吗？" loading="lazy" decoding="async" />
+        <div class="article-card-body"><span class="article-card-meta"><span class="article-card-cat">AI</span><time datetime="2026-12-01">2026.12.01</time></span><strong>Anthropic发现格密码新算法，现有加密安全吗？</strong></div>
+      </a>
       <a class="article-card" href="/ai/trends/wilkinson-software-starving">
         <img class="article-card-thumb" src="/images/wilkinson-software-starving/cover.jpg" alt="Wilkinson：软件吃掉了世界，如今它自己正在饿死" loading="lazy" decoding="async" />
         <div class="article-card-body"><span class="article-card-meta"><span class="article-card-cat">AI</span><time datetime="2026-12-01">2026.12.01</time></span><strong>Wilkinson：软件吃掉了世界，如今它自己正在饿死</strong></div>
-      </a>
-      <a class="article-card" href="/investment/hong-kong-restaurants">
-        <img class="article-card-thumb" src="/images/hong-kong-restaurants/cover.jpg" alt="香港食肆总收益还在涨，老字号酒楼却一家接一家关门" loading="lazy" decoding="async" />
-        <div class="article-card-body"><span class="article-card-meta"><span class="article-card-cat">投资</span><time datetime="2026-12-01">2026.12.01</time></span><strong>香港食肆总收益还在涨，老字号酒楼却一家接一家关门</strong></div>
       </a>
       <a class="article-card" href="/ai/trends/claude-search-surge">
         <img class="article-card-thumb" src="/images/claude-search-surge/fig01_gt_compare.png" alt="Claude 搜索热度是 OpenAI 的 13 倍？开发者为什么都在用 Claude" loading="lazy" decoding="async" />
@@ -97,12 +97,12 @@ onUnmounted(() => { if (hcStop) hcStop() })
       </a>
     </div>
     <ul class="latest-rows">
+      <li><a href="/investment/hong-kong-restaurants"><span class="latest-row-head"><span class="latest-row-title">香港食肆总收益还在涨，老字号酒楼却一家接一家关门</span><span class="latest-row-date">· <time datetime="2026-12-01">2026.12.01</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/hong-kong-restaurants/cover.jpg" alt="香港食肆总收益还在涨，老字号酒楼却一家接一家关门" loading="lazy" decoding="async" /><span class="latest-row-desc">2026年第三季度，香港食肆总收益274.89亿港元，同比增长3.1%。但粤式酒楼七年少了290间，非中式餐馆收益却增长10.9%。增长与关门，发生在同一张桌子上。</span></span></a></li>
       <li><a href="/ai/trends/tuanle-addictive-storytelling"><span class="latest-row-head"><span class="latest-row-title">让人停不下来的视频，背后是五步心理套路</span><span class="latest-row-date">· <time datetime="2026-12-01">2026.12.01</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/2026-12-01-tuanle-addictive-storytelling-cover-scrapbook.jpg" alt="让人停不下来的视频，背后是五步心理套路" loading="lazy" decoding="async" /><span class="latest-row-desc">Tuan Le 的爆款视频心理学：日料店从两三百播放到 180 万，只改了故事。停、留、感、收、传五步，让人停不下来、看完还想转发。</span></span></a></li>
       <li><a href="/ai/trends/addy-osmani-critical-thinking"><span class="latest-row-head"><span class="latest-row-title">Agent 干的活越多，批判性思维越不能丢</span><span class="latest-row-date">· <time datetime="2026-11-30">2026.11.30</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/2026-11-30-addy-osmani-critical-thinking-cover-photo.jpg" alt="Agent 干的活越多，批判性思维越不能丢" loading="lazy" decoding="async" /><span class="latest-row-desc">Addy Osmani 写给重度使用 Agent 的工程师：活可以外包，判断不能——认知卸载、认知投降与验证习惯。</span></span></a></li>
       <li><a href="/ai/trends/ai-steals-google-ecommerce-business"><span class="latest-row-head"><span class="latest-row-title">AI正在抢走谷歌和电商平台的生意</span><span class="latest-row-date">· <time datetime="2026-11-30">2026.11.30</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/ai-steals-google-ecommerce-business-cover.jpg" alt="AI正在抢走谷歌和电商平台的生意" loading="lazy" decoding="async" /><span class="latest-row-desc">2026 年黑五，美国线上花了 131 亿美元，AI 渠道转化率高出 68%。但这笔钱有多少真是 AI 创造的需求？从换机、眼镜到购物入口，看 AI 到底在抢谁的生意。</span></span></a></li>
       <li><a href="/ai/trends/cybertruck-sales-halved-price-hike"><span class="latest-row-head"><span class="latest-row-title">Cybertruck销量近乎腰斩后，特斯拉又涨价了</span><span class="latest-row-date">· <time datetime="2026-11-30">2026.11.30</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/cybertruck-sales-halved-price-hike-cover.jpg" alt="Cybertruck销量近乎腰斩后，特斯拉又涨价了" loading="lazy" decoding="async" /><span class="latest-row-desc">美国销量从 2024 年 38,965 辆跌到 2025 年 20,237 辆，少了 48.1%，特斯拉却把 Cybertruck 涨到只剩 114,990 美元顶配可订。从百万预约讲起，看价格、配置和销量三条线是怎么走偏的。</span></span></a></li>
       <li><a href="/ai/trends/uber-agent-skills-evals"><span class="latest-row-head"><span class="latest-row-title">Uber 每月如何评估 100 万次 Agent Skill 调用</span><span class="latest-row-date">· <time datetime="2026-11-30">2026.11.30</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/2026-11-30-uber-agent-skills-evals-cover-photo.jpg" alt="Uber 每月如何评估 100 万次 Agent Skill 调用" loading="lazy" decoding="async" /><span class="latest-row-desc">Uber 的共享 Skill 市场一年内从 1 个增长到 5000 多个，Agent 每月调用 Skill 超过 100 万次。本文翻译自 Uber Engineering 的长文，讲他们如何分发、评估、压低成本并持续改进企业级 Agent Skill。</span></span></a></li>
-      <li><a href="/ai/trends/iphone-duo-screen-crack"><span class="latest-row-head"><span class="latest-row-title">苹果折叠屏直播时裂开漏液，15999元的首代产品为什么这么脆？</span><span class="latest-row-date">· <time datetime="2026-11-30">2026.11.30</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/iphone-duo-screen-crack-cover.jpg" alt="苹果折叠屏直播时裂开漏液，15999元的首代产品为什么这么脆？" loading="lazy" decoding="async" /><span class="latest-row-desc">11月29日，一段韩国女主播的直播录屏冲上微博热搜第一：展开 iPhone Duo 时屏幕裂开漏液。上市仅37天，从澳大利亚到中国再到韩国，多名消费者报告了高度相似的故障。15999元的首代折叠屏，问题可能出在苹果最引以为傲的铰链上。</span></span></a></li>
     </ul>
     <!-- LATEST-END -->
   </section>

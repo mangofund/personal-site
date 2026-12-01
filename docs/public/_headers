@@ -295,6 +295,12 @@
 /ai/trends/anthropic-ipo-wealth/
   Cache-Control: public, max-age=0, must-revalidate
 
+/ai/trends/anthropic-lattice-bitcoin
+  Cache-Control: public, max-age=0, must-revalidate
+
+/ai/trends/anthropic-lattice-bitcoin/
+  Cache-Control: public, max-age=0, must-revalidate
+
 /ai/trends/anthropic-lattice-crypto
   Cache-Control: public, max-age=0, must-revalidate
 
