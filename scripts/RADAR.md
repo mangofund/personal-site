@@ -18,8 +18,8 @@
    - `FALLBACK_LLM_MODEL`
 
 ### 2. 自动与手动触发
-- **每周定时**：`.github/workflows/weekly-radar.yml` 每周一北京时间 `09:00`（`UTC 01:00`）自动运行，校验通过后自动发起 `radar/YYYY-Www` PR，由 Cloudflare Pages 生成预览链接。
-- **手动触发**：GitHub 仓库 `Actions → Weekly Gap Radar → Run workflow`。
+- **每周定时全自动上线**：`.github/workflows/weekly-radar.yml` 每周一北京时间 `09:00`（`UTC 01:00`）自动采集 → Gemini 免费层提炼 → 证据链接校验 → `npm run docs:build` + SEO 门禁全绿后，自动推送到 `main`，Cloudflare Pages 约 1 分钟自动上线（无需人工点 Merge）。
+- **手动触发 / 演练**：GitHub 仓库 `Actions → Weekly Gap Radar → Run workflow`（勾选 `dry_run` 可只跑校验不推送）。
 
 ---
 

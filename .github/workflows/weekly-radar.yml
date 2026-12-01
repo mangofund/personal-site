@@ -2,7 +2,7 @@ name: Weekly Gap Radar
 
 on:
   schedule:
-    # 每周一北京时间 09:00（UTC 01:00）自动执行深度采集与分析
+    # 每周一北京时间 09:00（UTC 01:00）自动执行深度采集、分析、校验并直推 main 上线
     - cron: '0 1 * * 1'
   workflow_dispatch:
     inputs:
@@ -10,10 +10,18 @@ on:
         description: '可选：手动指定 ISO 周号（如 2026-W50），留空则自动取本周'
         required: false
         default: ''
+      dry_run:
+        description: '仅运行采集、分析与构建校验，不推送到 main'
+        type: boolean
+        required: false
+        default: false
 
 permissions:
   contents: write
-  pull-requests: write
+
+concurrency:
+  group: weekly-radar
+  cancel-in-progress: false
 
 jobs:
   weekly-radar:
@@ -22,6 +30,7 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
         with:
+          ref: main
           fetch-depth: 0
 
       - name: Setup Node.js
@@ -79,26 +88,19 @@ jobs:
           SITE_URL: https://promangofund.com
         run: npm run docs:build
 
-      - name: Revert generated date/article noise before PR
+      - name: Revert generated date/article noise
         run: git checkout -- scripts/content-dates.json docs/public/articles.json docs/archive.md docs/index.md
 
-      - name: Open Pull Request for human review
-        uses: peter-evans/create-pull-request@v7
-        with:
-          token: ${{ secrets.GITHUB_TOKEN }}
-          branch: radar/${{ steps.meta.outputs.week }}
-          delete-branch: true
-          commit-message: "feat(radar): add weekly gap radar ${{ steps.meta.outputs.week }}"
-          title: "雷达周报 ${{ steps.meta.outputs.week }}（待审核上线）"
-          body: |
-            自动采集并提炼的 **${{ steps.meta.outputs.week }}** 期《雷达 / Gap Radar》草稿已就绪，且已通过 `npm run docs:build` 与 SEO 门禁检查。
-
-            ### 审稿清单（约 3 分钟）
-            1. 打开 Cloudflare Pages 自动生成的分支预览地址查看 `/radar/` 与 `/radar/issues/${{ steps.meta.outputs.week }}`；
-            2. 抽查卡片是否存在空泛废话或重复选题；
-            3. 确认无误后点击 **Merge pull request**，主站约 1 分钟自动上线。
-
-            > 如需改用本机 Antigravity 额度重写，可从本次 Workflow 的 Artifacts 下载 `radar-raw-${{ steps.meta.outputs.week }}` 后运行 `npm run radar:apply`。
-          labels: |
-            radar
-            automated
+      - name: Commit and push directly to main (auto-publish)
+        if: ${{ github.event.inputs.dry_run != 'true' }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/radar docs/public/_headers
+          if git diff --cached --quiet; then
+            echo "No radar changes to commit."
+            exit 0
+          fi
+          git commit -m "feat(radar): publish weekly radar ${{ steps.meta.outputs.week }}"
+          git pull --rebase origin main
+          git push origin main
