@@ -1,9 +1,24 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-01T17:59:38.993209Z",
+  "generatedAt": "2026-12-01T20:59:54.987335Z",
   "source": "mei-ri-tui-song",
-  "count": 189,
+  "count": 190,
   "items": [
+    {
+      "key": "alerts|MU|2026-12-02",
+      "id": 190,
+      "category": "alerts",
+      "slot": "MU",
+      "pushDate": "2026-12-02",
+      "title": "异动提醒 · 美光（MU）",
+      "summary": "MU +6.89%",
+      "body": "美光（MU）盘中涨到 738 美元，+6.89%，前收 690.46 美元。\n\n存储板块今天集体走强。韩国 11 月芯片出口 629.8 亿美元，创纪录，同比 +264.9%，高带宽内存和企业级 SSD 是主力。\n\n美光 CEO 今天在 UBS 会上说，存储是 AI 时代的战略资产，供需基本面很强，2027、2028 年供应只会更紧。\n\n另外两个时间点：351.6 亿美元回购 12 月 9 日开闸，财报 12 月 17 日。\n\n这是连续第三天大涨，上周五 +7.6%，周一 +6.7%。",
+      "metrics": null,
+      "status": "ok",
+      "statusNote": null,
+      "fetchedAt": "2026-12-01T20:39:51.516Z",
+      "isPinned": false
+    },
     {
       "key": "alerts|AVGO|2026-12-02",
       "id": 189,
