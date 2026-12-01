@@ -4,7 +4,6 @@ docs/.vitepress/dist/
 docs/.vitepress/cache/
 # 构建产物（gen-seo.mjs 每次构建按环境变量重写）
 docs/public/sitemap.xml
-docs/tags/
 docs/public/robots.txt
 docs/public/feed.xml
 docs/public/en/feed.xml

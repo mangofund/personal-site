@@ -27,7 +27,6 @@ const UnnoticedReview = defineAsyncComponent(() => import('./components/Unnotice
 const UnnoticedDetail = defineAsyncComponent(() => import('./components/UnnoticedDetail.vue'))
 const PlatformIndexBoard = defineAsyncComponent(() => import('./components/PlatformIndexBoard.vue'))
 const InstitutionalIndicatorsBoard = defineAsyncComponent(() => import('./components/InstitutionalIndicatorsBoard.vue'))
-const TagChips = defineAsyncComponent(() => import('./components/TagChips.vue'))
 const RadarBoard = defineAsyncComponent(() => import('./components/RadarBoard.vue'))
 
 // ---------- 哈苏式机械快门音效（Web Audio 合成）：反光板"咔" + 快门"嚓" ----------
@@ -465,7 +464,6 @@ export default {
     app.component('UnnoticedDetail', UnnoticedDetail)
     app.component('PlatformIndexBoard', PlatformIndexBoard)
     app.component('InstitutionalIndicatorsBoard', InstitutionalIndicatorsBoard)
-    app.component('TagChips', TagChips)
     app.component('RadarBoard', RadarBoard)
     // 订阅页 markdown 里直接用 <FollowButton />
     app.component('FollowButton', FollowButton)

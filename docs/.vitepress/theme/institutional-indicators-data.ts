@@ -70,6 +70,60 @@ export const SNAPSHOT_READINGS: SnapshotReading[] = [
   { label: '美元指数', value: '约 104', note: '11月下旬' }
 ]
 
+// 今日简报（2026-12-01 快照值，与机构指标空间一致；数字均来自报告与 12 月 1 日公开页核实值）
+export const BRIEFING_DATE = '2026-12-01'
+export const BRIEFING_SIGNALS: string[] = [
+  'VIX 21.96（11月30日收盘），处 15–25 正常区间，未到压力区。',
+  '高收益利差约 3.7%（约 370bp），刚进 350–600bp 谨慎区间，未到 600bp 压力线。',
+  '美银调查现金仅 3.6%，低于 4.0%，逆向卖出信号亮着。',
+  '仅 35% 成分股高于 200 日线，广度偏弱，上涨变薄。',
+  '净流动性 5.83 万亿美元，30 天 +840 亿美元，背景偏顺。'
+]
+export const BRIEFING_TRIGGER =
+  '下个触发：VIX 从下方穿过 25、HY 利差 20 天内走阔 100bp 以上、或标普跌破 200 日线，状态转风险规避。'
+export const BRIEFING_COPY = `机构指标简报 · 2026年12月1日
+状态：风险偏好但脆弱
+- VIX 21.96（11月30日收盘），处 15–25 正常区间，未到压力区。
+- 高收益利差约 3.7%（约 370bp），刚进 350–600bp 谨慎区间，未到 600bp 压力线。
+- 美银调查现金仅 3.6%，低于 4.0%，逆向卖出信号亮着。
+- 仅 35% 成分股高于 200 日线，广度偏弱，上涨变薄。
+- 净流动性 5.83 万亿美元，30 天 +840 亿美元，背景偏顺。
+下个触发：VIX 从下方穿过 25、HY 利差 20 天内走阔 100bp 以上、或标普跌破 200 日线，状态转风险规避。`
+
+// 四张图表（2026-12-01 快照值，与机构指标空间同一批数）
+export interface ChartBar {
+  label: string
+  value: number
+  display: string
+}
+export const VIX_VALUE = 21.96
+export const VIX_BANDS: { label: string; min: number; max: number }[] = [
+  { label: '<15 风险偏好', min: 0, max: 15 },
+  { label: '15–25 正常', min: 15, max: 25 },
+  { label: '25–35 压力', min: 25, max: 35 },
+  { label: '≥35 危机', min: 35, max: 40 }
+]
+export const VALUATION_BARS: ChartBar[] = [
+  { label: '前瞻市盈率（11月5日）', value: 17.7, display: '17.7 倍' },
+  { label: '前瞻市盈率（11月13日）', value: 18.3, display: '18.3 倍' },
+  { label: '10 年均值', value: 18.9, display: '约 18.9 倍' },
+  { label: '5 年均值', value: 20.0, display: '约 20.0 倍' },
+  { label: 'CAPE（11月20日）', value: 33.4, display: '约 33.4' }
+]
+export const BREADTH_SENTIMENT_BARS: ChartBar[] = [
+  { label: '高于 200 日线', value: 35, display: '35%' },
+  { label: '高于 50 日线', value: 38, display: '38%' },
+  { label: 'AAII 看涨', value: 37.1, display: '37.1%' },
+  { label: 'AAII 看跌', value: 45.4, display: '45.4%' },
+  { label: '恐贪指数', value: 29, display: '29（恐惧）' }
+]
+export const LIQUIDITY_WATERFALL: { label: string; value: number; display: string; total: boolean }[] = [
+  { label: '美联储资产 WALCL', value: 6.73, display: '6.73 万亿美元', total: false },
+  { label: '财政部一般账户 TGA', value: -0.9, display: '−0.90 万亿美元', total: false },
+  { label: '隔夜逆回购 RRP', value: -0.0, display: '约 −0.00 万亿美元（约 3 亿美元）', total: false },
+  { label: '净流动性', value: 5.83, display: '5.83 万亿美元', total: true }
+]
+
 export const INSTITUTIONAL_INDICATOR_ENTRIES_CORE: InstitutionalIndicatorEntry[] = [
   {
     code: 'S1',
