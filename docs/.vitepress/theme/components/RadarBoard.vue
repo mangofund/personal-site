@@ -145,7 +145,7 @@ function submitWorkUrl(id: string) {
           最新 {{ latestIssue.week }} · 更新于 {{ data.updatedAt }}
         </span>
       </div>
-      <h1 class="radar-heading">需求雷达</h1>
+      <h1 class="radar-heading">雷达</h1>
       <p class="radar-lead">
         每周从 App Store 2–3 星长评、GitHub 高赞 Feature Request、Hacker News、Reddit 与 V2EX
         公开反馈中筛选真实功能缺口。剔除纯情绪发泄，只保留有原始证据链、独立开发者切得动的产品机会。

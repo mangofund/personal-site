@@ -160,7 +160,7 @@ const SECTION_NAMES: Record<string, { zh: string; en: string }> = {
   'enterprise-mcp': { zh: '企业MCP', en: 'Enterprise MCP' },
   projects: { zh: '项目', en: 'Projects' },
   unnoticed: { zh: '工具', en: 'Tools' },
-  radar: { zh: '需求雷达', en: 'Gap Radar' },
+  radar: { zh: '雷达', en: 'Radar' },
   about: { zh: '关于', en: 'About' }
 }
 
@@ -217,17 +217,10 @@ export default defineConfig({
     nav: [
       { text: '首页', link: '/' },
       { text: 'AI', link: '/ai/', activeMatch: '^/ai/' },
-      { text: '小游戏', link: '/games/', activeMatch: '^/games/' },
+      { text: '雷达', link: '/radar/', activeMatch: '^/radar/' },
       { text: '技能', link: '/skills/', activeMatch: '^/skills/' },
       { text: '项目', link: '/projects/', activeMatch: '^/projects/' },
-      {
-        text: '工具',
-        activeMatch: '^/(unnoticed|radar)(/|$)',
-        items: [
-          { text: '工具作品', link: '/unnoticed/', activeMatch: '^/unnoticed/' },
-          { text: '需求雷达', link: '/radar/', activeMatch: '^/radar/' }
-        ]
-      },
+      { text: '工具', link: '/unnoticed/', activeMatch: '^/unnoticed/' },
       {
         text: '关于',
         activeMatch: '^/(enterprise-mcp|friends|subscribe|guestbook)(/|$)',

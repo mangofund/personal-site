@@ -599,7 +599,7 @@ const llms = `# ${SITE_TITLE}
 - [技能商店](${CANONICAL_URL}/skills/)：可直接用于 Codex / Claude Code 的 Agent Skills
 - [项目](${CANONICAL_URL}/projects/)：自研产品与朋友的开源项目
 - [工具](${CANONICAL_URL}/unnoticed/)：网友提交的独立作品，确认简介后即公开展示
-- [需求雷达](${CANONICAL_URL}/radar/)：每周从公开社区与商店反馈提炼的真实产品功能缺口与 MVP 创意
+- [雷达](${CANONICAL_URL}/radar/)：每周从公开社区与商店反馈提炼的真实产品功能缺口与 MVP 创意
 - [全部归档](${CANONICAL_URL}/archive)
 - [关于](${CANONICAL_URL}/about/)
 
