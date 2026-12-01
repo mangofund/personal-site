@@ -146,22 +146,6 @@ function submitWorkUrl(id: string) {
         </span>
       </div>
       <h1 class="radar-heading">雷达</h1>
-      <p class="radar-lead">
-        每周从 App Store 2–3 星长评、GitHub 高赞 Feature Request、Hacker News、Reddit 与 V2EX
-        公开反馈中筛选真实功能缺口。剔除纯情绪发泄，只保留有原始证据链、独立开发者切得动的产品机会。
-      </p>
-      <div v-if="latestIssue" class="radar-week-brief">
-        <div class="radar-week-brief-label">本期观察（{{ latestIssue.week }}）</div>
-        <p class="radar-week-brief-text">{{ latestIssue.summary }}</p>
-        <div class="radar-week-brief-links">
-          <a :href="withBase(latestIssue.issueUrl)" class="radar-inline-link">
-            阅读 {{ latestIssue.week }} 完整周报全文 →
-          </a>
-          <a :href="withBase('/unnoticed/')" class="radar-inline-link">
-            做好了？去「工具」提交作品 →
-          </a>
-        </div>
-      </div>
     </header>
 
     <div class="radar-controls" role="region" aria-label="筛选条件">
