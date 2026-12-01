@@ -1108,6 +1108,12 @@
 /indicators/
   Cache-Control: public, max-age=0, must-revalidate
 
+/indicators/institutional-indicators
+  Cache-Control: public, max-age=0, must-revalidate
+
+/indicators/institutional-indicators/
+  Cache-Control: public, max-age=0, must-revalidate
+
 /investment/ai-server-price-cost-profit
   Cache-Control: public, max-age=0, must-revalidate
 
@@ -1646,12 +1652,6 @@
   Cache-Control: public, max-age=0, must-revalidate
 
 /unnoticed/
-  Cache-Control: public, max-age=0, must-revalidate
-
-/unnoticed/institutional-indicators
-  Cache-Control: public, max-age=0, must-revalidate
-
-/unnoticed/institutional-indicators/
   Cache-Control: public, max-age=0, must-revalidate
 
 /unnoticed/platform-index
