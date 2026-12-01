@@ -10,6 +10,8 @@ updated: '2026-12-01'
 
 # 机构指标
 
+<IndicatorTabs />
+
 <InstitutionalIndicatorsBoard />
 
 ## 五层判断怎么叠

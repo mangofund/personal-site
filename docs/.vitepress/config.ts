@@ -216,7 +216,7 @@ export default defineConfig({
     siteTitle: SITE_TITLE,
     nav: [
       { text: '首页', link: '/' },
-      { text: '指标', link: '/indicators/', activeMatch: '^/indicators/' },
+      { text: '指标', link: '/indicators/institutional-indicators', activeMatch: '^/indicators/' },
       { text: 'AI', link: '/ai/', activeMatch: '^/ai/' },
       { text: '雷达', link: '/radar/', activeMatch: '^/radar/' },
       { text: '技能', link: '/skills/', activeMatch: '^/skills/' },

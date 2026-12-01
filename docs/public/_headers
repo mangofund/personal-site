@@ -1102,12 +1102,6 @@
 /
   Cache-Control: public, max-age=0, must-revalidate
 
-/indicators
-  Cache-Control: public, max-age=0, must-revalidate
-
-/indicators/
-  Cache-Control: public, max-age=0, must-revalidate
-
 /indicators/institutional-indicators
   Cache-Control: public, max-age=0, must-revalidate
 

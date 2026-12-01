@@ -875,9 +875,9 @@ const topicChips = [...topicCounts.entries()]
   .filter(([cat]) => TOPIC_LINKS[cat])
   .sort((a, b) => b[1] - a[1])
   .map(([cat, n]) => '<a class="home-topic" href="' + baseNoSlash + TOPIC_LINKS[cat] + '">' + esc(cat) + '<span>' + n + '</span></a>')
-// 「指标」栏目紧跟 AI 之后；没有指标页时不显示。
+// 「指标」栏目紧跟 AI 之后；没有指标页时不显示。点指标直接进默认 Tab（机构指标页）。
 const indicatorChip = indicatorItems.length > 0
-  ? '<a class="home-topic" href="' + baseNoSlash + '/indicators/">指标<span>' + indicatorItems.length + '</span></a>'
+  ? '<a class="home-topic" href="' + baseNoSlash + '/indicators/institutional-indicators">指标<span>' + indicatorItems.length + '</span></a>'
   : ''
 const aiPos = topicChips.findIndex(c => c.includes('>AI<'))
 if (aiPos >= 0 && indicatorChip) topicChips.splice(aiPos + 1, 0, indicatorChip)
@@ -1016,7 +1016,7 @@ const THINKING_TABS = [['society', '社会'], ['first-principles', '第一性原
 const INVESTMENT_TABS = [['tesla', 'Tesla'], ['us-stocks', '美股'], ['hk-stocks', '港股'], ['ai-infrastructure', 'AI 基础设施'], ['asset-allocation', '资产配置'], ['methodology', '方法论'], ['crypto', '加密货币']]
 writeFeedBlock(join(DOCS_DIR, 'thinking', 'index.md'), 'THINKING-FEED', renderFeed(collectSectionItems('thinking'), (it) => it.group, THINKING_TABS, 'list'))
 writeFeedBlock(join(DOCS_DIR, 'investment', 'index.md'), 'INVESTMENT-FEED', renderFeed(collectSectionItems('investment'), (it) => it.group, INVESTMENT_TABS, 'list'))
-writeFeedBlock(join(DOCS_DIR, 'indicators', 'index.md'), 'INDICATORS-FEED', renderFeed(indicatorItems, () => '指标', undefined, 'list'))
+// 指标栏目没有列表页：点「指标」直接进默认 Tab（机构指标页），/indicators/ 由 _redirects 301 过去。
 
 // 英文栏目页只收 docs/en/ 下已有文章,不把中文稿写进英文列表
 const EN_FEED_LABELS = { all: 'All', aria: 'Filter by category', empty: 'No English notes in this section yet.' }
