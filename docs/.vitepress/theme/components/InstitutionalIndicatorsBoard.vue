@@ -2,10 +2,6 @@
 import { computed, ref } from 'vue'
 import {
   BREADTH_SENTIMENT_BARS,
-  BRIEFING_COPY,
-  BRIEFING_DATE,
-  BRIEFING_SIGNALS,
-  BRIEFING_TRIGGER,
   INSTITUTIONAL_INDICATOR_ENTRIES,
   INSTITUTIONAL_INDICATOR_GROUPS,
   LIQUIDITY_WATERFALL,
@@ -24,30 +20,6 @@ type GroupFilter = IndicatorGroupCode | 'all'
 const search = ref('')
 const group = ref<GroupFilter>('all')
 const onlyNoFree = ref(false)
-const copied = ref(false)
-
-// 简报日期按中文显示（12月1日）；数据文件里仍存 ISO 日期，方便每日更新。
-const briefingDateZh = computed(() => {
-  const m = /^(\d{4})-(\d{1,2})-(\d{1,2})$/.exec(BRIEFING_DATE)
-  return m ? `${Number(m[2])}月${Number(m[3])}日` : BRIEFING_DATE
-})
-
-async function copyBriefing() {
-  try {
-    await navigator.clipboard.writeText(BRIEFING_COPY)
-  } catch {
-    const ta = document.createElement('textarea')
-    ta.value = BRIEFING_COPY
-    document.body.appendChild(ta)
-    ta.select()
-    document.execCommand('copy')
-    document.body.removeChild(ta)
-  }
-  copied.value = true
-  setTimeout(() => {
-    copied.value = false
-  }, 2000)
-}
 
 const groupCounts = computed(() => {
   const counts: Record<string, number> = { all: INSTITUTIONAL_INDICATOR_ENTRIES.length }
@@ -86,17 +58,6 @@ function hostOf(value: string): string {
 
 <template>
   <div class="ii-board">
-    <section class="ii-briefing" aria-label="今日简报">
-      <h2 class="ii-briefing-title">今日简报 · {{ briefingDateZh }}：{{ REGIME_SUMMARY }}</h2>
-      <ul class="ii-briefing-list">
-        <li v-for="s in BRIEFING_SIGNALS" :key="s">{{ s }}</li>
-      </ul>
-      <p class="ii-briefing-trigger">{{ BRIEFING_TRIGGER }}</p>
-      <button type="button" class="ii-copy-btn" @click="copyBriefing">
-        {{ copied ? '已复制' : '复制简报文字' }}
-      </button>
-    </section>
-
     <section class="ii-snapshot" aria-label="关键读数快照">
       <h2 class="ii-snapshot-title">当前状态：{{ REGIME_SUMMARY }}</h2>
       <p class="ii-note">{{ REGIME_NOTE }}</p>
@@ -523,52 +484,6 @@ function hostOf(value: string): string {
   color: var(--vp-c-text-2);
   font-weight: 600;
   cursor: pointer;
-}
-
-.ii-briefing {
-  margin-bottom: 24px;
-  padding: 16px 18px;
-  border: 1px solid var(--vp-c-divider);
-  border-radius: 12px;
-  background: var(--vp-c-bg-soft);
-}
-
-.ii-briefing-title {
-  margin: 0 0 8px;
-  border: none;
-  padding: 0;
-  font-size: 17px;
-  line-height: 1.5;
-}
-
-.ii-briefing-list {
-  margin: 0 0 8px;
-  padding-left: 20px;
-  font-size: 14px;
-  line-height: 1.7;
-}
-
-.ii-briefing-trigger {
-  margin: 0 0 12px;
-  font-size: 14px;
-  line-height: 1.7;
-}
-
-.ii-copy-btn {
-  height: 34px;
-  padding: 0 14px;
-  border: 1px solid var(--vp-c-divider);
-  border-radius: 8px;
-  background: var(--vp-c-bg);
-  color: var(--vp-c-text-1);
-  font-family: inherit;
-  font-size: 13px;
-  font-weight: 600;
-  cursor: pointer;
-}
-
-.ii-copy-btn:hover {
-  border-color: var(--vp-c-brand-1);
 }
 
 .ii-charts {
