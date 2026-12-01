@@ -1156,6 +1156,12 @@
 /investment/asset-allocation/shuibei-gold-rush/
   Cache-Control: public, max-age=0, must-revalidate
 
+/investment/buffett-munger-legendary-life
+  Cache-Control: public, max-age=0, must-revalidate
+
+/investment/buffett-munger-legendary-life/
+  Cache-Control: public, max-age=0, must-revalidate
+
 /investment/chinext-rally-1161
   Cache-Control: public, max-age=0, must-revalidate
 
