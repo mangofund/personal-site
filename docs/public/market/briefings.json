@@ -1,9 +1,24 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-01T08:00:32.086944Z",
+  "generatedAt": "2026-12-01T16:00:16.883203Z",
   "source": "mei-ri-tui-song",
-  "count": 187,
+  "count": 188,
   "items": [
+    {
+      "key": "alerts|NBIS|2026-12-01",
+      "id": 188,
+      "category": "alerts",
+      "slot": "NBIS",
+      "pushDate": "2026-12-01",
+      "title": "异动提醒 · Nebius（NBIS）",
+      "summary": "NBIS +10.05%",
+      "body": "Nebius（NBIS）今天涨了 10.05%，现价 104.91 美元，上一收盘 95.33 美元。\n\n消息面很直接：公司今天在 NVIDIA GTC 上宣布扩大全球企业合作网络，CDW、World Wide Technology 这些渠道商开始卖 Nebius 的 AI 云，还签了几份多年期 GPU 算力协议。盘前先涨了约 6%。\n\n这也是 AI 算力股连续第三天反弹，CoreWeave、IREN 都在涨。11 月这批票跌了 25% 以上，现在是跌多了买回来。\n\n但要留神：今天这根阳线还收不回 11 月的跌幅，纳斯达克 100 调仓结果 12 月 11 日才公布，成份股资格还是悬念。",
+      "metrics": null,
+      "status": "ok",
+      "statusNote": null,
+      "fetchedAt": "2026-12-01T15:39:16.540Z",
+      "isPinned": false
+    },
     {
       "key": "gold|close|2026-12-01",
       "id": 187,

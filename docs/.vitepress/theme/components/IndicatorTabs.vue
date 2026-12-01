@@ -3,7 +3,10 @@ import { useRoute } from 'vitepress'
 
 // 指标栏目的一级 Tab：点顶栏「指标」或首页「指标」直接落到第一个 Tab。
 // 加新指标：在 TABS 里加一行 { label, link }，再建对应页面（页面顶部同样放 <IndicatorTabs />）。
-const TABS = [{ label: '机构指标', link: '/indicators/institutional-indicators' }]
+const TABS = [
+  { label: '机构指标', link: '/indicators/institutional-indicators' },
+  { label: '金价', link: '/indicators/gold-price' }
+]
 
 const route = useRoute()
 

@@ -367,12 +367,6 @@
 /ai/trends/claude-search-surge/
   Cache-Control: public, max-age=0, must-revalidate
 
-/ai/trends/cloudflare-search-for-agents
-  Cache-Control: public, max-age=0, must-revalidate
-
-/ai/trends/cloudflare-search-for-agents/
-  Cache-Control: public, max-age=0, must-revalidate
-
 /ai/trends/cybertruck-sales-halved-price-hike
   Cache-Control: public, max-age=0, must-revalidate
 
@@ -1106,6 +1100,12 @@
   Cache-Control: public, max-age=0, must-revalidate
 
 /
+  Cache-Control: public, max-age=0, must-revalidate
+
+/indicators/gold-price
+  Cache-Control: public, max-age=0, must-revalidate
+
+/indicators/gold-price/
   Cache-Control: public, max-age=0, must-revalidate
 
 /indicators/institutional-indicators
