@@ -10,6 +10,7 @@ updated: 2026-11-25
 
 ## 文章列表
 
+- [Anthropic发现格密码新算法，现有加密安全吗？](/ai/trends/anthropic-lattice-crypto) · 2026.12.01
 - [Wilkinson：软件吃掉了世界，如今它自己正在饿死](/ai/trends/wilkinson-software-starving) · 2026.12.01
 - [让人停不下来的视频，背后是五步心理套路](/ai/trends/tuanle-addictive-storytelling) · 2026.12.01
 - [Agent 干的活越多，批判性思维越不能丢](/ai/trends/addy-osmani-critical-thinking) · 2026.11.30
