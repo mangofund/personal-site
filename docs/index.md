@@ -52,12 +52,12 @@ onUnmounted(() => { if (hcStop) hcStop() })
 <!-- LATEST-START:以下由 scripts/gen-seo.mjs 构建时自动生成,勿手工改 -->
     <div class="home-head">
       <h1>最新文章</h1>
-      <nav class="home-topics" aria-label="文章栏目"><a class="home-topic" href="/archive?category=AI">AI<span>77</span></a><a class="home-topic" href="/investment/">投资<span>29</span></a><a class="home-topic" href="/thinking/">思考<span>7</span></a><a class="home-topic is-all" href="/archive">全部 114 篇 →</a></nav>
+      <nav class="home-topics" aria-label="文章栏目"><a class="home-topic" href="/archive?category=AI">AI<span>76</span></a><a class="home-topic" href="/investment/">投资<span>30</span></a><a class="home-topic" href="/thinking/">思考<span>7</span></a><a class="home-topic is-all" href="/archive">全部 114 篇 →</a></nav>
     </div>
     <div class="article-list latest-grid">
     <div class="home-carousel" data-carousel>
       <div class="hc-stage">
-        <a class="hc-slide is-active" href="/ai/trends/tuanle-addictive-storytelling"><img class="hc-img" src="/images/2026-12-01-tuanle-addictive-storytelling-cover-scrapbook.jpg" alt="让人停不下来的视频，背后是五步心理套路" loading="eager" fetchpriority="high" decoding="async" /></a>
+        <a class="hc-slide is-active" href="/investment/hong-kong-restaurants"><img class="hc-img" src="/images/hong-kong-restaurants/cover.jpg" alt="香港食肆总收益还在涨，老字号酒楼却一家接一家关门" loading="eager" fetchpriority="high" decoding="async" /></a>
         <a class="hc-slide" href="/ai/trends/addy-osmani-critical-thinking"><img class="hc-img" src="/images/2026-11-30-addy-osmani-critical-thinking-cover-photo.jpg" alt="Agent 干的活越多，批判性思维越不能丢" loading="lazy" decoding="async" /></a>
         <a class="hc-slide" href="/ai/trends/ai-steals-google-ecommerce-business"><img class="hc-img" src="/images/ai-steals-google-ecommerce-business-cover.jpg" alt="AI正在抢走谷歌和电商平台的生意" loading="lazy" decoding="async" /></a>
         <button class="hc-arrow hc-prev" type="button" aria-label="上一篇">‹</button>
@@ -65,9 +65,9 @@ onUnmounted(() => { if (hcStop) hcStop() })
         <div class="hc-dots"><button class="hc-dot is-active" type="button" aria-label="第 1 篇"></button><button class="hc-dot" type="button" aria-label="第 2 篇"></button><button class="hc-dot" type="button" aria-label="第 3 篇"></button></div>
       </div>
       <div class="hc-panels">
-        <a class="hc-panel is-active" href="/ai/trends/tuanle-addictive-storytelling">
-          <span class="article-card-meta"><span class="article-card-cat">AI</span><time datetime="2026-12-01">2026.12.01</time></span>
-          <strong>让人停不下来的视频，背后是五步心理套路</strong><small>Tuan Le 的爆款视频心理学：日料店从两三百播放到 180 万，只改了故事。停、留、感、收、传五步，让人停不下来、看完还想转发。</small>
+        <a class="hc-panel is-active" href="/investment/hong-kong-restaurants">
+          <span class="article-card-meta"><span class="article-card-cat">投资</span><time datetime="2026-12-01">2026.12.01</time></span>
+          <strong>香港食肆总收益还在涨，老字号酒楼却一家接一家关门</strong><small>2026年第三季度，香港食肆总收益274.89亿港元，同比增长3.1%。但粤式酒楼七年少了290间，非中式餐馆收益却增长10.9%。增长与关门，发生在同一张桌子上。</small>
         </a>
         <a class="hc-panel" href="/ai/trends/addy-osmani-critical-thinking">
           <span class="article-card-meta"><span class="article-card-cat">AI</span><time datetime="2026-11-30">2026.11.30</time></span>

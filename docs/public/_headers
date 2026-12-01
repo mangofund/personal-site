@@ -541,12 +541,6 @@
 /ai/trends/trump-huang-return/
   Cache-Control: public, max-age=0, must-revalidate
 
-/ai/trends/tuanle-addictive-storytelling
-  Cache-Control: public, max-age=0, must-revalidate
-
-/ai/trends/tuanle-addictive-storytelling/
-  Cache-Control: public, max-age=0, must-revalidate
-
 /ai/trends/uber-agent-skills-evals
   Cache-Control: public, max-age=0, must-revalidate
 
@@ -1160,6 +1154,12 @@
   Cache-Control: public, max-age=0, must-revalidate
 
 /investment/hk-stocks/tencent-qq-wechat-gap/
+  Cache-Control: public, max-age=0, must-revalidate
+
+/investment/hong-kong-restaurants
+  Cache-Control: public, max-age=0, must-revalidate
+
+/investment/hong-kong-restaurants/
   Cache-Control: public, max-age=0, must-revalidate
 
 /investment
