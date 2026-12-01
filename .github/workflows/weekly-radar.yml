@@ -80,7 +80,7 @@ jobs:
         run: npm run docs:build
 
       - name: Revert generated date/article noise before PR
-        run: git checkout -- scripts/content-dates.json docs/public/articles.json
+        run: git checkout -- scripts/content-dates.json docs/public/articles.json docs/archive.md docs/index.md
 
       - name: Open Pull Request for human review
         uses: peter-evans/create-pull-request@v7
@@ -89,9 +89,9 @@ jobs:
           branch: radar/${{ steps.meta.outputs.week }}
           delete-branch: true
           commit-message: "feat(radar): add weekly gap radar ${{ steps.meta.outputs.week }}"
-          title: "需求雷达周报 ${{ steps.meta.outputs.week }}（待审核上线）"
+          title: "雷达周报 ${{ steps.meta.outputs.week }}（待审核上线）"
           body: |
-            自动采集并提炼的 **${{ steps.meta.outputs.week }}** 期《需求雷达 / Gap Radar》草稿已就绪，且已通过 `npm run docs:build` 与 SEO 门禁检查。
+            自动采集并提炼的 **${{ steps.meta.outputs.week }}** 期《雷达 / Gap Radar》草稿已就绪，且已通过 `npm run docs:build` 与 SEO 门禁检查。
 
             ### 审稿清单（约 3 分钟）
             1. 打开 Cloudflare Pages 自动生成的分支预览地址查看 `/radar/` 与 `/radar/issues/${{ steps.meta.outputs.week }}`；
