@@ -1,9 +1,24 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-01T16:00:16.883203Z",
+  "generatedAt": "2026-12-01T17:59:38.993209Z",
   "source": "mei-ri-tui-song",
-  "count": 188,
+  "count": 189,
   "items": [
+    {
+      "key": "alerts|AVGO|2026-12-02",
+      "id": 189,
+      "category": "alerts",
+      "slot": "AVGO",
+      "pushDate": "2026-12-02",
+      "title": "异动提醒 · 博通（AVGO）",
+      "summary": "AVGO +5.95%",
+      "body": "博通（AVGO）盘中涨到 $343.60，较前收 $324.30 涨 5.95%，触发 ±5% 异动线。\n\n这波接的是昨天的势：大摩 11 月 30 日把博通升为半导体首选，取代英伟达，目标价 $505；今天 AI 芯片股第二天集体走强，12 月 9 日 Q4 财报前机构提前布局。",
+      "metrics": null,
+      "status": "ok",
+      "statusNote": null,
+      "fetchedAt": "2026-12-01T17:41:13.172Z",
+      "isPinned": false
+    },
     {
       "key": "alerts|NBIS|2026-12-01",
       "id": 188,
