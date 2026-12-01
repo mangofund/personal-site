@@ -26,6 +26,12 @@ const group = ref<GroupFilter>('all')
 const onlyNoFree = ref(false)
 const copied = ref(false)
 
+// 简报日期按中文显示（12月1日）；数据文件里仍存 ISO 日期，方便每日更新。
+const briefingDateZh = computed(() => {
+  const m = /^(\d{4})-(\d{1,2})-(\d{1,2})$/.exec(BRIEFING_DATE)
+  return m ? `${Number(m[2])}月${Number(m[3])}日` : BRIEFING_DATE
+})
+
 async function copyBriefing() {
   try {
     await navigator.clipboard.writeText(BRIEFING_COPY)
@@ -81,7 +87,7 @@ function hostOf(value: string): string {
 <template>
   <div class="ii-board">
     <section class="ii-briefing" aria-label="今日简报">
-      <h2 class="ii-briefing-title">今日简报 · {{ BRIEFING_DATE }}：{{ REGIME_SUMMARY }}</h2>
+      <h2 class="ii-briefing-title">今日简报 · {{ briefingDateZh }}：{{ REGIME_SUMMARY }}</h2>
       <ul class="ii-briefing-list">
         <li v-for="s in BRIEFING_SIGNALS" :key="s">{{ s }}</li>
       </ul>
