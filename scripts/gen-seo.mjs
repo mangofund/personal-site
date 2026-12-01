@@ -875,15 +875,17 @@ const topicChips = [...topicCounts.entries()]
   .filter(([cat]) => TOPIC_LINKS[cat])
   .sort((a, b) => b[1] - a[1])
   .map(([cat, n]) => '<a class="home-topic" href="' + baseNoSlash + TOPIC_LINKS[cat] + '">' + esc(cat) + '<span>' + n + '</span></a>')
-  .join('')
-// 「指标」栏目排在思考之后、全部之前；没有指标页时不显示。
+// 「指标」栏目紧跟 AI 之后；没有指标页时不显示。
 const indicatorChip = indicatorItems.length > 0
   ? '<a class="home-topic" href="' + baseNoSlash + '/indicators/">指标<span>' + indicatorItems.length + '</span></a>'
   : ''
+const aiPos = topicChips.findIndex(c => c.includes('>AI<'))
+if (aiPos >= 0 && indicatorChip) topicChips.splice(aiPos + 1, 0, indicatorChip)
+const topicChipsHtml = topicChips.join('')
 const latestHtml = `<!-- LATEST-START:以下由 scripts/gen-seo.mjs 构建时自动生成,勿手工改 -->
     <div class="home-head">
       <h1>最新文章</h1>
-      <nav class="home-topics" aria-label="文章栏目">${topicChips}${indicatorChip}<a class="home-topic is-all" href="${baseNoSlash}/archive">全部 ${items.length} 篇 →</a></nav>
+      <nav class="home-topics" aria-label="文章栏目">${topicChipsHtml}<a class="home-topic is-all" href="${baseNoSlash}/archive">全部 ${items.length} 篇 →</a></nav>
     </div>
     <div class="article-list latest-grid">
 ${carouselHtml}

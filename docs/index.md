@@ -52,7 +52,7 @@ onUnmounted(() => { if (hcStop) hcStop() })
 <!-- LATEST-START:以下由 scripts/gen-seo.mjs 构建时自动生成,勿手工改 -->
     <div class="home-head">
       <h1>最新文章</h1>
-      <nav class="home-topics" aria-label="文章栏目"><a class="home-topic" href="/archive?category=AI">AI<span>81</span></a><a class="home-topic" href="/investment/">投资<span>30</span></a><a class="home-topic" href="/thinking/">思考<span>7</span></a><a class="home-topic" href="/indicators/">指标<span>1</span></a><a class="home-topic is-all" href="/archive">全部 120 篇 →</a></nav>
+      <nav class="home-topics" aria-label="文章栏目"><a class="home-topic" href="/archive?category=AI">AI<span>81</span></a><a class="home-topic" href="/indicators/">指标<span>1</span></a><a class="home-topic" href="/investment/">投资<span>30</span></a><a class="home-topic" href="/thinking/">思考<span>7</span></a><a class="home-topic is-all" href="/archive">全部 120 篇 →</a></nav>
     </div>
     <div class="article-list latest-grid">
     <div class="home-carousel" data-carousel>
