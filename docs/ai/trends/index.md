@@ -10,6 +10,7 @@ updated: 2026-11-25
 
 ## 文章列表
 
+- [Cloudflare：一个开关，让 AI 智能体搜索你的网站](/ai/trends/cloudflare-search-for-agents) · 2026.12.02
 - [Anthropic发布了格密码的论文，可以破解加密货币吗？](/ai/trends/anthropic-lattice-bitcoin) · 2026.12.01
 - [ChatGPT四周年：AI已经改变了世界，AGI还要等多久？](/ai/trends/chatgpt-4th-anniversary) · 2026.12.01
 - [Anthropic发现格密码新算法，现有加密安全吗？](/ai/trends/anthropic-lattice-crypto) · 2026.12.01
