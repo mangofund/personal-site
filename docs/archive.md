@@ -17,7 +17,7 @@ onMounted(() => {
 <div class="archive-page">
 <header class="archive-header">
 <h1>文章归档</h1>
-<p>AI、投资和长期思考，按时间倒序。</p>
+<p>AI、投资和长期思考，按时间倒序。<a href="/tags/">按标签浏览 →</a></p>
 </header>
 <div class="archive-layout">
 <div class="archive-main">

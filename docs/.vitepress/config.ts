@@ -767,6 +767,19 @@ export default defineConfig({
         }
         return defaultRender(tokens, idx, options, env, self)
       }
+      // 标签 chips：首个 H1 后自动插 <TagChips />，组件读 frontmatter tags 渲染；
+      // 无 tags 的页组件自行不渲染。无 H1 的页（如 layout: page 的归档页）不注入。
+      md.core.ruler.push('tag-chips-after-h1', (state) => {
+        const tokens = state.tokens
+        for (let i = 0; i < tokens.length; i++) {
+          if (tokens[i].type === 'heading_close' && tokens[i].tag === 'h1') {
+            const tok = new state.Token('html_block', '', 0)
+            tok.content = '<TagChips />\n'
+            tokens.splice(i + 1, 0, tok)
+            break
+          }
+        }
+      })
     }
   },
 

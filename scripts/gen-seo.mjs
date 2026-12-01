@@ -12,7 +12,7 @@
 // SITE_URL(默认 https://mangofund.github.io;Cloudflare Pages 构建时传 https://xxx.pages.dev),
 // CANONICAL_URL(默认=SITE_URL 去 base;GitHub Pages 镜像构建时传新域名,使 canonical/sitemap 指向新站)。
 // 在 package.json 的 docs:build 中于 vitepress build 之前运行。
-import { readdirSync, readFileSync, writeFileSync, mkdirSync, statSync } from 'node:fs'
+import { readdirSync, readFileSync, writeFileSync, mkdirSync, statSync, rmSync } from 'node:fs'
 import { join, relative, sep } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { execFileSync } from 'node:child_process'
@@ -262,6 +262,114 @@ function compareByRecency(a, b) {
   if (byOrder !== 0) return byOrder
   return (b.publishedAt || 0) - (a.publishedAt || 0)
 }
+
+// ---- 标签页:扫描全部 md 的 frontmatter tags,生成 docs/tags/index.md 与 docs/tags/<标签>/index.md ----
+// 中文站才有标签体系:英文页(en/)的 tags 不收进中文标签页;工具页(无 date)也收录。
+// 生成的标签页本身不带 tags,不进 RSS/归档/articles.json(都要求有 date)。
+// 放在 sitemap 生成之前,并把新文件并入 files,保证 sitemap/_headers 收录。
+// 每次全量重建:先清空 docs/tags/,避免已删除标签的旧页残留。
+function parseTags(file) {
+  const raw = readFileSync(file, 'utf8')
+  if (!raw.startsWith('---')) return []
+  const end = raw.indexOf('\n---', 3)
+  if (end === -1) return []
+  const lines = raw.slice(3, end).split('\n')
+  const tags = []
+  for (let i = 0; i < lines.length; i++) {
+    const m = lines[i].match(/^tags:\s*(.*)$/)
+    if (!m) continue
+    const rest = m[1].trim()
+    if (rest.startsWith('[')) {
+      // 行内写法:tags: [AI, X, 自动化]
+      const inner = rest.replace(/^\[/, '').replace(/\]$/, '')
+      for (const s of inner.split(',')) {
+        const t = s.trim().replace(/^['"]|['"]$/g, '')
+        if (t) tags.push(t)
+      }
+    } else if (rest === '') {
+      // 块写法:tags:\n  - AI\n  - X
+      for (let j = i + 1; j < lines.length; j++) {
+        const im = lines[j].match(/^\s+-\s+(.+)$/)
+        if (!im) break
+        const t = im[1].trim().replace(/^['"]|['"]$/g, '')
+        if (t) tags.push(t)
+      }
+    }
+    break
+  }
+  return tags
+}
+
+const TAGS_DIR = join(DOCS_DIR, 'tags')
+const tagMap = new Map() // tag -> [{title, description, urlPath, dateStr, date, publishedAt, order}]
+for (const file of files) {
+  if (isEnglishDoc(file)) continue
+  const rel = relative(DOCS_DIR, file).split(sep).join('/')
+  if (rel.startsWith('tags/')) continue
+  const fm = parseFrontmatter(file)
+  if (!fm || !fm.title) continue
+  if (fm.draft === 'true' || fm.noindex === 'true') continue
+  const tags = parseTags(file)
+  if (tags.length === 0) continue
+  const d = fm.date ? new Date(fm.date) : null
+  const item = {
+    title: fm.title,
+    description: fm.description || '',
+    urlPath: baseNoSlash + toUrlPath(file),
+    dateStr: fm.date ? String(fm.date).replace(/-/g, '.') : '',
+    date: d && !Number.isNaN(d.getTime()) ? d : null,
+    publishedAt: d && !Number.isNaN(d.getTime()) ? publishedAtOf(file, fm.date) : 0,
+    order: articleOrder(fm),
+    lastmod: contentLastmod(file, fm, gitDates, snapshotDates)
+  }
+  for (const tag of tags) {
+    if (tag.includes('/') || tag.includes('\\')) {
+      console.warn(`[gen-seo] 标签含路径分隔符,跳过: ${tag} (${rel})`)
+      continue
+    }
+    if (!tagMap.has(tag)) tagMap.set(tag, [])
+    tagMap.get(tag).push(item)
+  }
+}
+function sortTagMembers(list) {
+  const dated = list.filter((it) => it.date).sort(compareByRecency)
+  const undated = list.filter((it) => !it.date).sort((a, b) => a.title.localeCompare(b.title, 'zh-CN'))
+  return [...dated, ...undated]
+}
+const todayStr = new Date().toISOString().slice(0, 10)
+rmSync(TAGS_DIR, { recursive: true, force: true })
+mkdirSync(TAGS_DIR, { recursive: true })
+const generatedTagFiles = []
+for (const [tag, members] of [...tagMap.entries()].sort((a, b) => b[1].length - a[1].length || a[0].localeCompare(b[0], 'zh-CN'))) {
+  const sorted = sortTagMembers(members)
+  const latest = sorted.map((it) => (it.lastmod || '').slice(0, 10)).filter(Boolean).sort().pop() || todayStr
+  const rows = sorted.map((it) => {
+    const time = it.dateStr ? ` <time datetime="${it.dateStr.replace(/\./g, '-')}">${it.dateStr}</time>` : ''
+    const desc = it.description ? `<span class="tag-page-desc">${esc(it.description)}</span>` : ''
+    return `<li><a href="${it.urlPath}">${esc(it.title)}</a>${desc}${time}</li>`
+  }).join('\n')
+  const page = `---\ntitle: 标签：${tag}\ndescription: 带有「${tag}」标签的页面，共 ${sorted.length} 个。\naside: false\ncomments: false\npageClass: tag-page\nupdated: '${latest}'\n---\n\n# 标签：${tag}\n\n带有「${tag}」标签的页面，共 ${sorted.length} 个。\n\n<ul class="tag-page-list">\n${rows}\n</ul>\n`
+  const dir = join(TAGS_DIR, tag)
+  mkdirSync(dir, { recursive: true })
+  const outPath = join(dir, 'index.md')
+  writeFileSync(outPath, page)
+  generatedTagFiles.push(outPath)
+}
+{
+  const allTags = [...tagMap.entries()].sort((a, b) => b[1].length - a[1].length || a[0].localeCompare(b[0], 'zh-CN'))
+  const latestAll = allTags.flatMap(([, ms]) => ms.map((it) => (it.lastmod || '').slice(0, 10))).filter(Boolean).sort().pop() || todayStr
+  const rows = allTags.map(([tag, members]) => `<li><a href="${baseNoSlash}/tags/${tag}/">${esc(tag)}</a><span class="tag-index-count">${members.length}</span></li>`).join('\n')
+  const indexPage = `---\ntitle: 标签\ndescription: 按标签浏览全部页面，共 ${allTags.length} 个标签。\naside: false\ncomments: false\npageClass: tag-page\nupdated: '${latestAll}'\n---\n\n# 标签\n\n按标签浏览全部页面，共 ${allTags.length} 个标签。\n\n<ul class="tag-index-list">\n${rows}\n</ul>\n`
+  const indexOut = join(TAGS_DIR, 'index.md')
+  writeFileSync(indexOut, indexPage)
+  generatedTagFiles.push(indexOut)
+}
+// 旧构建残留的 docs/tags/ 文件先从 files 里剔掉,再并入本次生成的文件,保证 sitemap/_headers 收录且无残留。
+for (let i = files.length - 1; i >= 0; i--) {
+  if (relative(DOCS_DIR, files[i]).split(sep).join('/').startsWith('tags/')) files.splice(i, 1)
+}
+files.push(...generatedTagFiles)
+files.sort()
 
 // ---- sitemap.xml:全部会构建出来的真实页面,noindex 页除外 ----
 // 2026-10-23 用户拍板:noindex 页移出 sitemap(Google 指引:noindex URL 不应进 sitemap)。
