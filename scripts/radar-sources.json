@@ -1,0 +1,111 @@
+{
+  "version": 1,
+  "maxTotalSignals": 150,
+  "perSourceCaps": {
+    "App Store": 45,
+    "GitHub": 40,
+    "Hacker News": 25,
+    "Reddit": 25,
+    "V2EX": 15
+  },
+  "appStore": {
+    "maxRating": 3,
+    "minRating": 2,
+    "minTextLength": 36,
+    "apps": [
+      { "id": "1232780281", "name": "Notion", "country": "us", "category": "productivity" },
+      { "id": "1557175442", "name": "Obsidian", "country": "us", "category": "notes" },
+      { "id": "626144601", "name": "TickTick", "country": "us", "category": "tasks" },
+      { "id": "572688855", "name": "Todoist", "country": "us", "category": "tasks" },
+      { "id": "1444383602", "name": "Goodnotes", "country": "us", "category": "notes" },
+      { "id": "360593530", "name": "Notability", "country": "us", "category": "notes" },
+      { "id": "1016366447", "name": "Bear", "country": "us", "category": "notes" },
+      { "id": "373493387", "name": "AnkiMobile", "country": "us", "category": "learning" },
+      { "id": "1668000334", "name": "Perplexity", "country": "us", "category": "ai" },
+      { "id": "6448311069", "name": "ChatGPT", "country": "us", "category": "ai" },
+      { "id": "6473753684", "name": "Claude", "country": "us", "category": "ai" },
+      { "id": "6472513080", "name": "Arc Search", "country": "us", "category": "browser" },
+      { "id": "414834813", "name": "Pocket Casts", "country": "us", "category": "podcast" },
+      { "id": "426826309", "name": "Strava", "country": "us", "category": "fitness" },
+      { "id": "1044867788", "name": "Day One", "country": "us", "category": "journal" },
+      { "id": "1010865877", "name": "YNAB", "country": "us", "category": "finance" },
+      { "id": "570060128", "name": "Duolingo", "country": "us", "category": "learning" },
+      { "id": "1500855883", "name": "CapCut", "country": "us", "category": "video" },
+      { "id": "866450515", "name": "Forest", "country": "us", "category": "focus" },
+      { "id": "952059546", "name": "微信读书", "country": "cn", "category": "reading" },
+      { "id": "626144601", "name": "滴答清单", "country": "cn", "category": "tasks" },
+      { "id": "1302274966", "name": "钱迹", "country": "cn", "category": "finance" },
+      { "id": "1553874815", "name": "flomo 浮墨笔记", "country": "cn", "category": "notes" },
+      { "id": "1444383602", "name": "Goodnotes (CN)", "country": "cn", "category": "notes" }
+    ]
+  },
+  "github": {
+    "minReactions": 15,
+    "lookbackDays": 45,
+    "repos": [
+      { "repo": "usememos/memos", "product": "Memos", "platforms": ["web", "ios", "android"] },
+      { "repo": "logseq/logseq", "product": "Logseq", "platforms": ["desktop", "ios", "android"] },
+      { "repo": "toeverything/AFFiNE", "product": "AFFiNE", "platforms": ["web", "desktop", "ios", "android"] },
+      { "repo": "siyuan-note/siyuan", "product": "SiYuan 思源笔记", "platforms": ["desktop", "ios", "android", "web"] },
+      { "repo": "immich-app/immich", "product": "Immich", "platforms": ["web", "ios", "android"] },
+      { "repo": "excalidraw/excalidraw", "product": "Excalidraw", "platforms": ["web"] },
+      { "repo": "localsend/localsend", "product": "LocalSend", "platforms": ["ios", "android", "desktop"] },
+      { "repo": "ankidroid/Anki-Android", "product": "AnkiDroid", "platforms": ["android"] },
+      { "repo": "TeamNewPipe/NewPipe", "product": "NewPipe", "platforms": ["android"] },
+      { "repo": "n8n-io/n8n", "product": "n8n", "platforms": ["web"] },
+      { "repo": "AppFlowy-IO/AppFlowy", "product": "AppFlowy", "platforms": ["desktop", "ios", "android"] },
+      { "repo": "zotero/zotero", "product": "Zotero", "platforms": ["desktop", "ios", "android"] },
+      { "repo": "calcom/cal.com", "product": "Cal.com", "platforms": ["web"] },
+      { "repo": "mihonapp/mihon", "product": "Mihon", "platforms": ["android"] },
+      { "repo": "actualbudget/actual", "product": "Actual Budget", "platforms": ["web"] },
+      { "repo": "karakeep-app/karakeep", "product": "Karakeep", "platforms": ["web", "ios", "android", "extension"] }
+    ]
+  },
+  "hackerNews": {
+    "lookbackDays": 21,
+    "minPoints": 12,
+    "queries": [
+      "Ask HN: alternative to",
+      "Ask HN: is there a tool",
+      "Ask HN: what tool",
+      "Ask HN: frustrated with",
+      "Ask HN: app for",
+      "Ask HN: browser extension"
+    ]
+  },
+  "reddit": {
+    "lookbackDays": 21,
+    "minScore": 8,
+    "subreddits": [
+      { "name": "SomebodyMakeThis", "platforms": ["web", "ios", "android"] },
+      { "name": "iosapps", "platforms": ["ios"] },
+      { "name": "androidapps", "platforms": ["android"] },
+      { "name": "macapps", "platforms": ["desktop"] },
+      { "name": "SideProject", "platforms": ["web"] },
+      { "name": "SaaS", "platforms": ["web"] },
+      { "name": "selfhosted", "platforms": ["web", "android", "ios"] }
+    ]
+  },
+  "v2ex": {
+    "nodes": ["create", "apple", "android", "qna"],
+    "keywords": [
+      "求推荐",
+      "替代",
+      "平替",
+      "有没有",
+      "痛点",
+      "难用",
+      "不好用",
+      "太重",
+      "缺",
+      "插件",
+      "效率",
+      "工具",
+      "App",
+      "app",
+      "客户端",
+      "同步",
+      "导出"
+    ]
+  }
+}

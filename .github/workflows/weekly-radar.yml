@@ -1,0 +1,104 @@
+name: Weekly Gap Radar
+
+on:
+  schedule:
+    # 每周一北京时间 09:00（UTC 01:00）自动执行深度采集与分析
+    - cron: '0 1 * * 1'
+  workflow_dispatch:
+    inputs:
+      week:
+        description: '可选：手动指定 ISO 周号（如 2026-W50），留空则自动取本周'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  weekly-radar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Resolve week ID
+        id: meta
+        run: |
+          WEEK="${{ github.event.inputs.week }}"
+          if [ -z "$WEEK" ]; then
+            WEEK=$(node -e "import('./lib/radar-schema.mjs').then(m => console.log(m.isoWeekId()))")
+          fi
+          echo "week=$WEEK" >> "$GITHUB_OUTPUT"
+          echo "Target week: $WEEK"
+
+      - name: Collect multi-source signals (Stage 1)
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REDDIT_CLIENT_ID: ${{ secrets.REDDIT_CLIENT_ID }}
+          REDDIT_CLIENT_SECRET: ${{ secrets.REDDIT_CLIENT_SECRET }}
+        run: npm run radar:collect -- --week "${{ steps.meta.outputs.week }}"
+
+      - name: Upload raw signals artifact (Plan A fallback backup)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: radar-raw-${{ steps.meta.outputs.week }}
+          path: tmp/radar-raw-*.json
+          if-no-files-found: ignore
+          retention-days: 14
+
+      - name: Analyze with Gemini free tier (Stage 2 - Plan B)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          FALLBACK_LLM_BASE_URL: ${{ vars.FALLBACK_LLM_BASE_URL }}
+          FALLBACK_LLM_API_KEY: ${{ secrets.FALLBACK_LLM_API_KEY }}
+          FALLBACK_LLM_MODEL: ${{ vars.FALLBACK_LLM_MODEL }}
+        run: npm run radar:analyze -- --week "${{ steps.meta.outputs.week }}"
+
+      - name: Apply draft into site data & Markdown (Stage 3)
+        run: |
+          npm run radar:apply -- \
+            --input "tmp/radar-draft-${{ steps.meta.outputs.week }}.json" \
+            --raw "tmp/radar-raw-${{ steps.meta.outputs.week }}.json"
+
+      - name: Verify production build & SEO gates
+        env:
+          SITE_URL: https://promangofund.com
+        run: npm run docs:build
+
+      - name: Revert generated date/article noise before PR
+        run: git checkout -- scripts/content-dates.json docs/public/articles.json
+
+      - name: Open Pull Request for human review
+        uses: peter-evans/create-pull-request@v7
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          branch: radar/${{ steps.meta.outputs.week }}
+          delete-branch: true
+          commit-message: "feat(radar): add weekly gap radar ${{ steps.meta.outputs.week }}"
+          title: "需求雷达周报 ${{ steps.meta.outputs.week }}（待审核上线）"
+          body: |
+            自动采集并提炼的 **${{ steps.meta.outputs.week }}** 期《需求雷达 / Gap Radar》草稿已就绪，且已通过 `npm run docs:build` 与 SEO 门禁检查。
+
+            ### 审稿清单（约 3 分钟）
+            1. 打开 Cloudflare Pages 自动生成的分支预览地址查看 `/radar/` 与 `/radar/issues/${{ steps.meta.outputs.week }}`；
+            2. 抽查卡片是否存在空泛废话或重复选题；
+            3. 确认无误后点击 **Merge pull request**，主站约 1 分钟自动上线。
+
+            > 如需改用本机 Antigravity 额度重写，可从本次 Workflow 的 Artifacts 下载 `radar-raw-${{ steps.meta.outputs.week }}` 后运行 `npm run radar:apply`。
+          labels: |
+            radar
+            automated

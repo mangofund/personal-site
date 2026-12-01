@@ -1246,6 +1246,18 @@
 /projects/
   Cache-Control: public, max-age=0, must-revalidate
 
+/radar
+  Cache-Control: public, max-age=0, must-revalidate
+
+/radar/
+  Cache-Control: public, max-age=0, must-revalidate
+
+/radar/issues/2026-W49
+  Cache-Control: public, max-age=0, must-revalidate
+
+/radar/issues/2026-W49/
+  Cache-Control: public, max-age=0, must-revalidate
+
 /skills/ai-project-delivery
   Cache-Control: public, max-age=0, must-revalidate
 

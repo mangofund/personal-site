@@ -1,0 +1,266 @@
+{
+  "week": "2026-W49",
+  "date": "2026-12-01",
+  "mode": "plan-a",
+  "model": "Antigravity",
+  "rawCount": 223,
+  "sourcesUsed": [
+    "App Store",
+    "Hacker News",
+    "V2EX"
+  ],
+  "summary": "本周（2026-W49）从 223 条公开社区与商店信号中筛选出 8 个高确定性产品缺口：头部工具停服迁移（Arc 12 月下线）、多平台 AI 对话割裂、重型笔记软件移动端臃肿，以及 Google Play 12 人封测互助与轻量移动运维等独立开发者高频痛点。",
+  "items": [
+    {
+      "id": "2026-w49-arc-migration-vertical-tabs-kit",
+      "week": "2026-W49",
+      "platforms": [
+        "desktop",
+        "ios",
+        "extension"
+      ],
+      "gapType": "abandoned",
+      "title": "Arc 停服迁移潮：无 AI 绑定的 Spaces 书签迁移器与极简垂直标签页插件",
+      "targetProduct": "Arc / Arc Search",
+      "missingFeature": "The Browser Company 宣布 2026 年 12 月停服 Arc 与 Arc Search，大量老用户需要一键迁移 Spaces、置顶标签页、历史记录与扩展配置，同时拒绝被强塞 AI 功能的臃肿 Chromium 衍生浏览器。",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "quote": "Arc 宣布 12 月 22 日下线引发强烈迁移需求，用户不愿退回顶部标签栏，也抗拒强集成 AI 的 Chromium 浏览器，渴望原生轻量且能完整导入 Spaces/Pins 的方案。",
+          "url": "https://news.ycombinator.com/item?id=50496787"
+        },
+        {
+          "source": "App Store",
+          "quote": "Arc Search 忠实移动端用户反馈 12 月停服在即，正在紧急寻找交互相近、无多余干扰的 iOS 浏览器替代品。",
+          "url": "https://itunes.apple.com/us/review?id=6472513080&type=Purple%20Software"
+        }
+      ],
+      "whyIncumbentMissed": "原厂战略转向全 AI 浏览器路线，放弃维护经典 Arc 产品线；主流大厂浏览器（Chrome/Safari）则因历史交互包袱不愿彻底重构 Spaces 工作区模型。",
+      "mvpPitch": "不硬刚重写浏览器内核，先做一个「Arc Spaces 一键迁移工具 + Safari/Firefox/Chrome 极简垂直侧栏扩展」：解析 Arc 本地 `StorableSidebar.json`，30 秒把 Spaces/Folders/Pins 无损导出为可读网页工作区或标准书签包。",
+      "effort": "1-2-weeks",
+      "signalScore": 94,
+      "tags": [
+        "浏览器迁移",
+        "垂直标签页",
+        "停服替代"
+      ],
+      "fingerprint": "arc-arc-search::the-browser-company-宣布-2026-年-12-月停服"
+    },
+    {
+      "id": "2026-w49-cross-ai-chat-local-markdown-hub",
+      "week": "2026-W49",
+      "platforms": [
+        "web",
+        "extension",
+        "desktop"
+      ],
+      "gapType": "cross_platform",
+      "title": "跨平台 AI 对话本地 Markdown 自动归档与多账号上下文交接插件",
+      "targetProduct": "ChatGPT / Claude / Gemini",
+      "missingFeature": "同时使用多个 AI 平台或多个订阅账号的开发者，无法跨平台全文检索历史对话，也缺少把上下文一键无损交接给另一个模型的能力；单账号浏览器扩展在切换账号或远程机器时频繁失效。",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "quote": "用户痛点集中在 ChatGPT、Claude、Gemini、Grok 聊天记录分散在不同孤岛，需要自动落盘为本地 Markdown 文件夹、统一全文搜索并支持一键 Handoff。",
+          "url": "https://news.ycombinator.com/item?id=50637995"
+        },
+        {
+          "source": "Hacker News",
+          "quote": "并行跑多个 Claude 订阅账号的开发者反馈，浏览器登录态绑定单一账号导致无法访问旧 Artifacts，且官方 Chrome 扩展不支持多账号与跨机器 Agent 协作。",
+          "url": "https://news.ycombinator.com/item?id=50675831"
+        }
+      ],
+      "whyIncumbentMissed": "各家模型厂商为了锁定用户留存，天然不会做「一键把你的历史对话无缝迁移给竞品」的开放导出和跨平台检索工具。",
+      "mvpPitch": "做一个纯本地优先的 Chrome/Arc 扩展 + 可选本地目录同步器：静默抓取当前对话转标准 Markdown（含代码块、时间与来源 URL）写入用户指定的 Obsidian/本地目录，并提供「一键压缩成 Handoff 提示词」按钮复制到任意其他模型。",
+      "effort": "1-2-weeks",
+      "signalScore": 91,
+      "tags": [
+        "AI 工作流",
+        "Markdown",
+        "浏览器扩展"
+      ],
+      "fingerprint": "chatgpt-claude-gemini::同时使用多个-ai-平台或多个订阅账号的开发者-无法跨平台全文检索历史对话-也缺少把上下文一键无损交接给另一个模型的能力-单账号浏览器扩展在切换账号或远程机器时频繁失效"
+    },
+    {
+      "id": "2026-w49-ios-obsidian-notion-quick-capture",
+      "week": "2026-W49",
+      "platforms": [
+        "ios"
+      ],
+      "gapType": "bloated",
+      "title": "专为 Obsidian / Notion 打造的「秒开离线速记盒」iOS 伴侣应用",
+      "targetProduct": "Obsidian / Notion Mobile",
+      "missingFeature": "知识库变大后，Obsidian 移动端启动与日常滑动卡顿频发（需反复强杀重启），Notion 移动端编辑时光标莫名跳行；用户真正高频的「掏出手机 3 秒记一条想法」被重型主客户端拖垮。",
+      "evidence": [
+        {
+          "source": "App Store",
+          "quote": "重度 iPhone 用户反馈使用 7 个月后 Obsidian 每天都严重卡顿，必须多次关掉重开才能恢复，且移动端操作远不如桌面端顺手。",
+          "url": "https://itunes.apple.com/us/review?id=1557175442&type=Purple%20Software"
+        },
+        {
+          "source": "App Store",
+          "quote": "Notion iOS 用户长期抱怨输入 5 秒后光标自动跳到下方几行覆盖别的内容，连最基础的快速文字录入都难以完成。",
+          "url": "https://itunes.apple.com/us/review?id=1232780281&type=Purple%20Software"
+        }
+      ],
+      "whyIncumbentMissed": "主客户端需要承载全量插件、数据库视图与复杂块编辑器，为了跨端一致性采用 WebView/混合渲染，注定很难做到原生瞬时冷启动。",
+      "mvpPitch": "用纯 SwiftUI 做一个只做「录入」不做「重度阅读」的离线速记盒（含锁屏小组件 + Action Button 快捷键）：打开即弹出输入框与语音转文字，先写入本地队列，后台静默同步到 iCloud Obsidian Vault 的每日笔记或 Notion Inbox 数据库。",
+      "effort": "weekend",
+      "signalScore": 89,
+      "tags": [
+        "iOS 原生",
+        "离线优先",
+        "快速记录"
+      ],
+      "fingerprint": "obsidian-notion-mobile::知识库变大后-obsidian-移动端启动与日常滑动卡顿频发-需反复强杀重启-notion-移动端编辑时光标莫名跳行-用户真正高频的-掏出手机"
+    },
+    {
+      "id": "2026-w49-google-play-closed-testing-tracker",
+      "week": "2026-W49",
+      "platforms": [
+        "android",
+        "web"
+      ],
+      "gapType": "missing_feature",
+      "title": "Google Play 独立开发者「12 人 × 14 天封测」自动化互助与防掉线打卡平台",
+      "targetProduct": "Google Play Console",
+      "missingFeature": "Google Play 个人开发者新号上架前强制要求至少 12 名测试员连续 14 天活跃参与封闭测试，独立开发者目前只能在论坛和微信群手工拉群换测，极易因中途有人漏打卡导致 14 天周期功亏一篑。",
+      "evidence": [
+        {
+          "source": "V2EX",
+          "quote": "首次上架 Google Play 的安卓独立开发者发帖求助，因缺少 12 名连续 14 天的封闭测试人员，只能留微信手工拉互助群逐个对接，引发大量同类开发者共鸣。",
+          "url": "https://www.v2ex.com/t/1260236"
+        }
+      ],
+      "whyIncumbentMissed": "Google Play 官方设置该门槛的本意就是过滤低质量个人应用，不可能自己提供“互助过审”工具；而社交群聊缺少自动化配对、每日提醒与履约信用分。",
+      "mvpPitch": "做一个轻量化 Web + Android 伴侣工具：采用「积分制互测池」（你认真帮 12 个开发者连续打卡并提交真实反馈截图，解锁自己 App 的 15 人冗余测试队列），自动每日推送打卡提醒并记录连续天数，彻底取代低效手工拉群。",
+      "effort": "1-2-weeks",
+      "signalScore": 86,
+      "tags": [
+        "Android 出海",
+        "独立开发",
+        "互助平台"
+      ],
+      "fingerprint": "google-play-console::google-play-个人开发者新号上架前强制要求至少-12-名测试员连续-14-天活跃参与封闭测试-独立开发者目前只能在论坛和微信群手工拉群换测"
+    },
+    {
+      "id": "2026-w49-ipad-handwriting-dynamic-templates",
+      "week": "2026-W49",
+      "platforms": [
+        "ios"
+      ],
+      "gapType": "missing_feature",
+      "title": "iPad 手写笔记的「动态日期模板 + 低内存安全同步」轻量手写工具",
+      "targetProduct": "Notability / Goodnotes",
+      "missingFeature": "两大老牌手写笔记陷入功能停滞与稳定性滑坡：Notability 缺少可自定义边距的舒适放大书写模式与自动更新日期的动态模板；Goodnotes 桌面同步频报内存不足、文本框编辑和撤销栈错乱。",
+      "evidence": [
+        {
+          "source": "App Store",
+          "quote": "Notability 老用户指出小众竞品已靠更好的放大书写区（可控左边距、不乱跳行）和动态日期模板（新建页自动填当天日期）实现体验反超。",
+          "url": "https://itunes.apple.com/us/review?id=360593530&type=Purple%20Software"
+        },
+        {
+          "source": "App Store",
+          "quote": "Goodnotes 用户吐槽撤销按钮经常错乱顺序、文本框难以复制删除，且桌面同步长期卡死并误报设备内存不足。",
+          "url": "https://itunes.apple.com/us/review?id=1444383602&type=Purple%20Software"
+        }
+      ],
+      "whyIncumbentMissed": "头部产品转向订阅制和 AI 卖点包装，底层手写画布、大文档增量同步与纸张模板系统历史债务沉重，不愿推倒重来。",
+      "mvpPitch": "切入「每日手写计划本 / 学术 PDF 批注」两个细分场景：基于 Apple PencilKit 打造极简原生 iPad 应用，主打动态日期/日程联动模板、可微调的放大书写窗，以及基于标准 PDF + iCloud 增量存储的零卡顿同步。",
+      "effort": "month",
+      "signalScore": 84,
+      "tags": [
+        "iPad",
+        "PencilKit",
+        "手写笔记"
+      ],
+      "fingerprint": "notability-goodnotes::两大老牌手写笔记陷入功能停滞与稳定性滑坡-notability-缺少可自定义边距的舒适放大书写模式与自动更新日期的动态模板-goodnotes-桌面同步频报内存不足-文本框编辑和撤销栈错乱"
+    },
+    {
+      "id": "2026-w49-mobile-vps-unified-control-panel",
+      "week": "2026-W49",
+      "platforms": [
+        "android",
+        "ios"
+      ],
+      "gapType": "cross_platform",
+      "title": "面向多厂商廉价 VPS 的原生移动端运维面板（本地加密密钥 + API 调试台）",
+      "targetProduct": "SolusVM / RackNerd Web 面板",
+      "missingFeature": "大量中小 VPS 厂商沿用老旧的 SolusVM / Virtualizor 网页控制面板，手机浏览器操作极其别扭，缺少多机聚合监控、防误触开关机二次确认与随时排查故障的原始 API 调试台。",
+      "evidence": [
+        {
+          "source": "V2EX",
+          "quote": "开发者因 RackNerd 网页控制面板在手机端极难操作，被迫自写原生 Android 工具来聚合多台 VPS 流量/内存状态、安全重启并内置本地 KeyStore 加密与原始 API 调试台。",
+          "url": "https://www.v2ex.com/t/1261004"
+        }
+      ],
+      "whyIncumbentMissed": "中小 VPS 商家利润薄、直接套用通用 WHMCS/SolusVM 模板，根本不会投入人力开发原生 iOS/Android 客户端；而大型云厂商 App 又不兼容第三方小厂 API。",
+      "mvpPitch": "做一个多驱动插件化的移动端 VPS 管家（首批支持 SolusVM、Virtualizor、Hetzner、Vultr、Cloudflare 状态）：零中转服务器，API Key 仅存于设备 Keychain/KeyStore，提供桌面小组件看流量余量与一键安全重启。",
+      "effort": "1-2-weeks",
+      "signalScore": 81,
+      "tags": [
+        "运维工具",
+        "本地加密",
+        "跨厂商"
+      ],
+      "fingerprint": "solusvm-racknerd-web-面板::大量中小-vps-厂商沿用老旧的-solusvm-virtualizor-网页控制面板-手机浏览器操作极其别扭-缺少多机聚合监控"
+    },
+    {
+      "id": "2026-w49-web-midi-local-piano-practice",
+      "week": "2026-W49",
+      "platforms": [
+        "web"
+      ],
+      "gapType": "bloated",
+      "title": "免订阅、读本地 MIDI 曲库且支持琴键控 A-B 循环的极简网页练琴工具",
+      "targetProduct": "Synthesia / Simply Piano",
+      "missingFeature": "现有练琴应用普遍强绑月度订阅、曲库受限且界面按钮堆砌；电钢琴学习者想要直接加载本地 MIDI 文件夹，并且双手不离开琴键就能通过指定低音键触发难点小节循环反复练习。",
+      "evidence": [
+        {
+          "source": "Hacker News",
+          "quote": "钢琴学习者指出主流实时反馈 App 存在订阅昂贵、曲库受限与功能割裂问题；最受好评的核心功能其实是「本地 MIDI 曲库 + 直接用钢琴键控制片段循环」，且需要克制简洁的 UI。",
+          "url": "https://news.ycombinator.com/item?id=50699112"
+        }
+      ],
+      "whyIncumbentMissed": "商业练琴 App 依靠版权曲库订阅赚钱，天然不愿把重心放在“用户免费导入本地任意 MIDI 文件”上；同时为显得专业堆叠了过多复杂面板。",
+      "mvpPitch": "基于浏览器 Web MIDI API + File System Access API 打造纯前端零后端练琴器（可打包 PWA 离线用）：拖入本地 MIDI 即出瀑布流，支持「等弹对再继续（Wait Mode）」+ 琴键快捷键一键重播当前 4 小节，买断制变现。",
+      "effort": "weekend",
+      "signalScore": 79,
+      "tags": [
+        "Web MIDI",
+        "本地优先",
+        "音乐工具"
+      ],
+      "fingerprint": "synthesia-simply-piano::现有练琴应用普遍强绑月度订阅-曲库受限且界面按钮堆砌-电钢琴学习者想要直接加载本地-midi-文件夹-并且双手不离开琴键就能通过指定低音键触发难点小节循环反复练习"
+    },
+    {
+      "id": "2026-w49-spoken-first-non-latin-language-drill",
+      "week": "2026-W49",
+      "platforms": [
+        "ios",
+        "android"
+      ],
+      "gapType": "missing_feature",
+      "title": "非拉丁语系「口语听力优先 / 可开关注音」的零基础渐进学习工具",
+      "targetProduct": "Duolingo",
+      "missingFeature": "零基础用户学习印地语、日语、阿拉伯语、泰语等非拉丁语系时，刚入门只想先听懂和开口说，但主流语言 App 强制只展示原生文字选项且缺少随时可切换的罗马音/注音辅助，导致入门即劝退。",
+      "evidence": [
+        {
+          "source": "App Store",
+          "quote": "Duolingo 初学者吐槽刚开始学印地语口语时，题目选项却全部强制用印地文字母展示、不给拉丁注音对照，导致用户无法先记住发音和词义就被迫卡在认字环节。",
+          "url": "https://itunes.apple.com/us/review?id=570060128&type=Purple%20Software"
+        }
+      ],
+      "whyIncumbentMissed": "通用多语种大平台采用一套标准化课程引擎跑几十门语言，很难针对非拉丁语系单独设计“先纯听说 + 注音渐隐（Fading Romanization）”的教学路径。",
+      "mvpPitch": "聚焦 2～3 门高频旅游/生活非拉丁语种（如日语/韩语/印地语），做一个「注音渐隐」口袋口语卡 App：首轮 100% 音频 + 注音对照，答对 3 次后自动淡化注音平滑过渡到原生文字，切入旅游与零基础开口刚需。",
+      "effort": "month",
+      "signalScore": 76,
+      "tags": [
+        "语言学习",
+        "细分人群",
+        "移动端"
+      ],
+      "fingerprint": "duolingo::零基础用户学习印地语-日语-阿拉伯语-泰语等非拉丁语系时-刚入门只想先听懂和开口说-但主流语言-app-强制只展示原生文字选项且缺少随时可切换的罗马音"
+    }
+  ]
+}
