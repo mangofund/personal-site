@@ -52,20 +52,24 @@ onUnmounted(() => { if (hcStop) hcStop() })
 <!-- LATEST-START:以下由 scripts/gen-seo.mjs 构建时自动生成,勿手工改 -->
     <div class="home-head">
       <h1>最新文章</h1>
-      <nav class="home-topics" aria-label="文章栏目"><a class="home-topic" href="/archive?category=AI">AI<span>76</span></a><a class="home-topic" href="/investment/">投资<span>29</span></a><a class="home-topic" href="/thinking/">思考<span>7</span></a><a class="home-topic is-all" href="/archive">全部 113 篇 →</a></nav>
+      <nav class="home-topics" aria-label="文章栏目"><a class="home-topic" href="/archive?category=AI">AI<span>77</span></a><a class="home-topic" href="/investment/">投资<span>29</span></a><a class="home-topic" href="/thinking/">思考<span>7</span></a><a class="home-topic is-all" href="/archive">全部 114 篇 →</a></nav>
     </div>
     <div class="article-list latest-grid">
     <div class="home-carousel" data-carousel>
       <div class="hc-stage">
-        <a class="hc-slide is-active" href="/ai/trends/addy-osmani-critical-thinking"><img class="hc-img" src="/images/2026-11-30-addy-osmani-critical-thinking-cover-photo.jpg" alt="Agent 干的活越多，批判性思维越不能丢" loading="eager" fetchpriority="high" decoding="async" /></a>
+        <a class="hc-slide is-active" href="/ai/trends/tuanle-addictive-storytelling"><img class="hc-img" src="/images/2026-12-01-tuanle-addictive-storytelling-cover-scrapbook.jpg" alt="让人停不下来的视频，背后是五步心理套路" loading="eager" fetchpriority="high" decoding="async" /></a>
+        <a class="hc-slide" href="/ai/trends/addy-osmani-critical-thinking"><img class="hc-img" src="/images/2026-11-30-addy-osmani-critical-thinking-cover-photo.jpg" alt="Agent 干的活越多，批判性思维越不能丢" loading="lazy" decoding="async" /></a>
         <a class="hc-slide" href="/ai/trends/ai-steals-google-ecommerce-business"><img class="hc-img" src="/images/ai-steals-google-ecommerce-business-cover.jpg" alt="AI正在抢走谷歌和电商平台的生意" loading="lazy" decoding="async" /></a>
-        <a class="hc-slide" href="/ai/trends/cybertruck-sales-halved-price-hike"><img class="hc-img" src="/images/cybertruck-sales-halved-price-hike-cover.jpg" alt="Cybertruck销量近乎腰斩后，特斯拉又涨价了" loading="lazy" decoding="async" /></a>
         <button class="hc-arrow hc-prev" type="button" aria-label="上一篇">‹</button>
         <button class="hc-arrow hc-next" type="button" aria-label="下一篇">›</button>
         <div class="hc-dots"><button class="hc-dot is-active" type="button" aria-label="第 1 篇"></button><button class="hc-dot" type="button" aria-label="第 2 篇"></button><button class="hc-dot" type="button" aria-label="第 3 篇"></button></div>
       </div>
       <div class="hc-panels">
-        <a class="hc-panel is-active" href="/ai/trends/addy-osmani-critical-thinking">
+        <a class="hc-panel is-active" href="/ai/trends/tuanle-addictive-storytelling">
+          <span class="article-card-meta"><span class="article-card-cat">AI</span><time datetime="2026-12-01">2026.12.01</time></span>
+          <strong>让人停不下来的视频，背后是五步心理套路</strong><small>Tuan Le 的爆款视频心理学：日料店从两三百播放到 180 万，只改了故事。停、留、感、收、传五步，让人停不下来、看完还想转发。</small>
+        </a>
+        <a class="hc-panel" href="/ai/trends/addy-osmani-critical-thinking">
           <span class="article-card-meta"><span class="article-card-cat">AI</span><time datetime="2026-11-30">2026.11.30</time></span>
           <strong>Agent 干的活越多，批判性思维越不能丢</strong><small>Addy Osmani 写给重度使用 Agent 的工程师：活可以外包，判断不能——认知卸载、认知投降与验证习惯。</small>
         </a>
@@ -73,19 +77,15 @@ onUnmounted(() => { if (hcStop) hcStop() })
           <span class="article-card-meta"><span class="article-card-cat">AI</span><time datetime="2026-11-30">2026.11.30</time></span>
           <strong>AI正在抢走谷歌和电商平台的生意</strong><small>2026 年黑五，美国线上花了 131 亿美元，AI 渠道转化率高出 68%。但这笔钱有多少真是 AI 创造的需求？从换机、眼镜到购物入口，看 AI 到底在抢谁的生意。</small>
         </a>
-        <a class="hc-panel" href="/ai/trends/cybertruck-sales-halved-price-hike">
-          <span class="article-card-meta"><span class="article-card-cat">AI</span><time datetime="2026-11-30">2026.11.30</time></span>
-          <strong>Cybertruck销量近乎腰斩后，特斯拉又涨价了</strong><small>美国销量从 2024 年 38,965 辆跌到 2025 年 20,237 辆，少了 48.1%，特斯拉却把 Cybertruck 涨到只剩 114,990 美元顶配可订。从百万预约讲起，看价格、配置和销量三条线是怎么走偏的。</small>
-        </a>
       </div>
     </div>
+      <a class="article-card" href="/ai/trends/cybertruck-sales-halved-price-hike">
+        <img class="article-card-thumb" src="/images/cybertruck-sales-halved-price-hike-cover.jpg" alt="Cybertruck销量近乎腰斩后，特斯拉又涨价了" loading="lazy" decoding="async" />
+        <div class="article-card-body"><span class="article-card-meta"><span class="article-card-cat">AI</span><time datetime="2026-11-30">2026.11.30</time></span><strong>Cybertruck销量近乎腰斩后，特斯拉又涨价了</strong></div>
+      </a>
       <a class="article-card" href="/ai/trends/uber-agent-skills-evals">
         <img class="article-card-thumb" src="/images/2026-11-30-uber-agent-skills-evals-cover-photo.jpg" alt="Uber 每月如何评估 100 万次 Agent Skill 调用" loading="lazy" decoding="async" />
         <div class="article-card-body"><span class="article-card-meta"><span class="article-card-cat">AI</span><time datetime="2026-11-30">2026.11.30</time></span><strong>Uber 每月如何评估 100 万次 Agent Skill 调用</strong></div>
-      </a>
-      <a class="article-card" href="/ai/trends/iphone-duo-screen-crack">
-        <img class="article-card-thumb" src="/images/iphone-duo-screen-crack-cover.jpg" alt="苹果折叠屏直播时裂开漏液，15999元的首代产品为什么这么脆？" loading="lazy" decoding="async" />
-        <div class="article-card-body"><span class="article-card-meta"><span class="article-card-cat">AI</span><time datetime="2026-11-30">2026.11.30</time></span><strong>苹果折叠屏直播时裂开漏液，15999元的首代产品为什么这么脆？</strong></div>
       </a>
       <a class="article-card" href="/ai/trends/claude-search-surge">
         <img class="article-card-thumb" src="/images/claude-search-surge/fig01_gt_compare.png" alt="Claude 搜索热度是 OpenAI 的 13 倍？开发者为什么都在用 Claude" loading="lazy" decoding="async" />
@@ -97,12 +97,12 @@ onUnmounted(() => { if (hcStop) hcStop() })
       </a>
     </div>
     <ul class="latest-rows">
+      <li><a href="/ai/trends/iphone-duo-screen-crack"><span class="latest-row-head"><span class="latest-row-title">苹果折叠屏直播时裂开漏液，15999元的首代产品为什么这么脆？</span><span class="latest-row-date">· <time datetime="2026-11-30">2026.11.30</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/iphone-duo-screen-crack-cover.jpg" alt="苹果折叠屏直播时裂开漏液，15999元的首代产品为什么这么脆？" loading="lazy" decoding="async" /><span class="latest-row-desc">11月29日，一段韩国女主播的直播录屏冲上微博热搜第一：展开 iPhone Duo 时屏幕裂开漏液。上市仅37天，从澳大利亚到中国再到韩国，多名消费者报告了高度相似的故障。15999元的首代折叠屏，问题可能出在苹果最引以为傲的铰链上。</span></span></a></li>
       <li><a href="/investment/lab-monkey-260k"><span class="latest-row-head"><span class="latest-row-title">实验猴一只报价26万元</span><span class="latest-row-date">· <time datetime="2026-11-29">2026.11.29</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/lab-monkey-260k/cover.jpg" alt="实验猴一只报价26万元" loading="lazy" decoding="async" /><span class="latest-row-desc">一只食蟹猴报价 26 万元，58 只就是 1508 万。价格一年半翻了近三倍，背后是母猴老龄化、供应断档与创新药订单回暖。</span></span></a></li>
       <li><a href="/investment/deposit-50-trillion"><span class="latest-row-head"><span class="latest-row-title">50 万亿存款到期，九成留在了银行？</span><span class="latest-row-date">· <time datetime="2026-11-29">2026.11.29</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/2026-11-29-deposit-50-trillion-cover-photo.jpg" alt="50 万亿存款到期，九成留在了银行？" loading="lazy" decoding="async" /><span class="latest-row-desc">2026 年约 50 万亿定期存款到期，约九成留在银行体系。但三家机构口径不同，温彬的 90%–95% 只算前三季度居民资金。本文拆解“九成”到底怎么算、流出的钱去了哪。</span></span></a></li>
       <li><a href="/investment/chinext-rally-1161"><span class="latest-row-head"><span class="latest-row-title">创业板一天涨11.61%，年内还跌23.7%</span><span class="latest-row-date">· <time datetime="2026-11-28">2026.11.28</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/2026-11-28-chinext-rally-cover-photo.jpg" alt="创业板一天涨11.61%，年内还跌23.7%" loading="lazy" decoding="async" /><span class="latest-row-desc">11 月 27 日，创业板单日暴涨 11.61%，但年内仍跌 23.7%。午间国常会首次同时点名国家队与中央汇金的类平准基金，把一场超跌反弹点成了全市场井喷。本文拆解这次表述新在哪、类平准基金怎么运转，以及“抄底力度已超 924”这个说法到底站不站得住脚。</span></span></a></li>
       <li><a href="/ai/trends/gpt6-quantum-gravity"><span class="latest-row-head"><span class="latest-row-title">斯坦福学者用GPT-6花了4亿token探路量子引力</span><span class="latest-row-date">· <time datetime="2026-11-27">2026.11.27</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/2026-11-27-gpt6-quantum-gravity-cover-shi-tu.jpg" alt="斯坦福学者用GPT-6花了4亿token探路量子引力" loading="lazy" decoding="async" /><span class="latest-row-desc">斯坦福学者 Chandrasekaran 用 GPT-6 Astra 烧掉 4 亿 token，交出一份 83 页的量子引力候选方案。账其实不贵，框架也不是大一统——它离真正的检验还隔着三道墙。</span></span></a></li>
       <li><a href="/investment/spacex-two-shares-trump-account"><span class="latest-row-head"><span class="latest-row-title">马斯克送孩子的两股SpaceX股票，到底值多少钱</span><span class="latest-row-date">· <time datetime="2026-11-27">2026.11.27</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/spacex-two-shares-trump-account/cover.jpg" alt="马斯克送孩子的两股SpaceX股票，到底值多少钱" loading="lazy" decoding="async" /><span class="latest-row-desc">马斯克给每个美国孩子两股 SpaceX 股票，名义 180 亿美元。但只有激活的特朗普账户能拿到，股票还要锁 5 年，成年取现还要缴税。</span></span></a></li>
-      <li><a href="/investment/trump-shenzhen-tariffs"><span class="latest-row-head"><span class="latest-row-title">特朗普刚夸完深圳，转身就想对华加20%关税？</span><span class="latest-row-date">· <time datetime="2026-11-26">2026.11.26</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/trump-tariffs/cover.jpg" alt="特朗普刚夸完深圳，转身就想对华加20%关税？" loading="lazy" decoding="async" /><span class="latest-row-desc">特朗普刚夸完深圳干净无瑕，六天后 USTR 就对华提出最高 20% 的关税方案。20% 从哪来、手机和餐盘为什么待遇不同、40% 又在什么情况下才会用？</span></span></a></li>
     </ul>
     <!-- LATEST-END -->
   </section>
