@@ -13,3 +13,4 @@ docs/.vitepress/latest-posts.json
 docs/.vitepress/en-latest-posts.json
 .dev.vars
 .wrangler/
+tmp/
