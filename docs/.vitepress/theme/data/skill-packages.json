@@ -36,15 +36,6 @@
     "zipPath": "/skills/zips/anatomy.zip"
   },
   {
-    "id": "cover_image_gen",
-    "dir": "cover_image_gen",
-    "promptName": "cover_image_gen",
-    "zipSkillEntry": "cover-image-gen/SKILL.md",
-    "zipFile": "cover-image-gen.zip",
-    "promptPath": "/skills/sources/cover_image_gen/SKILL.md",
-    "zipPath": "/skills/zips/cover-image-gen.zip"
-  },
-  {
     "id": "custom_connector_setup",
     "dir": "custom_connector_setup",
     "promptName": "custom_connector_setup",
@@ -187,15 +178,6 @@
     "zipFile": "data-analysis.zip",
     "promptPath": "/skills/sources/data-analysis/SKILL.md",
     "zipPath": "/skills/zips/data-analysis.zip"
-  },
-  {
-    "id": "desk_watercolor",
-    "dir": "desk_watercolor",
-    "promptName": "暖纸水彩插画",
-    "zipSkillEntry": "desk_watercolor/SKILL.md",
-    "zipFile": "desk_watercolor.zip",
-    "promptPath": "/skills/sources/desk_watercolor/SKILL.md",
-    "zipPath": "/skills/zips/desk_watercolor.zip"
   },
   {
     "id": "landing-page-design",

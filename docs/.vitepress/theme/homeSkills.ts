@@ -113,8 +113,6 @@ export const SKILL_TYPE_FILTERS: readonly SkillFilterOption[] = [
   { id: 'site-build', labelZh: '建站', labelEn: 'Site build', skillIds: ['personal-site-build', 'website-launch-check'] },
   { id: 'diagram', labelZh: '图解', labelEn: 'Diagram', skillIds: ['diagram-design'] },
   { id: 'anatomy', labelZh: '解剖', labelEn: 'Anatomy', skillIds: ['anatomy'] },
-  { id: 'cover', labelZh: '封面', labelEn: 'Cover', skillIds: ['cover_image_gen'] },
-  { id: 'illustration', labelZh: '插图', labelEn: 'Illustration', skillIds: ['desk_watercolor'] },
   { id: 'connector', labelZh: '连接', labelEn: 'Connector', skillIds: ['custom_connector_setup'] },
   { id: 'haiwai', labelZh: '出海', labelEn: 'Overseas', skillIds: ['haiwai-new-keyword-launch', 'haiwai-monetize-convert'] },
   { id: 'coding', labelZh: '开发', labelEn: 'Development', skillIds: ['ai-project-delivery'] },
@@ -129,13 +127,13 @@ export const SKILL_SCENE_FILTERS: readonly SkillFilterOption[] = [
     id: 'site',
     labelZh: '官网内容',
     labelEn: 'Site content',
-    skillIds: ['de-ai-writing', 'content-repurpose', 'koubo-storyboard', 'diagram-design', 'cover_image_gen', 'desk_watercolor', 'personal-site-build', 'website-launch-check', 'frontend-design', 'ui-design-refs', 'landing-page-design', 'impeccable']
+    skillIds: ['de-ai-writing', 'content-repurpose', 'koubo-storyboard', 'diagram-design', 'personal-site-build', 'website-launch-check', 'frontend-design', 'ui-design-refs', 'landing-page-design', 'impeccable']
   },
   {
     id: 'figures',
     labelZh: '插图',
     labelEn: 'Figures',
-    skillIds: ['diagram-design', 'anatomy', 'desk_watercolor']
+    skillIds: ['diagram-design', 'anatomy']
   }
 ]
 
@@ -176,7 +174,7 @@ export interface HomeSkill {
   /** 技能包 ZIP，相对站点根路径 */
   zipPath: string
   zipFile: string
-  /** 有详情页时为站内 slug，不含语言前缀，例如 skills/cover-image-gen */
+  /** 有详情页时为站内 slug，不含语言前缀，例如 skills/de-ai-writing */
   detailSlug?: string
   detail?: SkillDetailCopy
   /** 来源徽章：不填不显示 */
@@ -256,12 +254,12 @@ export const homeSkills: HomeSkill[] = [
       ],
       unfitZh: [
         '从零起标题和选题。用 brainstorming',
-        '要的是封面图。用 cover_image_gen',
+        '要给内容配实拍图加代码排字。用 shi-tu-pei-wen',
         '把一篇旧文改成多平台版本。用 content-repurpose'
       ],
       unfitEn: [
         'Starting from zero on topics and titles. Use brainstorming',
-        'You need a cover image. Use cover_image_gen',
+        'You need a real photo with code-rendered captions. Use shi-tu-pei-wen',
         'Adapting one piece into multi-platform versions. Use content-repurpose'
       ],
       sampleZh: '按我的风格档案写一篇公众号草稿：讲 AI 搜索热度，短句一句一件事，拒绝无动词对仗金句。',
@@ -384,12 +382,12 @@ export const homeSkills: HomeSkill[] = [
       ],
       unfitZh: [
         '要可交互的拆解。用 anatomy',
-        '要封面图。用 cover_image_gen',
+        '要给实拍照片排字配文。用 shi-tu-pei-wen',
         '画 UI 界面。用 frontend-design'
       ],
       unfitEn: [
         'You need an interactive cutaway. Use anatomy',
-        'You need a cover image. Use cover_image_gen',
+        'You need a real photo with code-rendered text. Use shi-tu-pei-wen',
         'You need UI screens. Use frontend-design'
       ],
       sampleZh: '画一张 AI Agent 系统架构图：四层结构，站内品牌配色，输出自包含 HTML。',
@@ -448,12 +446,12 @@ export const homeSkills: HomeSkill[] = [
       ],
       unfitZh: [
         '要静态结构图。用 diagram-design',
-        '要封面。用 cover_image_gen',
+        '要给实拍照片排字配文。用 shi-tu-pei-wen',
         '要 UI 界面。用 ai-ui-design'
       ],
       unfitEn: [
         'You need a static diagram. Use diagram-design',
-        'You need a cover. Use cover_image_gen',
+        'You need a real photo with code-rendered text. Use shi-tu-pei-wen',
         'You need UI screens. Use ai-ui-design'
       ],
       sampleZh: '把 RAG 的检索流程画成一台等轴测小仪器：转动的旋钮是 top-k，表盘显示召回率。',
@@ -467,143 +465,6 @@ export const homeSkills: HomeSkill[] = [
         'Choose Copy skill and hand it to your agent.',
         'Name the technical idea and the key numbers.',
         'Click around in the browser and check the parts move with the numbers.'
-      ]
-    }
-  },
-  {
-    id: 'cover_image_gen',
-    nameZh: '封面图生成',
-    nameEn: 'Cover Image Generation',
-    pitchZh: '3D 纸雕黏土风封面，同题三版，逐字验过再交付。',
-    pitchEn: 'Paper-craft clay covers, three versions, Chinese title checked.',
-    ...skillType('cover'),
-    image: '/images/skills/cover_image_gen.jpg',
-    video: '/videos/skills-series/02-cover.mp4',
-    imageWidth: SKILL_IMAGE_WIDTH,
-    imageHeight: SKILL_IMAGE_HEIGHT,
-    imageAltZh: '封面图生成示意：3D 纸雕黏土风，中文标题是封面图生成',
-    imageAltEn: 'Paper-craft clay cover with the Chinese title 封面图生成',
-    ...skillFiles('cover_image_gen'),
-    detailSlug: 'skills/cover-image-gen',
-    detail: {
-      metaZh: 'cover_image_gen · 个人演示',
-      metaEn: 'cover_image_gen · personal demo',
-      leadZh: '把定好的中文标题做成网站、公众号或 X 的封面。固定 3D 纸雕黏土风，同一题出三版构图，标题逐字验过再交付。',
-      leadEn:
-        'Turn a finished Chinese title into a cover for the site, WeChat, or X. The look stays 3D paper-craft and clay: three compositions, then a character-by-character check.',
-      gainsZh: [
-        '固定的 3D 纸雕与黏土风封面',
-        '同一中文标题的 3 版构图',
-        '标题逐字验收后，再交付 JPG'
-      ],
-      gainsEn: [
-        'A cover locked to the 3D paper-craft and clay style',
-        'Three compositions of the same Chinese title',
-        'A character-by-character check, then a JPG'
-      ],
-      fitZh: [
-        '网站、公众号、X 推文需要一张头图',
-        '标题已经定了，想直接出图',
-        '文章头图或技能卡片要统一的主视觉'
-      ],
-      fitEn: [
-        'You need a header for the site, a WeChat post, or an X post',
-        'The title is already set and you want the image',
-        'An article or a skill card needs one consistent main visual'
-      ],
-      unfitZh: [
-        '正文里的静态结构图。用 diagram-design',
-        '可交互的等轴测拆解。用 anatomy',
-        '改文案口吻。用去AI味写作',
-        '主标题是英文。这套流程按中文大标题逐字验收'
-      ],
-      unfitEn: [
-        'Static diagrams in the body. Use diagram-design',
-        'Interactive isometric cutaways. Use anatomy',
-        'Rewriting the voice of the copy. Use De-AI Writing',
-        'A cover whose main title is English. This flow checks Chinese characters one by one'
-      ],
-      sampleZh:
-        "做网站封面。风格用 3D 纸雕黏土风。标题 '封面图生成'，黄底高亮 '封面'。场景：暖色桌面上的黏土字。出 3 版，中文逐字验收。",
-      sampleEn:
-        "Make a site cover in the 3D paper-craft clay style. Title '封面图生成', highlight '封面' on yellow. Scene: clay letters on a warm desk. Three compositions, then check every Chinese character.",
-      stepsZh: [
-        '点「复制技能」，把整段技能文本交给 Grok Bot 或 Cursor。',
-        '用上面这句话说明标题、黄底高亮的词，以及封面用在哪。',
-        '收回三版构图，对一下标题每一个字，再选一张用。'
-      ],
-      stepsEn: [
-        'Choose Copy skill, then paste the text into Grok Bot or Cursor.',
-        'Use the line above for the title, the words highlighted on yellow, and where the cover will go.',
-        'Check every character on the three compositions, then pick one.'
-      ]
-    }
-  },
-  {
-    id: 'desk_watercolor',
-    nameZh: '暖纸水彩插画',
-    nameEn: 'Warm Paper Watercolor',
-    pitchZh: '暖纸水彩手绘插画：水彩墨线、琥珀色调、单一橙色点缀。',
-    pitchEn: 'Warm paper watercolor illustrations: ink and wash, amber tones, one orange accent.',
-    ...skillType('illustration'),
-    image: '/images/skills/desk_watercolor.jpg',
-    video: '/videos/skills-series/03-watercolor.mp4',
-    imageWidth: SKILL_IMAGE_WIDTH,
-    imageHeight: SKILL_IMAGE_HEIGHT,
-    imageAltZh: '暖纸水彩插画示意：3D 纸雕黏土风，中文标题是暖纸水彩插画',
-    imageAltEn: 'Paper-craft clay card with the Chinese title 暖纸水彩插画',
-    ...skillFiles('desk_watercolor'),
-    detailSlug: 'skills/desk-watercolor',
-    detail: {
-      metaZh: 'desk_watercolor · 个人演示',
-      metaEn: 'desk_watercolor · personal demo',
-      leadZh: '暖纸水彩手绘风插画：水彩加墨线画在米色纸上，琥珀色调，全图只有一个橙色点缀。给文章、X 帖和网站配一张安静的手绘图，要写字时带短句手写字，逐字验过再交付。',
-      leadEn:
-        'Warm hand-drawn watercolor illustrations: ink and wash on cream paper, an amber palette, and exactly one orange accent. A quiet hand-drawn figure for articles, X posts, and the site, with short handwritten text when asked.',
-      gainsZh: [
-        '固定的暖纸水彩风：水彩墨线、米色纸纹、毛边',
-        '单一橙色点缀，视线落点明确',
-        '可带短句手写字，逐字验收后交付 JPG'
-      ],
-      gainsEn: [
-        'A locked warm-paper watercolor look: ink and wash, cream paper grain, deckled edges',
-        'One orange accent that carries the eye',
-        'Optional short handwritten text, checked character by character, delivered as JPG'
-      ],
-      fitZh: [
-        '公众号、网站文章要一张手绘风配图',
-        'X 帖想配一张安静的氛围图',
-        '图里要带一句手写短句或小标签'
-      ],
-      fitEn: [
-        'A WeChat or site article needs a hand-drawn figure',
-        'An X post wants a quiet, atmospheric image',
-        'The image needs one short handwritten line or label'
-      ],
-      unfitZh: [
-        '要带大标题的封面。用 cover_image_gen',
-        '要讲结构的静态图解。用 diagram-design',
-        '可交互的等轴测拆解。用 anatomy',
-        '照片级写实图。这套是手绘水彩'
-      ],
-      unfitEn: [
-        'You need a cover built around a big title. Use cover_image_gen',
-        'You need a structural diagram. Use diagram-design',
-        'You need an interactive isometric cutaway. Use anatomy',
-        'You need photorealism. This is hand-drawn watercolor'
-      ],
-      sampleZh: '用水彩风画一张文章配图：窗边书桌，摊开的笔记本上画着一条上升曲线，旁边一个芒果，纸上不要字。',
-      sampleEn:
-        'Draw an article figure in the watercolor style: a desk by a lattice window, an open notebook with a rising curve, one mango beside it, no text on the papers.',
-      stepsZh: [
-        '点「复制技能」，把整段技能文本交给 Agent。',
-        '说明场景、点缀物和光线；要写字时给出原文和落点。',
-        '收图后逐项验收：色调、点缀、纸纹毛边，带字的逐字对。'
-      ],
-      stepsEn: [
-        'Choose Copy skill, then hand the text to your agent.',
-        'Describe the scene, the accent object, and the light; give exact text and placement when you want words.',
-        'Check the result: palette, single accent, paper grain and edges, and every character when text was requested.'
       ]
     }
   },
@@ -1486,12 +1347,12 @@ export const homeSkills: HomeSkill[] = [
       ],
       unfitZh: [
         '从零按风格写新稿。用 de-ai-writing',
-        '只要封面图。用 cover_image_gen',
+        '要给实拍照片排字配文。用 shi-tu-pei-wen',
         '头脑风暴选题。用 brainstorming'
       ],
       unfitEn: [
         'You need a new draft in your voice from zero. Use de-ai-writing',
-        'You just need a cover. Use cover_image_gen',
+        'You need a real photo with code-rendered text. Use shi-tu-pei-wen',
         'You need topic brainstorming. Use brainstorming'
       ],
       sampleZh: '把这篇访谈转写拆成：一条 X 长帖、一篇公众号草稿、3 条短帖，保留受访者原话。',
@@ -2068,12 +1929,12 @@ export const homeSkills: HomeSkill[] = [
       ],
       unfitZh: [
         '只要去机器词润色。用 de-ai-writing',
-        '只要一张封面大图。用 cover_image_gen',
+        '只要给实拍照片排字配文。用 shi-tu-pei-wen',
         '纯 API/教程步骤清单，不需要叙事'
       ],
       unfitEn: [
         'You only need machine-tone cleanup. Use de-ai-writing',
-        'You only need a cover image. Use cover_image_gen',
+        'You only need a real photo with code-rendered text. Use shi-tu-pei-wen',
         'Pure API/tutorial steps with no narrative'
       ],
       sampleZh: '按口播分镜，把这篇币安安全事件官网稿改成口播正文 + 分镜表。',
@@ -2128,7 +1989,6 @@ const SKILL_POPULAR_IDS = [
   'personal-site-build',
   'browser-automation',
   'data-analysis',
-  'cover_image_gen',
   'custom_connector_setup',
   'haiwai-monetize-convert',
   'ui-design-refs',
@@ -2141,7 +2001,6 @@ const SKILL_POPULAR_IDS = [
   'systematic-debugging',
   'verification-before-completion',
   'writing-plans',
-  'desk_watercolor',
   'zhishuo',
   'xu-qiu-fang-tan',
   'shi-tu-pei-wen'

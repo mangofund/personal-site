@@ -15,9 +15,9 @@ pageClass: skill-browse
 - [出海新词上站](/skills/overseas-new-keyword-launch)：把待验证的搜索需求转成可发布的落地页，并规划上线后的 SEO/GEO 验证。
 - [出海变现转化](/skills/haiwai-monetize-convert)：假生成、锚定定价、留存入口与 Stripe 埋点风控，提升付费转化。
 
-## 下载
+## 下载（免费 · `$0`）
 
-[下载出海包 ZIP](/skills/zips/overseas-bundle.zip)
+[免费下载出海包 ZIP](/skills/zips/overseas-bundle.zip)（使用须遵守[服务条款](/terms)与[隐私政策](/privacy)）
 
 包里有两个技能的完整文件（各技能的 SKILL.md 与 references），根目录附一份 README，说明成员清单与安装方法。
 

@@ -14,8 +14,10 @@ Do something useful for yourself and for other people. Keep a Plan B, and leave 
 
 This site is maintained by pro (PRO的茶里芒果 / Pro's MangoFund), sharing personal research and practical notes on AI, investing, products, and technology.
 
+- Support & Contact Email: [jeffreylsp@gmail.com](mailto:jeffreylsp@gmail.com)
 - [GitHub: mangofund](https://github.com/mangofund)
 - [X: @PRO_AI_99T](https://x.com/PRO_AI_99T)
+- [Terms of Service & Acceptable Use Policy](/en/terms) · [Privacy Policy](/en/privacy)
 
 Check each article's publication date and linked sources for information that may have changed.
 

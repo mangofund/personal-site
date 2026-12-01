@@ -121,6 +121,7 @@ watch(() => props.skillId, trackView)
       <div class="skill-hero-copy">
         <p class="skill-kicker">
           <span class="skill-chip">{{ pick(skill.chipZh, skill.chipEn) }}</span>
+          <span class="skill-chip">{{ pick('免费 · $0', 'Free · $0') }}</span>
           <span class="skill-meta">{{ pick(detail.metaZh, detail.metaEn) }}</span>
         </p>
         <p v-if="sourceLabel()" class="skill-source">{{ sourceLabel() }}</p>
@@ -146,6 +147,14 @@ watch(() => props.skillId, trackView)
           <SkillLike :skill-id="skill.id" />
           <a class="skill-back" :href="listHref">{{ pick('返回技能列表', 'Back to skills') }}</a>
         </div>
+        <p style="margin:12px 0 0;color:var(--vp-c-text-2);font-size:12.5px;line-height:1.5;">
+          <template v-if="isEnglish">
+            Free download ($0). Governed by our <a :href="withBase('/en/terms')">Terms of Service</a> &amp; <a :href="withBase('/en/privacy')">Privacy Policy</a> · Support: <a href="mailto:jeffreylsp@gmail.com">jeffreylsp@gmail.com</a>
+          </template>
+          <template v-else>
+            免费下载（$0）。使用请遵守<a :href="withBase('/terms')">服务条款</a>与<a :href="withBase('/privacy')">隐私政策</a> · 支持联系：<a href="mailto:jeffreylsp@gmail.com">jeffreylsp@gmail.com</a>
+          </template>
+        </p>
       </div>
     </div>
 

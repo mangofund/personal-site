@@ -16,9 +16,9 @@ Writing usually gets stuck in three places: a draft that reads machine-made, ide
 - [Speak Directly](/en/skills/zhishuo): Conclusion first, reasons after: one thing per sentence, numbers instead of adjectives.
 - [Spoken Storyboard](/en/skills/koubo-storyboard): Turn research into a spoken long-form script with evidence-frame illustrations for video and X Articles.
 
-## Download
+## Download (Free · `$0`)
 
-[Download the Writing Bundle ZIP](/skills/zips/writing-bundle.zip)
+[Download the Writing Bundle ZIP (Free)](/skills/zips/writing-bundle.zip) — governed by our [Terms of Service](/en/terms) and [Privacy Policy](/en/privacy).
 
 The ZIP contains the full files of all three skills (each skill's SKILL.md, skill.yaml, and bundled files), with a README at the root listing the members and how to install them.
 

@@ -19,12 +19,13 @@ const streamlyricStoreUrl = 'https://chromewebstore.google.com/detail/streamlyri
     <a class="skill-thumb" :href="storeUrl" target="_blank" rel="noopener">
       <img :src="xmadeImg" alt="XMade：一键下载 X 上的推文、视频和长文" width="800" height="450" loading="eager" decoding="async" />
     </a>
-    <h2 class="skill-title"><a :href="storeUrl" target="_blank" rel="noopener">XMade</a></h2>
-    <p class="skill-pitch">Chrome 扩展：一键下载 X 上的推文、视频和长文，整理好直接推送到微信公众号草稿。我自己每天在用的工具。</p>
+    <h2 class="skill-title"><a :href="storeUrl" target="_blank" rel="noopener">XMade / XShare</a></h2>
+    <p class="skill-pitch">本地优先 Chrome 扩展：一键保存 X 推文、原图、高清视频与长文，并可生成分享海报卡片。基础版免费，可选 Pro 升级（月度 $2/月、年度 $14/年、终身买断 $28，由 Creem 处理支付）。</p>
     <div class="skill-foot">
-      <span class="skill-chip">Chrome 扩展</span>
+      <span class="skill-chip">Chrome 扩展 · 免费 + Pro</span>
       <div class="skill-controls">
         <a class="skill-zip" :href="storeUrl" target="_blank" rel="noopener">去 Chrome 应用店安装 →</a>
+        <a class="skill-zip" href="/terms">定价与条款 →</a>
       </div>
     </div>
   </article>

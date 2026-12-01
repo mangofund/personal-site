@@ -15,8 +15,10 @@ description: 持续研究 AI、投资、产品与技术,记录自己如何理解
 
 本站由 pro（PRO的茶里芒果 / Pro's MangoFund）维护，记录个人对 AI、投资、产品与技术的研究和实践。
 
+- 支持与联系邮箱：[jeffreylsp@gmail.com](mailto:jeffreylsp@gmail.com)
 - [GitHub：mangofund](https://github.com/mangofund)
 - [X：@PRO_AI_99T](https://x.com/PRO_AI_99T)
+- [服务条款（含可接受使用政策）](/terms) · [隐私政策](/privacy)
 - [英文介绍](/en/about/)
 
 投资栏目是个人研究笔记，不构成投资建议。阅读时请结合文章发布日期与文中来源，核对可能变化的信息。

@@ -17,12 +17,13 @@ const storeUrl = 'https://chromewebstore.google.com/detail/xmade-twitter-video-d
     <a class="skill-thumb" :href="storeUrl" target="_blank" rel="noopener">
       <img :src="xmadeImg" alt="XMade: one-click download of posts, videos, and long articles from X" width="800" height="450" loading="eager" decoding="async" />
     </a>
-    <h2 class="skill-title"><a :href="storeUrl" target="_blank" rel="noopener">XMade</a></h2>
-    <p class="skill-pitch">A Chrome extension that downloads posts, videos, and long articles from X, then sends them to WeChat Official Account drafts. It is a tool I use every day.</p>
+    <h2 class="skill-title"><a :href="storeUrl" target="_blank" rel="noopener">XMade / XShare</a></h2>
+    <p class="skill-pitch">A local-first Chrome extension for saving posts, images, videos, and long articles from X and rendering share cards locally. Free core tier with optional Pro plans ($2/month, $14/year, or $28 lifetime, billed via Creem).</p>
     <div class="skill-foot">
-      <span class="skill-chip">Chrome Extension</span>
+      <span class="skill-chip">Chrome Extension · Free + Pro</span>
       <div class="skill-controls">
         <a class="skill-zip" :href="storeUrl" target="_blank" rel="noopener">Install from the Chrome Web Store →</a>
+        <a class="skill-zip" href="/en/terms">Pricing &amp; Terms →</a>
       </div>
     </div>
   </article>

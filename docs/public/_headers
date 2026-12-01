@@ -829,6 +829,12 @@
 /en/investment/tesla/q3-earnings-preview/
   Cache-Control: public, max-age=0, must-revalidate
 
+/en/privacy
+  Cache-Control: public, max-age=0, must-revalidate
+
+/en/privacy/
+  Cache-Control: public, max-age=0, must-revalidate
+
 /en/projects
   Cache-Control: public, max-age=0, must-revalidate
 
@@ -871,12 +877,6 @@
 /en/skills/content-repurpose/
   Cache-Control: public, max-age=0, must-revalidate
 
-/en/skills/cover-image-gen
-  Cache-Control: public, max-age=0, must-revalidate
-
-/en/skills/cover-image-gen/
-  Cache-Control: public, max-age=0, must-revalidate
-
 /en/skills/custom-connectors-mcp
   Cache-Control: public, max-age=0, must-revalidate
 
@@ -893,12 +893,6 @@
   Cache-Control: public, max-age=0, must-revalidate
 
 /en/skills/de-ai-writing/
-  Cache-Control: public, max-age=0, must-revalidate
-
-/en/skills/desk-watercolor
-  Cache-Control: public, max-age=0, must-revalidate
-
-/en/skills/desk-watercolor/
   Cache-Control: public, max-age=0, must-revalidate
 
 /en/skills/diagram-design
@@ -1037,6 +1031,12 @@
   Cache-Control: public, max-age=0, must-revalidate
 
 /en/sponsor/
+  Cache-Control: public, max-age=0, must-revalidate
+
+/en/terms
+  Cache-Control: public, max-age=0, must-revalidate
+
+/en/terms/
   Cache-Control: public, max-age=0, must-revalidate
 
 /en/thinking
@@ -1384,12 +1384,6 @@
 /skills/content-repurpose/
   Cache-Control: public, max-age=0, must-revalidate
 
-/skills/cover-image-gen
-  Cache-Control: public, max-age=0, must-revalidate
-
-/skills/cover-image-gen/
-  Cache-Control: public, max-age=0, must-revalidate
-
 /skills/custom-connectors-mcp
   Cache-Control: public, max-age=0, must-revalidate
 
@@ -1406,12 +1400,6 @@
   Cache-Control: public, max-age=0, must-revalidate
 
 /skills/de-ai-writing/
-  Cache-Control: public, max-age=0, must-revalidate
-
-/skills/desk-watercolor
-  Cache-Control: public, max-age=0, must-revalidate
-
-/skills/desk-watercolor/
   Cache-Control: public, max-age=0, must-revalidate
 
 /skills/diagram-design
@@ -1556,6 +1544,12 @@
   Cache-Control: public, max-age=0, must-revalidate
 
 /subscribe/
+  Cache-Control: public, max-age=0, must-revalidate
+
+/terms
+  Cache-Control: public, max-age=0, must-revalidate
+
+/terms/
   Cache-Control: public, max-age=0, must-revalidate
 
 /thinking/first-principles

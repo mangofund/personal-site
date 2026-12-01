@@ -9,6 +9,8 @@ pageClass: skill-browse
 
 Not a pile of generic prompts. Reusable workflows agents can execute, covering AI project delivery, website launch QA, growth, UI, content, integrations, browser automation, and data analysis.
 
+> **100% Free (`$0`):** Every Agent Skill in this catalog is completely free to view, copy, and download as a ZIP — no fees or paid tiers. By downloading or using these skills, you agree to our [Terms of Service & Acceptable Use Policy](/en/terms) and [Privacy Policy](/en/privacy). Support: [jeffreylsp@gmail.com](mailto:jeffreylsp@gmail.com).
+
 Three steps to install a skill:
 
 1. **Copy or download** — Filter by scenario, then pick a skill below and copy it or download the ZIP.

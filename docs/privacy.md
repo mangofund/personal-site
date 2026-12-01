@@ -1,13 +1,13 @@
 ---
 title: 隐私政策
 description: PRO的茶里芒果网站如何收集、使用和保护访问数据，包括 Google AdSense、Google Analytics 和站内统计。
-updated: 2026-10-23
+updated: 2026-12-01
 comments: false
 ---
 
 # 隐私政策
 
-最后更新：2026 年 10 月 23 日
+最后更新：2026 年 12 月 1 日
 
 本页说明 promangofund.com（下称「本站」）会收集哪些信息、用于什么目的，以及你可以如何控制这些数据。
 
@@ -67,4 +67,4 @@ comments: false
 
 ## 联系
 
-如对本政策有疑问，可通过 [关于](/about/) 页面中列出的渠道联系站长。
+如对本隐私政策有任何疑问、需要删除评论或寻求支持，请发送邮件至 [jeffreylsp@gmail.com](mailto:jeffreylsp@gmail.com)，也可以查看 [服务条款](/terms) 与 [关于](/about/) 页面。

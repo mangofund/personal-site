@@ -252,7 +252,13 @@ onUnmounted(() => {
     </nav>
     <div class="skill-catalog-main">
       <div v-if="onCatalog" class="skill-catalog-bar">
-        <p class="skill-count">{{ skillCountText }}</p>
+        <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+          <p class="skill-count">{{ skillCountText }}</p>
+          <span
+            class="skill-chip"
+            style="font-weight:600;"
+          >{{ isEnglish ? 'All Free ($0)' : '全部免费（$0）' }}</span>
+        </div>
         <div
           class="skill-sort"
           role="group"
@@ -364,6 +370,23 @@ onUnmounted(() => {
     </article>
     </template>
       </div>
+      <p
+        v-if="onCatalog"
+        style="margin:24px 0 0;padding-top:16px;border-top:1px solid var(--vp-c-divider);color:var(--vp-c-text-2);font-size:13px;line-height:1.6;"
+      >
+        <template v-if="isEnglish">
+          All downloadable skills in this catalog are <strong>free ($0)</strong> and provided under our
+          <a :href="withBase('/en/terms')">Terms of Service</a> (including Acceptable Use Policy) and
+          <a :href="withBase('/en/privacy')">Privacy Policy</a>. Questions? Contact
+          <a href="mailto:jeffreylsp@gmail.com">jeffreylsp@gmail.com</a>.
+        </template>
+        <template v-else>
+          本目录内所有可下载技能均为<strong>免费（$0）</strong>，下载与使用请遵守
+          <a :href="withBase('/terms')">服务条款</a>（含可接受使用政策）与
+          <a :href="withBase('/privacy')">隐私政策</a>。支持联系：
+          <a href="mailto:jeffreylsp@gmail.com">jeffreylsp@gmail.com</a>。
+        </template>
+      </p>
     </div>
   </div>
 </template>

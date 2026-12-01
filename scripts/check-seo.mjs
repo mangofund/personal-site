@@ -473,9 +473,6 @@ function readDistSkill(skillDir) {
 if (existsSync(DIST) && !distHasText('/skills/sources/de-ai-writing/SKILL.md')) {
   errors.push('构建产物未引用完整技能正文')
 }
-if (existsSync(DIST) && !distHasText('/skills/sources/cover_image_gen/SKILL.md')) {
-  errors.push('构建产物未引用封面技能正文')
-}
 const deAiSkill = readDistSkill('de-ai-writing')
 if (deAiSkill && !deAiSkill.includes('永远读最新版')) errors.push('去AI味写作技能正文缺少永远读最新版')
 if (deAiSkill && deAiSkill.length < 800) errors.push('去AI味写作技能正文仍是短摘要')
@@ -483,9 +480,6 @@ const connectorSkill = readDistSkill('custom_connector_setup')
 if (connectorSkill && !connectorSkill.includes('Never store a secret')) {
   errors.push('自定义连接器技能正文缺少 Never store a secret')
 }
-const coverSkill = readDistSkill('cover_image_gen')
-if (coverSkill && !coverSkill.includes('quality=92')) errors.push('封面技能正文缺少 quality=92')
-if (coverSkill && !coverSkill.includes('黄底高亮')) errors.push('封面技能正文缺少黄底高亮')
 const uiSkill = readDistSkill('ai-ui-design')
 if (uiSkill && !uiSkill.includes('禁止出现裸 HEX')) errors.push('AI界面设计规范正文缺少禁止出现裸 HEX')
 const MIN_ZIP_BYTES = {
@@ -493,7 +487,6 @@ const MIN_ZIP_BYTES = {
   'ai-ui-design.zip': 10000,
   'diagram-design.zip': 200000,
   'anatomy.zip': 100000,
-  'cover-image-gen.zip': 2000,
   'custom-connector-setup.zip': 20000,
   'personal-site-build.zip': 6000,
   'frontend-design.zip': 7000,
@@ -505,7 +498,6 @@ for (const zipName of [
   'ai-ui-design.zip',
   'diagram-design.zip',
   'anatomy.zip',
-  'cover-image-gen.zip',
   'custom-connector-setup.zip',
   'ai-project-delivery.zip',
   'personal-site-build.zip',
@@ -608,36 +600,52 @@ if (existsSync(enHome) && existsSync(enSkills)) {
   assertHomeShowsRecommended(readFileSync(enHome, 'utf8'), readFileSync(enSkills, 'utf8'), '英文')
 }
 
-const zhCover = join(DIST, 'skills', 'cover-image-gen.html')
-const enCover = join(DIST, 'en', 'skills', 'cover-image-gen.html')
-if (!existsSync(zhCover)) errors.push('缺少中文封面图生成详情页')
-if (!existsSync(enCover)) errors.push('缺少英文封面图生成详情页')
-if (existsSync(zhCover)) {
-  const html = readFileSync(zhCover, 'utf8')
-  for (const text of ['复制技能', '下载 ZIP', '你将获得', '>适合<', '>不适合<', '返回技能列表', '黄底高亮']) {
-    if (!html.includes(text)) errors.push(`中文封面详情缺少 ${text}`)
+const zhSampleSkill = join(DIST, 'skills', 'de-ai-writing.html')
+const enSampleSkill = join(DIST, 'en', 'skills', 'de-ai-writing.html')
+if (!existsSync(zhSampleSkill)) errors.push('缺少中文去AI味写作详情页')
+if (!existsSync(enSampleSkill)) errors.push('缺少英文去AI味写作详情页')
+if (existsSync(join(DIST, 'skills', 'cover-image-gen.html')) || existsSync(join(DIST, 'skills', 'desk-watercolor.html'))) {
+  errors.push('已下架的 AI 生图技能页面仍存在于构建产物中')
+}
+if (existsSync(zhSampleSkill)) {
+  const html = readFileSync(zhSampleSkill, 'utf8')
+  for (const text of ['复制技能', '下载 ZIP', '你将获得', '>适合<', '>不适合<', '返回技能列表', '免费']) {
+    if (!html.includes(text)) errors.push(`中文技能详情缺少 ${text}`)
   }
-  if (html.includes('关于此 Skill')) errors.push('中文封面详情仍保留关于此 Skill 模块')
-  if (html.includes('限时免费') || html.includes('Free for now')) errors.push('中文封面详情仍出现限时免费')
-  if (!html.includes('/skills/zips/cover-image-gen.zip')) errors.push('中文封面详情缺少 ZIP')
-  if (!html.includes('/images/skills/cover_image_gen.jpg')) errors.push('中文封面详情缺少预览图')
-  if (html.includes('立即购买') || html.includes('US$') || html.includes('$12')) errors.push('中文封面详情出现了付费文案')
+  if (html.includes('关于此 Skill')) errors.push('中文技能详情仍保留关于此 Skill 模块')
+  if (html.includes('限时免费') || html.includes('Free for now')) errors.push('中文技能详情仍出现限时免费')
+  if (!html.includes('/skills/zips/de-ai-writing.zip')) errors.push('中文技能详情缺少 ZIP')
+  if (!html.includes('/images/skills/de-ai-writing.jpg')) errors.push('中文技能详情缺少预览图')
+  if (html.includes('立即购买') || html.includes('US$') || html.includes('$12')) errors.push('中文技能详情出现了付费文案')
   for (const lang of ['zh-CN', 'en', 'x-default']) {
-    if (!hreflangTag(html, lang)) errors.push(`${zhCover}: 缺少 hreflang=${lang}`)
+    if (!hreflangTag(html, lang)) errors.push(`${zhSampleSkill}: 缺少 hreflang=${lang}`)
   }
 }
-if (existsSync(enCover)) {
-  const html = readFileSync(enCover, 'utf8')
-  for (const text of ['Copy skill', 'Download ZIP', 'What you get', '>Good for<', '>Not a fit<', 'Back to skills']) {
-    if (!html.includes(text)) errors.push(`英文封面详情缺少 ${text}`)
+if (existsSync(enSampleSkill)) {
+  const html = readFileSync(enSampleSkill, 'utf8')
+  for (const text of ['Copy skill', 'Download ZIP', 'What you get', '>Good for<', '>Not a fit<', 'Back to skills', 'Free']) {
+    if (!html.includes(text)) errors.push(`英文技能详情缺少 ${text}`)
   }
-  if (html.includes('About this skill')) errors.push('英文封面详情仍保留 About this skill 模块')
-  if (html.includes('Free for now') || /free for a limited time/i.test(html)) errors.push('英文封面详情仍出现 Free for now')
-  if (!html.includes('/skills/zips/cover-image-gen.zip')) errors.push('英文封面详情缺少 ZIP')
-  if (!html.includes('/images/skills/cover_image_gen.jpg')) errors.push('英文封面详情缺少预览图')
-  if (html.includes('立即购买') || html.includes('US$') || html.includes('$12')) errors.push('英文封面详情出现了付费文案')
+  if (html.includes('About this skill')) errors.push('英文技能详情仍保留 About this skill 模块')
+  if (html.includes('Free for now') || /free for a limited time/i.test(html)) errors.push('英文技能详情仍出现 Free for now')
+  if (!html.includes('/skills/zips/de-ai-writing.zip')) errors.push('英文技能详情缺少 ZIP')
+  if (!html.includes('/images/skills/de-ai-writing.jpg')) errors.push('英文技能详情缺少预览图')
+  if (html.includes('立即购买') || html.includes('US$') || html.includes('$12')) errors.push('英文技能详情出现了付费文案')
   for (const lang of ['zh-CN', 'en', 'x-default']) {
-    if (!hreflangTag(html, lang)) errors.push(`${enCover}: 缺少 hreflang=${lang}`)
+    if (!hreflangTag(html, lang)) errors.push(`${enSampleSkill}: 缺少 hreflang=${lang}`)
+  }
+}
+for (const legalFile of [
+  join(DIST, 'terms.html'),
+  join(DIST, 'en', 'terms.html'),
+  join(DIST, 'privacy.html'),
+  join(DIST, 'en', 'privacy.html')
+]) {
+  if (!existsSync(legalFile)) {
+    errors.push(`缺少合规法律页面 ${legalFile}`)
+  } else {
+    const html = readFileSync(legalFile, 'utf8')
+    if (!html.includes('jeffreylsp@gmail.com')) errors.push(`${legalFile}: 缺少支持邮箱 jeffreylsp@gmail.com`)
   }
 }
 

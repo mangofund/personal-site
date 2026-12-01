@@ -16,9 +16,9 @@ Before looking for a ready-made connector, the first step in connecting a third-
 
 This bundle currently contains one skill. Amap, Didi, and Luckin are MCP connector documents, not skill files, and there is no matching skill on the site to bundle; there is also no second MCP-related skill on the site, so no filler member was added.
 
-## Download
+## Download (Free · `$0`)
 
-[Download the MCP Starter Bundle ZIP](/skills/zips/mcp-starter-bundle.zip)
+[Download the MCP Starter Bundle ZIP (Free)](/skills/zips/mcp-starter-bundle.zip) — governed by our [Terms of Service](/en/terms) and [Privacy Policy](/en/privacy).
 
 The ZIP contains the full files of the Custom Connectors skill (SKILL.md), with a README at the root listing the members and how to install them.
 

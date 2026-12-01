@@ -270,68 +270,6 @@ export const SKILL_EXAMPLES: Record<string, SkillExampleCopy> = {
     checksZh: ['画面上每个数字都来自驱动动画的同一个模型', '零件遮挡顺序正确，没有穿帮', '用 Chrome 检查过实际渲染'],
     checksEn: ['Every number on screen comes from the same model that moves the parts', 'Painter\'s order is correct, with no overlapping glitches', 'The rendered result has been checked in Chrome']
   },
-  cover_image_gen: {
-    exampleTitleZh: '为一篇文章出 3 版封面，并逐字核对标题',
-    exampleTitleEn: 'Produce three cover variants for an article and proof-read every character',
-    exampleInputZh: '给文章《AI 搜索正在改变找信息的方式》做公众号封面，「AI 搜索」黄底高亮。',
-    exampleInputEn: 'Make a WeChat cover for the article "AI Search Is Changing How We Find Information", with "AI Search" highlighted on yellow.',
-    exampleOutputZh: [
-      '提示词三段',
-      '1. 风格锚点：3D paper craft and clay render, bright and playful, WeChat article cover composition',
-      '2. 完整中文标题（单引号包裹），「AI 搜索」黄底高亮，其余词黑色加粗',
-      '3. 场景一句：一个人从左侧撕开纸，露出的卡片上写着英文短标签',
-      '',
-      '出 3 版：人物在右 / 无人物标题大 / 人物在左',
-      '验收：逐张打开，逐字核对中文标题，错字或乱码就重生；检查高亮是否落在指定词上',
-      '交付：转成 JPG（quality=92）再交，因为公众号上传不认 WebP'
-    ].join('\n'),
-    exampleOutputEn: [
-      'Three-part prompt',
-      '1. Style anchor: 3D paper craft and clay render, bright and playful, WeChat article cover composition',
-      '2. Full Chinese title in single quotes, "AI Search" on a yellow highlight, other words in bold black',
-      '3. One-line scene: a person tearing the paper open from the left, revealing a card with a short English label',
-      '',
-      'Three variants: figure on the right / no figure with a large title / figure on the left',
-      'Check: open each image and proof-read the title character by character; regenerate on any wrong or garbled character; confirm the highlight sits on the intended words',
-      'Delivery: convert to JPG (quality=92) because WeChat upload does not accept WebP'
-    ].join('\n'),
-    artifactsZh: ['3 张不同构图的封面 JPG', '文件名区分版本', '逐字核对记录'],
-    artifactsEn: ['Three cover JPGs with different compositions', 'File names that tell the versions apart', 'The character-by-character check notes'],
-    checksZh: ['中文标题没有错字和乱码', '黄底高亮落在指定词上', '版面不拥挤，副标题短或没有'],
-    checksEn: ['No wrong or garbled characters in the Chinese title', 'The yellow highlight sits on the intended words', 'The layout is not crowded and the subtitle is short or absent']
-  },
-  desk_watercolor: {
-    exampleTitleZh: '为一篇文章画一张暖纸水彩插画',
-    exampleTitleEn: 'Paint a warm watercolor illustration for an article',
-    exampleInputZh: '给一篇讲「慢慢做副业」的文章配图：书桌、窗外有屋顶，不要文字。',
-    exampleInputEn: 'Illustrate an article about taking a side project slowly: a desk, rooftops outside the window, no text.',
-    exampleOutputZh: [
-      '提示词按顺序组装：风格锚点 → 场景 → 点缀色 → 光线 → 排除项',
-      '',
-      '- 风格锚点：原样使用技能里固定的那一句（水彩与墨线、奶油色水彩纸、赭黄与琥珀、毛边纸边）',
-      '- 场景：一张靠窗的书桌，摊开的纸和一杯茶，窗外是瓦片屋顶和远山',
-      '- 点缀色：只有一个饱和的暖橙物件，比如一颗熟芒果；有两个就破坏风格',
-      '- 光线：傍晚的柔和阳光透过格子窗，投下长而轻的影子',
-      '- 排除：不要照片写实、不要 3D、不要霓虹色、不要锐利的数字边缘',
-      '',
-      '没有要求文字，所以纸、书和屏幕都保持空白。'
-    ].join('\n'),
-    exampleOutputEn: [
-      'The prompt is assembled in order: style anchor -> scene -> accent -> light -> exclusions',
-      '',
-      '- Style anchor: the fixed sentence from the skill, used verbatim (watercolor and ink, cream paper, sepia and amber, deckled edges)',
-      '- Scene: a desk by a window with open papers and a cup of tea, tiled rooftops and distant hills outside',
-      '- Accent: exactly one saturated warm orange object, for example a ripe mango; two accents already break the style',
-      '- Light: soft late-afternoon sun through a lattice window, long gentle shadows',
-      '- Exclusions: no photorealism, no 3D render, no neon colours, no sharp digital edges',
-      '',
-      'No text was requested, so papers, books and screens stay blank.'
-    ].join('\n'),
-    artifactsZh: ['一张暖纸水彩风格的插画', '本次使用的完整提示词', '风格是否一致的自查结论'],
-    artifactsEn: ['One watercolor-style illustration', 'The complete prompt that was used', 'A self-check on whether the style held'],
-    checksZh: ['画面里只有一个饱和的橙色点缀', '纸张纹理贯穿整张图，边缘是毛边而不是硬裁切', '用户没要文字时画面里没有文字'],
-    checksEn: ['Exactly one saturated orange accent in the image', 'Paper grain runs through the whole picture and the edge is deckled, not hard-cropped', 'No text appears when none was requested']
-  },
   custom_connector_setup: {
     exampleTitleZh: '接入一个没有现成连接器的服务',
     exampleTitleEn: 'Connect a service that has no bundled connector',

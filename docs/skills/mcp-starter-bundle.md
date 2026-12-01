@@ -16,9 +16,9 @@ pageClass: skill-browse
 
 本包目前只有一个技能。高德、滴滴、瑞幸是 MCP 连接器文档，不是技能文件，站内没有对应的技能可以打包；站内也没有第二个与 MCP 相关的技能，所以没有硬凑第二个成员。
 
-## 下载
+## 下载（免费 · `$0`）
 
-[下载 MCP 入门包 ZIP](/skills/zips/mcp-starter-bundle.zip)
+[免费下载 MCP 入门包 ZIP](/skills/zips/mcp-starter-bundle.zip)（使用须遵守[服务条款](/terms)与[隐私政策](/privacy)）
 
 包里有自定义连接器技能的完整文件（SKILL.md），根目录附一份 README，说明成员清单与安装方法。
 

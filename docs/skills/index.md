@@ -7,6 +7,8 @@ pageClass: skill-browse
 
 # 技能商店
 
+> **全部免费（`$0`）**：本目录收录的所有 Agent Skills 均可免费浏览、复制与下载 ZIP，无付费墙或隐藏收费。下载或使用即表示同意[服务条款（含可接受使用政策）](/terms)与[隐私政策](/privacy)；支持联系：[jeffreylsp@gmail.com](mailto:jeffreylsp@gmail.com)。
+
 三步装好一个技能：
 
 1. **复制或下载**——在下面挑一个技能，点「复制技能」或下载 ZIP。

@@ -32,22 +32,6 @@
     "detailSlug": "skills/anatomy"
   },
   {
-    "id": "cover_image_gen",
-    "nameZh": "封面图生成",
-    "nameEn": "Cover Image Generation",
-    "pitchZh": "3D 纸雕黏土风封面，同题三版，逐字验过再交付。",
-    "pitchEn": "Paper-craft clay covers, three versions, Chinese title checked.",
-    "detailSlug": "skills/cover-image-gen"
-  },
-  {
-    "id": "desk_watercolor",
-    "nameZh": "暖纸水彩插画",
-    "nameEn": "Warm Paper Watercolor",
-    "pitchZh": "暖纸水彩手绘插画：水彩墨线、琥珀色调、单一橙色点缀。",
-    "pitchEn": "Warm paper watercolor illustrations: ink and wash, amber tones, one orange accent.",
-    "detailSlug": "skills/desk-watercolor"
-  },
-  {
     "id": "custom_connector_setup",
     "nameZh": "自定义连接器 / MCP",
     "nameEn": "Custom Connectors & MCPs",

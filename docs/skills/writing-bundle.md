@@ -16,9 +16,9 @@ pageClass: skill-browse
 - [直说](/skills/zhishuo)：先给结论，再给理由：一句一件事，数字代替形容词。
 - [口播分镜](/skills/koubo-storyboard)：把复盘/研报写成口播体长文，并按叙事拐点出证据帧插图；同一剧本分发到视频与 X Article。
 
-## 下载
+## 下载（免费 · `$0`）
 
-[下载写作包 ZIP](/skills/zips/writing-bundle.zip)
+[免费下载写作包 ZIP](/skills/zips/writing-bundle.zip)（使用须遵守[服务条款](/terms)与[隐私政策](/privacy)）
 
 包里有三个技能的完整文件（各技能的 SKILL.md、skill.yaml 与包内必需文件），根目录附一份 README，说明成员清单与安装方法。
 

@@ -146,62 +146,6 @@ export const SKILL_INFO: Record<string, SkillInfo> = {
       }
     ]
   },
-  cover_image_gen: {
-    packageZh: 'SKILL.md、skill.yaml、ORIGIN.md、演示视频、ZIP 下载',
-    packageEn: 'SKILL.md, skill.yaml, ORIGIN.md, demo video, ZIP download',
-    agentsZh: AGENTS_GENERIC_ZH,
-    agentsEn: AGENTS_GENERIC_EN,
-    installZh: INSTALL_BASE_ZH,
-    installEn: INSTALL_BASE_EN,
-    faq: [
-      {
-        qZh: '这技能是干什么的？',
-        qEn: 'What does this skill do?',
-        aZh: '把定好的中文标题做成网站、公众号或 X 的封面：固定 3D 纸雕黏土风，同一题出三版构图，标题逐字验过再交付 JPG。',
-        aEn: 'It turns a finished Chinese title into a cover for the site, WeChat, or X — locked to the 3D paper-craft clay style, three compositions, then a character-by-character check before the JPG is delivered.'
-      },
-      {
-        qZh: '支持哪些 Agent？',
-        qEn: 'Which agents does it work with?',
-        aZh: '通用 SKILL.md 文本，Claude Code、Codex、Cursor、Muse 都能用；使用时说明标题、黄底高亮的词，以及封面用在哪。',
-        aEn: 'Plain SKILL.md text works with Claude Code, Codex, Cursor, and Muse. State the title, the words highlighted on yellow, and where the cover will go.'
-      },
-      {
-        qZh: '怎么安装？',
-        qEn: 'How do I install it?',
-        aZh: '包只有 SKILL.md、skill.yaml、ORIGIN.md，点「复制技能」粘贴或下载 ZIP 都可。验证：收回三版构图后逐字对标题，错字或乱码就重生；公众号上传须转 JPG（quality=92），不认 WebP。',
-        aEn: 'The package is only SKILL.md, skill.yaml, and ORIGIN.md — copy-paste or ZIP both work. Verify by proof-reading every character of the title on all three compositions and regenerating on any error; WeChat upload needs JPG (quality=92), not WebP.'
-      }
-    ]
-  },
-  desk_watercolor: {
-    packageZh: 'SKILL.md、skill.yaml、演示视频、ZIP 下载',
-    packageEn: 'SKILL.md, skill.yaml, demo video, ZIP download',
-    agentsZh: AGENTS_GENERIC_ZH,
-    agentsEn: AGENTS_GENERIC_EN,
-    installZh: INSTALL_BASE_ZH,
-    installEn: INSTALL_BASE_EN,
-    faq: [
-      {
-        qZh: '这技能是干什么的？',
-        qEn: 'What does this skill do?',
-        aZh: '暖纸水彩手绘风插画：水彩加墨线画在米色纸上，琥珀色调，全图只有一个橙色点缀；要写字时带短句手写字，逐字验过再交付。',
-        aEn: 'Warm hand-drawn watercolor illustrations: ink and wash on cream paper, an amber palette, and exactly one orange accent — with short handwritten text when asked, checked character by character.'
-      },
-      {
-        qZh: '支持哪些 Agent？',
-        qEn: 'Which agents does it work with?',
-        aZh: '通用 SKILL.md 文本，Claude Code、Codex、Cursor、Muse 都能用；使用时说明场景、点缀物和光线，要写字时给出原文和落点。',
-        aEn: 'Plain SKILL.md text works with Claude Code, Codex, Cursor, and Muse. Describe the scene, the accent object, and the light; give exact text and placement when you want words.'
-      },
-      {
-        qZh: '怎么安装？',
-        qEn: 'How do I install it?',
-        aZh: '包只有 SKILL.md 与 skill.yaml，点「复制技能」粘贴或下载 ZIP 都可。验证：数画面里的饱和橙色点缀是不是只有一个，纸纹是否贯穿整张图。',
-        aEn: 'The package is only SKILL.md and skill.yaml — copy-paste or ZIP both work. Verify that the image has exactly one saturated orange accent and paper grain running through the whole picture.'
-      }
-    ]
-  },
   custom_connector_setup: {
     packageZh: 'SKILL.md、skill.yaml、templates/（连接器与技能模板）、bin/ 脚本、references/（2 篇）、README-GROKBOT.md、ZIP 下载；无演示视频',
     packageEn: 'SKILL.md, skill.yaml, templates/ (connector and skill templates), bin/ scripts, references/ (2 documents), README-GROKBOT.md, ZIP download; no demo video',

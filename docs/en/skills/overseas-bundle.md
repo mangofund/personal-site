@@ -15,9 +15,9 @@ An overseas site has two stages: get traffic first, then turn traffic into payin
 - [Overseas New-Keyword Launch](/en/skills/overseas-new-keyword-launch): Turn a search hypothesis into a landing page and a post-launch SEO/GEO validation plan.
 - [Overseas Monetize & Convert](/en/skills/haiwai-monetize-convert): Fake generation, anchor pricing, retention hooks, and Stripe event risk controls to lift paid conversion.
 
-## Download
+## Download (Free · `$0`)
 
-[Download the Overseas Bundle ZIP](/skills/zips/overseas-bundle.zip)
+[Download the Overseas Bundle ZIP (Free)](/skills/zips/overseas-bundle.zip) — governed by our [Terms of Service](/en/terms) and [Privacy Policy](/en/privacy).
 
 The ZIP contains the full files of both skills (each skill's SKILL.md and references), with a README at the root listing the members and how to install them.
 
