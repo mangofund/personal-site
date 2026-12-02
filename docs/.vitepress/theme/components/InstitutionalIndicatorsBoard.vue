@@ -204,6 +204,9 @@ function hostOf(value: string): string {
         <header class="ii-card-head">
           <span class="ii-code">{{ entry.code }}</span>
           <span class="ii-group-tag">{{ groupLabel(entry.groupCode) }}</span>
+          <span class="ii-tier-tag" :class="entry.tier === 'S' ? 'ii-tier-s' : 'ii-tier-a'">{{
+            entry.tier === 'S' ? 'S 级 · 核心' : 'A 级 · 参考'
+          }}</span>
           <span v-if="entry.noFreeSource" class="ii-nofree-tag">无免费实时源</span>
         </header>
         <h3 class="ii-name">{{ entry.name }}</h3>
@@ -422,6 +425,25 @@ function hostOf(value: string): string {
 .dark .ii-nofree-tag {
   background: rgba(146, 64, 14, 0.3);
   color: #fcd34d;
+}
+
+.ii-tier-tag {
+  padding: 1px 8px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.7;
+}
+
+.ii-tier-s {
+  background: var(--vp-c-brand-soft);
+  color: var(--vp-c-brand-1);
+}
+
+.ii-tier-a {
+  background: var(--vp-c-bg);
+  color: var(--vp-c-text-2);
+  border: 1px solid var(--vp-c-divider);
 }
 
 .ii-name {
