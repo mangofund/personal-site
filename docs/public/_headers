@@ -1228,6 +1228,12 @@
 /investment/
   Cache-Control: public, max-age=0, must-revalidate
 
+/investment/jd-waimai-500yi
+  Cache-Control: public, max-age=0, must-revalidate
+
+/investment/jd-waimai-500yi/
+  Cache-Control: public, max-age=0, must-revalidate
+
 /investment/lab-monkey-260k
   Cache-Control: public, max-age=0, must-revalidate
 

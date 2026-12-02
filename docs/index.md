@@ -52,20 +52,24 @@ onUnmounted(() => { if (hcStop) hcStop() })
 <!-- LATEST-START:以下由 scripts/gen-seo.mjs 构建时自动生成,勿手工改 -->
     <div class="home-head">
       <h1>最新文章</h1>
-      <nav class="home-topics" aria-label="文章栏目"><a class="home-topic" href="/archive?category=AI">AI<span>83</span></a><a class="home-topic" href="/indicators/institutional-indicators">指标<span>2</span></a><a class="home-topic" href="/investment/">投资<span>31</span></a><a class="home-topic" href="/thinking/">思考<span>7</span></a><a class="home-topic is-all" href="/archive">全部 123 篇 →</a></nav>
+      <nav class="home-topics" aria-label="文章栏目"><a class="home-topic" href="/archive?category=AI">AI<span>83</span></a><a class="home-topic" href="/indicators/institutional-indicators">指标<span>2</span></a><a class="home-topic" href="/investment/">投资<span>32</span></a><a class="home-topic" href="/thinking/">思考<span>7</span></a><a class="home-topic is-all" href="/archive">全部 124 篇 →</a></nav>
     </div>
     <div class="article-list latest-grid">
     <div class="home-carousel" data-carousel>
       <div class="hc-stage">
-        <a class="hc-slide is-active" href="/ai/trends/claude-code-verification"><img class="hc-img" src="/images/claude-code-verification/cover.jpg" alt="Claude Code 靠验证，让上百 Agent 并行干活" loading="eager" fetchpriority="high" decoding="async" /></a>
+        <a class="hc-slide is-active" href="/investment/jd-waimai-500yi"><img class="hc-img" src="/images/jd-waimai-500yi/cover.jpg" alt="京东烧掉500亿后还是打不赢美团阿里" loading="eager" fetchpriority="high" decoding="async" /></a>
+        <a class="hc-slide" href="/ai/trends/claude-code-verification"><img class="hc-img" src="/images/claude-code-verification/cover.jpg" alt="Claude Code 靠验证，让上百 Agent 并行干活" loading="lazy" decoding="async" /></a>
         <a class="hc-slide" href="/investment/buffett-munger-legendary-life"><img class="hc-img" src="/images/buffett-munger-legendary-life/cover.jpg" alt="巴芒的传奇人生" loading="lazy" decoding="async" /></a>
-        <a class="hc-slide" href="/ai/trends/cloudflare-search-for-agents"><img class="hc-img" src="/images/2026-12-01-cloudflare-search-for-agents-cover-scrapbook.jpg" alt="Cloudflare：一个开关，让 AI 智能体搜索你的网站" loading="lazy" decoding="async" /></a>
         <button class="hc-arrow hc-prev" type="button" aria-label="上一篇">‹</button>
         <button class="hc-arrow hc-next" type="button" aria-label="下一篇">›</button>
         <div class="hc-dots"><button class="hc-dot is-active" type="button" aria-label="第 1 篇"></button><button class="hc-dot" type="button" aria-label="第 2 篇"></button><button class="hc-dot" type="button" aria-label="第 3 篇"></button></div>
       </div>
       <div class="hc-panels">
-        <a class="hc-panel is-active" href="/ai/trends/claude-code-verification">
+        <a class="hc-panel is-active" href="/investment/jd-waimai-500yi">
+          <span class="article-card-meta"><span class="article-card-cat">投资</span><time datetime="2026-12-02">2026.12.02</time></span>
+          <strong>京东烧掉500亿后还是打不赢美团阿里</strong><small>京东烧掉约500亿，只换来630万单日均订单、约4.95%的份额。补贴能买来2500万单的峰值，却买不到留存。外卖真正的护城河不是骑手数量，而是订单密度。</small>
+        </a>
+        <a class="hc-panel" href="/ai/trends/claude-code-verification">
           <span class="article-card-meta"><span class="article-card-cat">AI</span><time datetime="2026-12-02">2026.12.02</time></span>
           <strong>Claude Code 靠验证，让上百 Agent 并行干活</strong><small>Claude Code 团队约 90% 的代码由 Claude 写和审。验证循环让几十上百个 Agent 并行干活：端到端、属性、差异三类测试最值得投，失败的测试要人看，评审一轮轮递进。</small>
         </a>
@@ -73,19 +77,15 @@ onUnmounted(() => { if (hcStop) hcStop() })
           <span class="article-card-meta"><span class="article-card-cat">投资</span><time datetime="2026-12-02">2026.12.02</time></span>
           <strong>巴芒的传奇人生</strong><small>2026年12月1日，巴菲特去世，享年96岁。芒格三年前先走。这篇文章讲两个人的六十多年：格雷厄姆给了巴菲特地图，芒格把他从烟蒂堆里拉出来，两个人一起造出一台复利机器。</small>
         </a>
-        <a class="hc-panel" href="/ai/trends/cloudflare-search-for-agents">
-          <span class="article-card-meta"><span class="article-card-cat">AI</span><time datetime="2026-12-02">2026.12.02</time></span>
-          <strong>Cloudflare：一个开关，让 AI 智能体搜索你的网站</strong><small>Cloudflare 推出 Search for Agents：后台开一个开关，就自动给全站建索引、生成智能体可发现的搜索 API，还原生支持 HTTP QUERY。</small>
-        </a>
       </div>
     </div>
+      <a class="article-card" href="/ai/trends/cloudflare-search-for-agents">
+        <img class="article-card-thumb" src="/images/2026-12-01-cloudflare-search-for-agents-cover-scrapbook.jpg" alt="Cloudflare：一个开关，让 AI 智能体搜索你的网站" loading="lazy" decoding="async" />
+        <div class="article-card-body"><span class="article-card-meta"><span class="article-card-cat">AI</span><time datetime="2026-12-02">2026.12.02</time></span><strong>Cloudflare：一个开关，让 AI 智能体搜索你的网站</strong></div>
+      </a>
       <a class="article-card" href="/ai/trends/anthropic-lattice-bitcoin">
         <img class="article-card-thumb" src="/images/anthropic-lattice-bitcoin/cover.jpg" alt="Anthropic发布了格密码的论文，可以破解加密货币吗？" loading="lazy" decoding="async" />
         <div class="article-card-body"><span class="article-card-meta"><span class="article-card-cat">AI</span><time datetime="2026-12-01">2026.12.01</time></span><strong>Anthropic发布了格密码的论文，可以破解加密货币吗？</strong></div>
-      </a>
-      <a class="article-card" href="/radar/issues/2026-W49">
-        <div class="article-card-thumb article-card-placeholder"></div>
-        <div class="article-card-body"><span class="article-card-meta"><span class="article-card-cat">雷达</span><time datetime="2026-12-01">2026.12.01</time></span><strong>雷达 2026-W49：8 个真实产品功能缺口与 MVP 创意</strong></div>
       </a>
       <a class="article-card" href="/ai/trends/claude-search-surge">
         <img class="article-card-thumb" src="/images/claude-search-surge/fig01_gt_compare.png" alt="Claude 搜索热度是 OpenAI 的 13 倍？开发者为什么都在用 Claude" loading="lazy" decoding="async" />
@@ -97,12 +97,12 @@ onUnmounted(() => { if (hcStop) hcStop() })
       </a>
     </div>
     <ul class="latest-rows">
+      <li><a href="/radar/issues/2026-W49"><span class="latest-row-head"><span class="latest-row-title">雷达 2026-W49：8 个真实产品功能缺口与 MVP 创意</span><span class="latest-row-date">· <time datetime="2026-12-01">2026.12.01</time></span></span><span class="latest-row-body"><span class="latest-row-thumb article-card-placeholder"></span><span class="latest-row-desc">2026-W49 产品缺口周报（覆盖 桌面端 / iOS / 浏览器插件 / Web / Android）：本周（2026-W49）从 223 条公开社区与商店信号中筛选出 8 个高确定性产品缺口：头部工具停服迁移（Arc 12 月下线）、多平台 AI 对话割裂、重型笔记软件移动端臃肿，以及 Google…</span></span></a></li>
       <li><a href="/ai/trends/chatgpt-4th-anniversary"><span class="latest-row-head"><span class="latest-row-title">ChatGPT四周年：AI已经改变了世界，AGI还要等多久？</span><span class="latest-row-date">· <time datetime="2026-12-01">2026.12.01</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/2026-12-01-chatgpt-4th-anniversary-cover-photo-16x9.jpg" alt="ChatGPT四周年：AI已经改变了世界，AGI还要等多久？" loading="lazy" decoding="async" /><span class="latest-row-desc">ChatGPT 发布四周年：从一个聊天窗口到 12 亿周活用户、持续工作的数字员工。AGI 还要等多久？先看四年里真正改变了什么。</span></span></a></li>
       <li><a href="/ai/trends/anthropic-lattice-crypto"><span class="latest-row-head"><span class="latest-row-title">Anthropic发现格密码新算法，现有加密安全吗？</span><span class="latest-row-date">· <time datetime="2026-12-01">2026.12.01</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/2026-12-01-anthropic-lattice-crypto-cover-photo-16x9.jpg" alt="Anthropic发现格密码新算法，现有加密安全吗？" loading="lazy" decoding="async" /><span class="latest-row-desc">Anthropic 公布四篇格密码论文，AI 参与发现新算法并完成 Lean 4 形式化证明。RSA 没被破解，ML-KEM 与 ML-DSA 也未被实际攻破，但 2^1000 次量子操作的门槛之外，密码学的长期安全边界需要重新评估。</span></span></a></li>
       <li><a href="/ai/trends/wilkinson-software-starving"><span class="latest-row-head"><span class="latest-row-title">Wilkinson：软件吃掉了世界，如今它自己正在饿死</span><span class="latest-row-date">· <time datetime="2026-12-01">2026.12.01</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/wilkinson-software-starving/cover.jpg" alt="Wilkinson：软件吃掉了世界，如今它自己正在饿死" loading="lazy" decoding="async" /><span class="latest-row-desc">Andrew Wilkinson：软件不会消失，死的是利润、护城河和做软件的人的财富。Stack Overflow 提问跌 99%，Chegg 市值跌 99%，一个人用 Claude 十天克隆了 Adobe 七款应用。</span></span></a></li>
       <li><a href="/investment/hong-kong-restaurants"><span class="latest-row-head"><span class="latest-row-title">香港食肆总收益还在涨，老字号酒楼却一家接一家关门</span><span class="latest-row-date">· <time datetime="2026-12-01">2026.12.01</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/hong-kong-restaurants/cover.jpg" alt="香港食肆总收益还在涨，老字号酒楼却一家接一家关门" loading="lazy" decoding="async" /><span class="latest-row-desc">2026年第三季度，香港食肆总收益274.89亿港元，同比增长3.1%。但粤式酒楼七年少了290间，非中式餐馆收益却增长10.9%。增长与关门，发生在同一张桌子上。</span></span></a></li>
       <li><a href="/ai/trends/tuanle-addictive-storytelling"><span class="latest-row-head"><span class="latest-row-title">让人停不下来的视频，背后是五步心理套路</span><span class="latest-row-date">· <time datetime="2026-12-01">2026.12.01</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/2026-12-01-tuanle-addictive-storytelling-cover-scrapbook.jpg" alt="让人停不下来的视频，背后是五步心理套路" loading="lazy" decoding="async" /><span class="latest-row-desc">Tuan Le 的爆款视频心理学：日料店从两三百播放到 180 万，只改了故事。停、留、感、收、传五步，让人停不下来、看完还想转发。</span></span></a></li>
-      <li><a href="/ai/trends/addy-osmani-critical-thinking"><span class="latest-row-head"><span class="latest-row-title">Agent 干的活越多，批判性思维越不能丢</span><span class="latest-row-date">· <time datetime="2026-11-30">2026.11.30</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/2026-11-30-addy-osmani-critical-thinking-cover-photo.jpg" alt="Agent 干的活越多，批判性思维越不能丢" loading="lazy" decoding="async" /><span class="latest-row-desc">Addy Osmani 写给重度使用 Agent 的工程师：活可以外包，判断不能——认知卸载、认知投降与验证习惯。</span></span></a></li>
     </ul>
     <!-- LATEST-END -->
   </section>
