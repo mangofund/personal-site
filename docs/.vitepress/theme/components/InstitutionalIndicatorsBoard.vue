@@ -2,9 +2,11 @@
 import { computed, ref } from 'vue'
 import {
   BREADTH_SENTIMENT_BARS,
+  CREDIT_SPREAD_BANDS,
+  CREDIT_SPREAD_VALUE,
   INSTITUTIONAL_INDICATOR_ENTRIES,
   INSTITUTIONAL_INDICATOR_GROUPS,
-  LIQUIDITY_WATERFALL,
+  MACRO_TEMPERATURE_BARS,
   REGIME_NOTE,
   REGIME_SUMMARY,
   SNAPSHOT_READINGS,
@@ -16,6 +18,11 @@ import {
 } from '../institutional-indicators-data'
 
 type GroupFilter = IndicatorGroupCode | 'all'
+
+// 分档图当前值竖线位置（空间坐标）：VIX 刻度 8px/单位，21.96 → 176；
+// 高收益利差刻度 32px/百分点，3.7 → 118。
+const vixMarkerX = Math.round(VIX_VALUE * 8)
+const creditMarkerX = Math.round(CREDIT_SPREAD_VALUE * 32)
 
 const search = ref('')
 const group = ref<GroupFilter>('all')
@@ -72,73 +79,140 @@ function hostOf(value: string): string {
     </section>
 
     <section class="ii-charts" aria-label="图表">
-      <h2 class="ii-charts-title">图表</h2>
+      <h2 class="ii-charts-title">图表 · 当前程度</h2>
       <div class="ii-chart-grid">
         <figure class="ii-chart">
-          <figcaption>VIX 分档：当前 21.96（11月30日收盘）</figcaption>
-          <div class="ii-vix-scale">
-            <div
-              v-for="b in VIX_BANDS"
-              :key="b.label"
-              class="ii-vix-band"
-              :style="{ width: ((b.max - b.min) / 40) * 100 + '%' }"
+          <div class="ii-chart-head">
+            <h4>VIX {{ VIX_VALUE }}</h4>
+            <span class="ii-deg ii-deg-r">程度：偏高</span>
+          </div>
+          <p class="ii-chart-sub">分档：&lt;15 平静 · 15–20 正常 · 20–25 偏高 · &gt;25 压力（刻度 0–40）</p>
+          <svg
+            class="ii-band-chart"
+            viewBox="0 0 320 54"
+            role="img"
+            aria-label="VIX 分档图：当前 21.96，处于 20–25 偏高档"
+          >
+            <defs>
+              <clipPath id="ii-vix-clip"><rect x="0" y="18" width="320" height="14" rx="4" /></clipPath>
+            </defs>
+            <g clip-path="url(#ii-vix-clip)">
+              <rect
+                v-for="b in VIX_BANDS"
+                :key="b.label"
+                :x="b.min * 8"
+                y="18"
+                :width="(b.max - b.min) * 8"
+                height="14"
+                :fill="b.color"
+              />
+            </g>
+            <line :x1="vixMarkerX" y1="6" :x2="vixMarkerX" y2="42" class="ii-band-marker" />
+            <text :x="vixMarkerX" y="52" class="ii-band-value" text-anchor="middle">{{ VIX_VALUE }}</text>
+          </svg>
+        </figure>
+        <figure class="ii-chart">
+          <div class="ii-chart-head">
+            <h4>高收益利差 ≈{{ CREDIT_SPREAD_VALUE }}%</h4>
+            <span class="ii-deg ii-deg-w">程度：正常</span>
+          </div>
+          <p class="ii-chart-sub">分档：&lt;3% 过紧 · 3–5% 正常 · 5–8% 压力 · &gt;8% 危机（刻度 0–10%）</p>
+          <svg
+            class="ii-band-chart"
+            viewBox="0 0 320 54"
+            role="img"
+            aria-label="高收益利差分档图：当前约 3.7%，处于 3–5% 正常档"
+          >
+            <defs>
+              <clipPath id="ii-credit-clip"><rect x="0" y="18" width="320" height="14" rx="4" /></clipPath>
+            </defs>
+            <g clip-path="url(#ii-credit-clip)">
+              <rect
+                v-for="b in CREDIT_SPREAD_BANDS"
+                :key="b.label"
+                :x="b.min * 32"
+                y="18"
+                :width="(b.max - b.min) * 32"
+                height="14"
+                :fill="b.color"
+              />
+            </g>
+            <line :x1="creditMarkerX" y1="6" :x2="creditMarkerX" y2="42" class="ii-band-marker" />
+            <text :x="creditMarkerX" y="52" class="ii-band-value" text-anchor="middle"
+              >≈{{ CREDIT_SPREAD_VALUE }}%</text
             >
-              {{ b.label }}
-            </div>
-            <span class="ii-vix-marker" :style="{ left: (VIX_VALUE / 40) * 100 + '%' }">▲ 21.96</span>
-          </div>
+          </svg>
         </figure>
         <figure class="ii-chart">
-          <figcaption>估值对比（倍）</figcaption>
-          <div v-for="b in VALUATION_BARS" :key="b.label" class="ii-bar-row">
-            <span class="ii-bar-label">{{ b.label }}</span>
-            <span class="ii-bar-track"
-              ><span class="ii-bar-fill" :style="{ width: (b.value / 40) * 100 + '%' }"></span
-            ></span>
-            <span class="ii-bar-value">{{ b.display }}</span>
+          <div class="ii-chart-head">
+            <h4>广度与仓位</h4>
+            <span class="ii-deg ii-deg-r">程度：偏挤 / 变窄</span>
           </div>
-          <p class="ii-chart-note">ERP（股债收益差）≈0.7pp，历史 3–4pp；CAPE 长期均值 17.4。</p>
-        </figure>
-        <figure class="ii-chart">
-          <figcaption>广度与情绪（0–100）</figcaption>
+          <p class="ii-chart-sub">0–100%，附各自警戒线（竖线）</p>
           <div v-for="b in BREADTH_SENTIMENT_BARS" :key="b.label" class="ii-bar-row">
             <span class="ii-bar-label">{{ b.label }}</span>
-            <span class="ii-bar-track"
-              ><span class="ii-bar-fill" :style="{ width: b.value + '%' }"></span
-            ></span>
+            <span class="ii-bar-track">
+              <span class="ii-bar-fill" :style="{ width: b.pos + '%', background: b.fill }"></span>
+              <span v-if="b.tick !== undefined" class="ii-bar-tick" :style="{ left: b.tick + '%' }"></span>
+            </span>
             <span class="ii-bar-value">{{ b.display }}</span>
           </div>
-          <p class="ii-chart-note">站上均线为 2026-11-30 数据，AAII 为截至 2026-11-25 当周调查。</p>
         </figure>
         <figure class="ii-chart">
-          <figcaption>净流动性瀑布（万亿美元，11月25日）</figcaption>
+          <div class="ii-chart-head">
+            <h4>估值</h4>
+            <span class="ii-deg ii-deg-r">程度：长期贵</span>
+          </div>
+          <p class="ii-chart-sub">相对自身均值的位置</p>
+          <div v-for="b in VALUATION_BARS" :key="b.label" class="ii-bar-row">
+            <span class="ii-bar-label">{{ b.label }}</span>
+            <span class="ii-bar-track">
+              <span class="ii-bar-fill" :style="{ width: b.pos + '%', background: b.fill }"></span>
+            </span>
+            <span class="ii-bar-value">{{ b.display }}</span>
+          </div>
+        </figure>
+        <figure class="ii-chart">
+          <div class="ii-chart-head">
+            <h4>宏观温度</h4>
+            <span class="ii-deg ii-deg-g">程度：扩张 / 健康</span>
+          </div>
+          <p class="ii-chart-sub">附各自警戒线（竖线）</p>
+          <div v-for="b in MACRO_TEMPERATURE_BARS" :key="b.label" class="ii-bar-row">
+            <span class="ii-bar-label">{{ b.label }}</span>
+            <span class="ii-bar-track">
+              <span class="ii-bar-fill" :style="{ width: b.pos + '%', background: b.fill }"></span>
+              <span v-if="b.tick !== undefined" class="ii-bar-tick" :style="{ left: b.tick + '%' }"></span>
+            </span>
+            <span class="ii-bar-value">{{ b.display }}</span>
+          </div>
+        </figure>
+        <figure class="ii-chart">
+          <div class="ii-chart-head">
+            <h4>净流动性 $5.83 万亿</h4>
+            <span class="ii-deg ii-deg-g">程度：顺风</span>
+          </div>
+          <p class="ii-chart-sub">美联储资产 − TGA − 逆回购（万亿美元）</p>
           <svg
             class="ii-waterfall"
-            viewBox="0 0 560 240"
+            viewBox="0 0 320 92"
             role="img"
             aria-label="净流动性瀑布图：美联储资产 6.73 万亿美元减去财政部一般账户 0.90 万亿美元与隔夜逆回购约 0.00 万亿美元，等于净流动性 5.83 万亿美元"
           >
-            <line x1="20" y1="210" x2="540" y2="210" class="ii-wf-axis" />
-            <line x1="120" y1="27.3" x2="160" y2="27.3" class="ii-wf-link" />
-            <line x1="250" y1="51.8" x2="290" y2="51.8" class="ii-wf-link" />
-            <line x1="380" y1="51.8" x2="420" y2="51.8" class="ii-wf-link" />
-            <rect x="30" y="27.3" width="90" height="182.7" fill="#2563eb" rx="4" />
-            <rect x="160" y="27.3" width="90" height="24.4" fill="#dc2626" rx="4" />
-            <rect x="290" y="49.8" width="90" height="2" fill="#9ca3af" />
-            <rect x="420" y="51.8" width="90" height="158.2" fill="#16a34a" rx="4" />
-            <text x="75" y="20" class="ii-wf-value" text-anchor="middle">6.73</text>
-            <text x="205" y="20" class="ii-wf-value" text-anchor="middle">−0.90</text>
-            <text x="335" y="44" class="ii-wf-value" text-anchor="middle">约 0.00</text>
-            <text x="465" y="44" class="ii-wf-value" text-anchor="middle">5.83</text>
-            <text x="75" y="228" class="ii-wf-label" text-anchor="middle">WALCL</text>
-            <text x="205" y="228" class="ii-wf-label" text-anchor="middle">TGA</text>
-            <text x="335" y="228" class="ii-wf-label" text-anchor="middle">RRP</text>
-            <text x="465" y="228" class="ii-wf-label" text-anchor="middle">净流动性</text>
+            <line x1="0" y1="70" x2="320" y2="70" class="ii-wf-axis" />
+            <rect x="10" y="14" width="62" height="56" fill="#0d7a4d" />
+            <rect x="92" y="58" width="62" height="12" fill="#c94a3a" />
+            <rect x="174" y="68" width="62" height="2" fill="#888888" />
+            <rect x="248" y="22" width="62" height="48" fill="#0d5c46" />
+            <text x="41" y="10" class="ii-wf-value" text-anchor="middle">6.73</text>
+            <text x="123" y="54" class="ii-wf-value" text-anchor="middle">−0.90</text>
+            <text x="205" y="64" class="ii-wf-value" text-anchor="middle">−0.00</text>
+            <text x="279" y="18" class="ii-wf-value" text-anchor="middle">5.83</text>
+            <text x="41" y="84" class="ii-wf-label" text-anchor="middle">资产</text>
+            <text x="123" y="84" class="ii-wf-label" text-anchor="middle">TGA</text>
+            <text x="205" y="84" class="ii-wf-label" text-anchor="middle">逆回购</text>
+            <text x="279" y="84" class="ii-wf-label" text-anchor="middle">净流动性</text>
           </svg>
-          <p class="ii-chart-note">
-            {{ LIQUIDITY_WATERFALL[0].display }} − 0.90 − 0.00 =
-            {{ LIQUIDITY_WATERFALL[3].display }}；RRP 约 3 亿美元，图中几乎看不见。
-          </p>
         </figure>
       </div>
       <p class="ii-note">以上图表均为 2026-12-01 调研时点值，非实时。</p>
@@ -523,8 +597,8 @@ function hostOf(value: string): string {
 
 .ii-chart-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 16px;
+  grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
+  gap: 10px;
 }
 
 @media (max-width: 720px) {
@@ -535,101 +609,131 @@ function hostOf(value: string): string {
 
 .ii-chart {
   margin: 0;
-  padding: 16px;
-  border: 1px solid var(--vp-c-divider);
+  padding: 14px 16px;
+  border: 1px solid #deded8;
   border-radius: 12px;
-  background: var(--vp-c-bg-soft);
+  background: #ffffff;
+  color: #181b1e;
+  font-family: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB',
+    'Microsoft YaHei', sans-serif;
 }
 
-.ii-chart figcaption {
-  margin-bottom: 12px;
-  font-size: 14px;
+.ii-chart-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.ii-chart-head h4 {
+  margin: 0;
+  padding: 0;
+  border: none;
+  font-size: 14.5px;
   font-weight: 700;
   line-height: 1.5;
+  letter-spacing: normal;
+}
+
+.ii-deg {
+  flex: 0 0 auto;
+  padding: 2px 9px;
+  border-radius: 999px;
+  font-size: 11.5px;
+  font-weight: 700;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+
+.ii-deg-r {
+  background: #b3372c;
+  color: #ffffff;
+}
+
+.ii-deg-g {
+  background: #0d7a4d;
+  color: #ffffff;
+}
+
+.ii-deg-w {
+  background: #e9e9e4;
+  border: 1px solid #deded8;
+  color: #181b1e;
+}
+
+.ii-chart-sub {
+  margin: 4px 0 10px;
+  color: #5b646c;
+  font-size: 12.5px;
+  line-height: 1.5;
+}
+
+.ii-band-chart {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.ii-band-marker {
+  stroke: #111111;
+  stroke-width: 3;
+}
+
+.ii-band-value {
+  fill: #181b1e;
+  font-family: 'IBM Plex Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+  font-size: 11px;
+  font-weight: 700;
 }
 
 .ii-bar-row {
   display: grid;
-  grid-template-columns: 150px minmax(0, 1fr) 88px;
+  grid-template-columns: 128px minmax(0, 1fr) 62px;
   align-items: center;
-  gap: 10px;
+  gap: 8px;
   margin-bottom: 8px;
-  font-size: 13px;
+  font-size: 12.5px;
   line-height: 1.5;
 }
 
+.ii-bar-row:last-child {
+  margin-bottom: 0;
+}
+
 .ii-bar-label {
-  color: var(--vp-c-text-2);
+  color: #181b1e;
 }
 
 .ii-bar-track {
+  position: relative;
   display: block;
   height: 10px;
   border-radius: 999px;
-  background: var(--vp-c-bg);
-  overflow: hidden;
+  background: #e9e9e4;
+  overflow: visible;
 }
 
 .ii-bar-fill {
   display: block;
   height: 100%;
   border-radius: 999px;
-  background: var(--vp-c-brand-1);
+}
+
+.ii-bar-tick {
+  position: absolute;
+  top: -2px;
+  bottom: -2px;
+  width: 2px;
+  transform: translateX(-50%);
+  background: #181b1e;
+  opacity: 0.55;
 }
 
 .ii-bar-value {
+  font-family: 'IBM Plex Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
   font-weight: 700;
   text-align: right;
-}
-
-.ii-chart-note {
-  margin: 8px 0 0;
-  color: var(--vp-c-text-2);
-  font-size: 12px;
-  line-height: 1.6;
-}
-
-.ii-vix-scale {
-  position: relative;
-  display: flex;
-  height: 36px;
-  margin-top: 28px;
-  border-radius: 8px;
-  overflow: visible;
-}
-
-.ii-vix-band {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 0 4px;
-  background: var(--vp-c-bg);
-  border-right: 1px solid var(--vp-c-divider);
-  color: var(--vp-c-text-2);
-  font-size: 12px;
-  font-weight: 600;
-  text-align: center;
-  line-height: 1.3;
-  overflow: hidden;
-}
-
-.ii-vix-band:first-child {
-  border-radius: 8px 0 0 8px;
-}
-
-.ii-vix-band:last-child {
-  border-right: none;
-  border-radius: 0 8px 8px 0;
-}
-
-.ii-vix-marker {
-  position: absolute;
-  top: -24px;
-  transform: translateX(-50%);
-  color: var(--vp-c-text-1);
-  font-size: 13px;
-  font-weight: 700;
-  white-space: nowrap;
+  overflow-wrap: anywhere;
 }
 
 .ii-waterfall {
@@ -638,25 +742,20 @@ function hostOf(value: string): string {
 }
 
 .ii-wf-axis {
-  stroke: var(--vp-c-divider);
+  stroke: #deded8;
   stroke-width: 1;
-}
-
-.ii-wf-link {
-  stroke: var(--vp-c-text-3);
-  stroke-width: 1;
-  stroke-dasharray: 4 3;
 }
 
 .ii-wf-value {
-  fill: var(--vp-c-text-1);
-  font-size: 13px;
+  fill: #181b1e;
+  font-family: 'IBM Plex Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+  font-size: 11px;
   font-weight: 700;
 }
 
 .ii-wf-label {
-  fill: var(--vp-c-text-2);
-  font-size: 12px;
+  fill: #5b646c;
+  font-size: 10px;
 }
 
 .ii-detail p {

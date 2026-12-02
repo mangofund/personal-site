@@ -91,31 +91,50 @@ export const BRIEFING_COPY = `机构指标简报 · 2026年12月2日
 - 前瞻市盈率 17.1 倍（11月20日，FactSet），低于 10 年均值；CAPE 约 39.4。
 下个触发：VIX 从下方穿过 25、HY 利差 20 天内走阔 100bp 以上、或标普跌破 200 日线，状态转风险规避。`
 
-// 四张图表（2026-12-01 快照值，与机构指标空间同一批数）
+// 六张图表（2026-12-01 快照值，与机构指标空间同一批数）
+// 图内不显示单项日期；填充宽度一律用空间卡片 pos 值（pos 字段），不是原始数值直接换算。
 export interface ChartBar {
   label: string
   value: number
   display: string
+  /** 填充宽度（%），即空间卡片 pos 值 */
+  pos: number
+  /** 填充色 */
+  fill: string
+  /** 警戒线位置（%），无则不画 */
+  tick?: number
 }
 export const VIX_VALUE = 21.96
-export const VIX_BANDS: { label: string; min: number; max: number }[] = [
-  { label: '<15 平静', min: 0, max: 15 },
-  { label: '15–20 正常', min: 15, max: 20 },
-  { label: '20–25 偏高', min: 20, max: 25 },
-  { label: '>25 压力', min: 25, max: 40 }
+export const VIX_BANDS: { label: string; min: number; max: number; color: string }[] = [
+  { label: '<15 平静', min: 0, max: 15, color: '#2e9e6b' },
+  { label: '15–20 正常', min: 15, max: 20, color: '#7bc47a' },
+  { label: '20–25 偏高', min: 20, max: 25, color: '#e6b93d' },
+  { label: '>25 压力', min: 25, max: 40, color: '#c94a3a' }
+]
+// 高收益利差：空间图上 ≈3.7%（卡片读数为 11月30日约 3.60%，图上取空间值照抄）
+export const CREDIT_SPREAD_VALUE = 3.7
+export const CREDIT_SPREAD_BANDS: { label: string; min: number; max: number; color: string }[] = [
+  { label: '<3% 过紧', min: 0, max: 3, color: '#7bc47a' },
+  { label: '3–5% 正常', min: 3, max: 5, color: '#2e9e6b' },
+  { label: '5–8% 压力', min: 5, max: 8, color: '#e6b93d' },
+  { label: '>8% 危机', min: 8, max: 10, color: '#c94a3a' }
 ]
 export const VALUATION_BARS: ChartBar[] = [
-  { label: '前瞻市盈率（11月5日）', value: 17.7, display: '17.7 倍' },
-  { label: '前瞻市盈率（11月13日）', value: 18.3, display: '18.3 倍' },
-  { label: '10 年均值', value: 18.9, display: '约 18.9 倍' },
-  { label: '5 年均值', value: 20.0, display: '约 20.0 倍' },
-  { label: 'CAPE（11月20日）', value: 39.4, display: '约 39.4' }
+  { label: 'CAPE 约 39.4', value: 39.4, display: '均值 17.4', pos: 84, fill: '#b3372c' },
+  { label: '远期 PE 18.3×', value: 18.3, display: '5年均值 20.0', pos: 61, fill: '#0d7a4d' },
+  { label: 'ERP ≈0.7pp', value: 0.7, display: '历史 3–4pp', pos: 18, fill: '#b3372c' }
 ]
 export const BREADTH_SENTIMENT_BARS: ChartBar[] = [
-  { label: '高于 200 日线', value: 35, display: '35%' },
-  { label: '高于 50 日线', value: 38, display: '38%' },
-  { label: 'AAII 看涨', value: 37.1, display: '37.1%' },
-  { label: 'AAII 看跌', value: 45.4, display: '45.4%' }
+  { label: '站上200日线', value: 35, display: '35%', pos: 35, fill: '#d9a83e', tick: 40 },
+  { label: 'AAII 看跌', value: 45.4, display: '45.4%', pos: 45, fill: '#5b646c', tick: 50 },
+  { label: '美银现金（逆向）', value: 3.6, display: '3.6%', pos: 36, fill: '#b3372c', tick: 40 }
+]
+// 宏观温度：数值以空间图为准照抄（ISM 55.5、初请 19.5 万、GDPNow 约 2.9%，与 12-01 简报的 55.4 / 19.6 万 / 3.1% 有口径差异）
+export const MACRO_TEMPERATURE_BARS: ChartBar[] = [
+  { label: 'ISM 制造 55.5', value: 55.5, display: '线 50', pos: 55, fill: '#0d7a4d', tick: 50 },
+  { label: '初请 4 周均值', value: 19.5, display: '19.5 万', pos: 39, fill: '#0d7a4d', tick: 60 },
+  { label: 'CPI 同比 +3.7%', value: 3.7, display: '目标 2%*', pos: 74, fill: '#b3372c', tick: 40 },
+  { label: 'GDPNow 约 2.9%', value: 2.9, display: '趋势 ~1.9%', pos: 58, fill: '#0d7a4d', tick: 38 }
 ]
 export const LIQUIDITY_WATERFALL: { label: string; value: number; display: string; total: boolean }[] = [
   { label: '美联储资产 WALCL', value: 6.73, display: '6.73 万亿美元', total: false },
