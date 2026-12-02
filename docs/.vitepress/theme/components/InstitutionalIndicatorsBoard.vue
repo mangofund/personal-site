@@ -97,6 +97,7 @@ function hostOf(value: string): string {
             ></span>
             <span class="ii-bar-value">{{ b.display }}</span>
           </div>
+          <p class="ii-chart-note">ERP（股债收益差）≈0.7pp，历史 3–4pp；CAPE 长期均值 17.4。</p>
         </figure>
         <figure class="ii-chart">
           <figcaption>广度与情绪（0–100）</figcaption>
@@ -107,7 +108,7 @@ function hostOf(value: string): string {
             ></span>
             <span class="ii-bar-value">{{ b.display }}</span>
           </div>
-          <p class="ii-chart-note">AAII 与恐贪指数为 2026-12-01 公开页读数。</p>
+          <p class="ii-chart-note">站上均线为 2026-11-30 数据，AAII 为截至 2026-11-25 当周调查。</p>
         </figure>
         <figure class="ii-chart">
           <figcaption>净流动性瀑布（万亿美元，11月25日）</figcaption>

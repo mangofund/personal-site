@@ -96,26 +96,25 @@ export interface ChartBar {
   value: number
   display: string
 }
-export const VIX_VALUE = 19.26
+export const VIX_VALUE = 21.96
 export const VIX_BANDS: { label: string; min: number; max: number }[] = [
-  { label: '<15 风险偏好', min: 0, max: 15 },
-  { label: '15–25 正常', min: 15, max: 25 },
-  { label: '25–35 压力', min: 25, max: 35 },
-  { label: '≥35 危机', min: 35, max: 40 }
+  { label: '<15 平静', min: 0, max: 15 },
+  { label: '15–20 正常', min: 15, max: 20 },
+  { label: '20–25 偏高', min: 20, max: 25 },
+  { label: '>25 压力', min: 25, max: 40 }
 ]
 export const VALUATION_BARS: ChartBar[] = [
   { label: '前瞻市盈率（11月5日）', value: 17.7, display: '17.7 倍' },
   { label: '前瞻市盈率（11月13日）', value: 18.3, display: '18.3 倍' },
   { label: '10 年均值', value: 18.9, display: '约 18.9 倍' },
   { label: '5 年均值', value: 20.0, display: '约 20.0 倍' },
-  { label: 'CAPE（11月）', value: 39.4, display: '约 39.4' }
+  { label: 'CAPE（11月20日）', value: 39.4, display: '约 39.4' }
 ]
 export const BREADTH_SENTIMENT_BARS: ChartBar[] = [
   { label: '高于 200 日线', value: 35, display: '35%' },
   { label: '高于 50 日线', value: 38, display: '38%' },
   { label: 'AAII 看涨', value: 37.1, display: '37.1%' },
-  { label: 'AAII 看跌', value: 45.4, display: '45.4%' },
-  { label: '恐贪指数', value: 35, display: '35（恐惧）' }
+  { label: 'AAII 看跌', value: 45.4, display: '45.4%' }
 ]
 export const LIQUIDITY_WATERFALL: { label: string; value: number; display: string; total: boolean }[] = [
   { label: '美联储资产 WALCL', value: 6.73, display: '6.73 万亿美元', total: false },
