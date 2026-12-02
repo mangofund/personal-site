@@ -48,7 +48,7 @@ export const INSTITUTIONAL_INDICATOR_GROUPS: { code: IndicatorGroupCode; label: 
 
 export const REGIME_SUMMARY = '风险偏好但脆弱'
 export const REGIME_NOTE =
-  'VIX 19.26 回落但未到 15 以下、高收益利差约 3.6% 正常、2s10s 正斜率，风险偏好未破；但恐贪指数 35（恐惧）、美银调查现金仅 3.6%（逆向卖出信号亮着）、10 年实际利率 2.78% 处于 2003 年以来约 99 百分位、仅 35% 成分股高于 200 日线，基本面偏脆弱。'
+  'VIX 19.26 回落但未到 15 以下、高收益利差 ≈3.7% 正常、2s10s 正斜率，风险偏好未破；但恐贪指数 35（恐惧）、美银调查现金仅 3.6%（逆向卖出信号亮着）、10 年实际利率 2.78% 处于 2003 年以来约 99 百分位、仅 35% 成分股高于 200 日线，基本面偏脆弱。'
 
 export interface SnapshotReading {
   label: string
@@ -58,7 +58,7 @@ export interface SnapshotReading {
 
 export const SNAPSHOT_READINGS: SnapshotReading[] = [
   { label: 'VIX', value: '19.26', note: '12月1日收盘' },
-  { label: '高收益利差', value: '约 3.6%', note: '11月30日' },
+  { label: '高收益利差', value: '≈3.7%', note: '11月30日' },
   { label: '2s10s', value: '+19bp', note: '11月30日，正斜率' },
   { label: '10 年实际利率', value: '2.78%', note: '11月30日' },
   { label: '净流动性', value: '5.83 万亿美元', note: '11月25日' },
@@ -67,7 +67,7 @@ export const SNAPSHOT_READINGS: SnapshotReading[] = [
   { label: '前瞻 EPS', value: '约 420 美元', note: '11月20日，FactSet' },
   { label: 'CAPE', value: '约 39.4', note: '11月' },
   { label: 'NFCI', value: '−0.444', note: '截至11月20日当周' },
-  { label: '初请 4 周均值', value: '196,000', note: '截至11月21日当周' },
+  { label: '初请 4 周均值', value: '19.5 万', note: '截至11月21日当周' },
   { label: '美元指数', value: '约 104.73', note: '12月1日' }
 ]
 
@@ -75,7 +75,7 @@ export const SNAPSHOT_READINGS: SnapshotReading[] = [
 export const BRIEFING_DATE = '2026-12-02'
 export const BRIEFING_SIGNALS: string[] = [
   'VIX 19.26（12月1日收盘，−12.30%），回落至 15–25 正常区间下沿。',
-  '高收益利差 3.60%（11月30日），收窄 8bp，仍在 350–600bp 谨慎区间。',
+  '高收益利差 ≈3.7%（11月30日），收窄 8bp，仍在 350–600bp 谨慎区间。',
   '恐贪指数 35（恐惧），AAII 看跌 45.4% 高于看涨 37.1%，情绪偏弱。',
   '净流动性 5.83 万亿美元（11月25日），背景偏顺；美元指数 104.73。',
   '前瞻市盈率 17.1 倍（11月20日，FactSet），低于 10 年均值；CAPE 约 39.4。'
@@ -85,7 +85,7 @@ export const BRIEFING_TRIGGER =
 export const BRIEFING_COPY = `机构指标简报 · 2026年12月2日
 状态：风险偏好但脆弱
 - VIX 19.26（12月1日收盘，−12.30%），回落至 15–25 正常区间下沿。
-- 高收益利差 3.60%（11月30日），收窄 8bp，仍在 350–600bp 谨慎区间。
+- 高收益利差 ≈3.7%（11月30日），收窄 8bp，仍在 350–600bp 谨慎区间。
 - 恐贪指数 35（恐惧），AAII 看跌 45.4% 高于看涨 37.1%，情绪偏弱。
 - 净流动性 5.83 万亿美元（11月25日），背景偏顺；美元指数 104.73。
 - 前瞻市盈率 17.1 倍（11月20日，FactSet），低于 10 年均值；CAPE 约 39.4。
@@ -111,7 +111,7 @@ export const VIX_BANDS: { label: string; min: number; max: number; color: string
   { label: '20–25 偏高', min: 20, max: 25, color: '#e6b93d' },
   { label: '>25 压力', min: 25, max: 40, color: '#c94a3a' }
 ]
-// 高收益利差：空间图上 ≈3.7%（卡片读数为 11月30日约 3.60%，图上取空间值照抄）
+// 高收益利差：图卡均取空间值 ≈3.7%（11月30日）
 export const CREDIT_SPREAD_VALUE = 3.7
 export const CREDIT_SPREAD_BANDS: { label: string; min: number; max: number; color: string }[] = [
   { label: '<3% 过紧', min: 0, max: 3, color: '#7bc47a' },
@@ -129,7 +129,7 @@ export const BREADTH_SENTIMENT_BARS: ChartBar[] = [
   { label: 'AAII 看跌', value: 45.4, display: '45.4%', pos: 45, fill: '#5b646c', tick: 50 },
   { label: '美银现金（逆向）', value: 3.6, display: '3.6%', pos: 36, fill: '#b3372c', tick: 40 }
 ]
-// 宏观温度：数值以空间图为准照抄（ISM 55.5、初请 19.5 万、GDPNow 约 2.9%，与 12-01 简报的 55.4 / 19.6 万 / 3.1% 有口径差异）
+// 宏观温度：数值与空间图一致（ISM 55.5、初请 19.5 万、GDPNow 约 2.9%）；卡片与快照已同步到同一批空间值
 export const MACRO_TEMPERATURE_BARS: ChartBar[] = [
   { label: 'ISM 制造 55.5', value: 55.5, display: '线 50', pos: 55, fill: '#0d7a4d', tick: 50 },
   { label: '初请 4 周均值', value: 19.5, display: '19.5 万', pos: 39, fill: '#0d7a4d', tick: 60 },
@@ -273,7 +273,7 @@ export const INSTITUTIONAL_INDICATOR_ENTRIES_CREDIT: InstitutionalIndicatorEntry
     name: '高收益利差（HY OAS）',
     signal: '垃圾债相对国债的额外收益率（期权调整后），违约风险的定价；债券市场对股市的实时投票，通常领先股市。',
     trigger: '长期均值约 5.4%（1997 年以来）。低于 3% 为紧 / 自满（风险偏好但无缓冲）；3–5% 正常；5–8% 谨慎 / 压力，股票摇摆、去风险；高于 8% 为危机（2008 年约 20%，2020 年约 11%）。从周期低点走阔 150bp 而股市仍涨为经典警告；20 天内走阔 100bp 为压力升高。',
-    reading: '约 3.60%',
+    reading: '≈3.7%',
     readingDate: '2026年11月30日',
     source: 'FRED BAMLH0A0HYM2（免费，每日）',
     sourceUrl: 'https://fred.stlouisfed.org/series/BAMLH0A0HYM2',
@@ -483,7 +483,7 @@ export const INSTITUTIONAL_INDICATOR_ENTRIES_MACRO: InstitutionalIndicatorEntry[
     name: '初请失业金人数',
     signal: '新增失业保险申请，最快的劳动力信号，领先失业率。',
     trigger: '4 周均值：低于 20 万非常强劲；20–25 万健康；25–30 万警告（尤其呈上升趋势）；持续高于 30 万为衰退恐惧（战后 11 次衰退中有 11 次提前出现，领先 3–4 个月）。4 周均值从低点上升 10%，或持续上升 5 万，为早期警告。',
-    reading: '4 周均值 196,000',
+    reading: '4 周均值 194,750',
     readingDate: '截至2026年11月21日当周',
     source: '劳工部 ETA（免费）；FRED ICSA、IC4WSA（4 周均值）、CCSA（续请）',
     sourceUrl: 'https://fred.stlouisfed.org/series/IC4WSA',
@@ -499,7 +499,7 @@ export const INSTITUTIONAL_INDICATOR_ENTRIES_MACRO: InstitutionalIndicatorEntry[
     name: 'ISM 制造业 / 服务业 PMI',
     signal: '采购经理调查：新订单、生产、就业、价格。',
     trigger: '50 为扩张 / 收缩分界；制造业低于 48 持续 3 个月，二战后每次衰退前都出现过（2015–16 年有假阳性）；PMI 持续高于 47.5 一般意味着整体经济扩张。最受关注的是新订单与支付价格（高于 70 为通胀压力）。',
-    reading: '制造业 55.4',
+    reading: '制造业 55.5',
     readingDate: '2026年11月',
     source: 'ISM（ismworld.org）headline 经新闻稿免费；完整分项 / 历史部分授权',
     sourceUrl: null,
@@ -516,7 +516,7 @@ export const INSTITUTIONAL_INDICATOR_ENTRIES_MACRO: InstitutionalIndicatorEntry[
     name: '亚特兰大联储 GDPNow',
     signal: '当季实际 GDP 增速的实时预测，每次重要数据发布后更新。',
     trigger: '没有固定触发线，与趋势增速（约 1.8–2.0%）和共识比较：远高于趋势 + 通胀火热为鹰派美联储风险；向 0 / 负值下滑为衰退风险，转防御。',
-    reading: '约 3.1%',
+    reading: '约 2.9%',
     readingDate: '2026年12月1日',
     source: '亚特兰大联储 GDPNow（免费）',
     sourceUrl: 'https://www.atlantafed.org/cqer/research/gdpnow',
@@ -558,7 +558,7 @@ export const INSTITUTIONAL_INDICATOR_ENTRIES_VALUATION: InstitutionalIndicatorEn
     sourceNote: 'FactSet 每周 Earnings Insight 摘要',
     updateFreq: '每周（FactSet 周五）',
     noFreeSource: false,
-    detail: '2026 年 2 月 21.5 倍；2026 年 11 月 5 日 17.7 倍为 3 年多最低。'
+    detail: '2026 年 2 月 21.5 倍；2026 年 11 月 5 日 17.7 倍为 3 年多最低。10 年均值约 18.9 倍（区间 18.7–19.1 倍）。'
   },
   {
     code: 'E2',

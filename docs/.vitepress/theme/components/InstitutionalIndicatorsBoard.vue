@@ -688,7 +688,7 @@ function hostOf(value: string): string {
 
 .ii-bar-row {
   display: grid;
-  grid-template-columns: 128px minmax(0, 1fr) 62px;
+  grid-template-columns: 128px minmax(0, 1fr) 88px;
   align-items: center;
   gap: 8px;
   margin-bottom: 8px;
@@ -733,7 +733,7 @@ function hostOf(value: string): string {
   font-family: 'IBM Plex Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
   font-weight: 700;
   text-align: right;
-  overflow-wrap: anywhere;
+  white-space: nowrap;
 }
 
 .ii-waterfall {
