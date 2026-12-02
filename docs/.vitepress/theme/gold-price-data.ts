@@ -1,7 +1,7 @@
 // 金价：每日金价、美债、防御股、加密（2026-11-07 起）
 // 数据来源：~/workspace/goals/daily-gold-price-benchmark/hidden_files/gold-series-extract.json
 // 由每日金价两报（早报 + 收盘）抽取，每天一个点、优先取收盘值；11 月 11 日无数据，留空。
-// sentiment 自 2026-12-01 起新增，12 月 2 日起才有数据，目前全为 null；有数据时再渲染市场情绪区块。
+// sentiment 自 2026-12-01 起新增，12 月 2 日起有数据；此前全为 null。
 // 本文件只作静态数据，不联网。
 
 export type GoldSlot = 'morning' | 'close'
@@ -48,7 +48,7 @@ export interface GoldSeriesPoint {
 
 export const GOLD_SERIES_START = '2026-11-07'
 
-// 24 个点：2026-11-07 → 2026-12-01，11 月 11 日缺失。
+// 25 个点：2026-11-07 → 2026-12-02，11 月 11 日缺失。
 export const GOLD_SERIES: GoldSeriesPoint[] = [
   {
     "date": "2026-11-07",
@@ -1487,7 +1487,80 @@ export const GOLD_SERIES: GoldSeriesPoint[] = [
       }
     },
     "sentiment": null
+  },
+  {
+    "date": "2026-12-02",
+    "slot": "close",
+    "domestic": {
+      "price": 772.5,
+      "chgPct": -0.9
+    },
+    "au9999": {
+      "price": 773.5,
+      "chgPct": -0.8
+    },
+    "intl": {
+      "price": 3608.54,
+      "chgPct": 0.1
+    },
+    "yields": {
+      "m3": {
+        "pct": 4.21,
+        "bp": 6
+      },
+      "y2": {
+        "pct": 4.84,
+        "bp": 10
+      },
+      "y5": {
+        "pct": 4.89,
+        "bp": 13
+      },
+      "y10": {
+        "pct": 5.06,
+        "bp": 13
+      },
+      "y30": {
+        "pct": 5.41,
+        "bp": 10
+      },
+      "spread2s10sBp": 22
+    },
+    "stocks": {
+      "brkb": {
+        "price": 573.72,
+        "chgPct": -0.1
+      },
+      "cost": {
+        "price": 1077.06,
+        "chgPct": -0.2
+      }
+    },
+    "crypto": {
+      "btc": {
+        "price": 59840,
+        "chg24Pct": -0.9
+      },
+      "eth": {
+        "price": 1668,
+        "chg24Pct": -1.6
+      }
+    },
+    "sentiment": {
+      "fearGreed": {
+        "value": 35,
+        "label": "恐惧"
+      },
+      "vix": {
+        "value": 19.26,
+        "chgPct": -12.3
+      },
+      "sp500": {
+        "fwdPE": 17.1,
+        "fwdEPS": 420
+      }
+    }
   }
 ]
-// 最新快照 = 最后一个点（2026-12-01 收盘），收盘 cron 追加新点后自动更新。
+// 最新快照 = 最后一个点（2026-12-02 收盘），收盘 cron 追加新点后自动更新。
 export const GOLD_LATEST: GoldSeriesPoint = GOLD_SERIES[GOLD_SERIES.length - 1]
