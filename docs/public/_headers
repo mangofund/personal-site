@@ -337,6 +337,12 @@
 /ai/trends/claude-ban-reasons/
   Cache-Control: public, max-age=0, must-revalidate
 
+/ai/trends/claude-code-verification
+  Cache-Control: public, max-age=0, must-revalidate
+
+/ai/trends/claude-code-verification/
+  Cache-Control: public, max-age=0, must-revalidate
+
 /ai/trends/claude-drug-development
   Cache-Control: public, max-age=0, must-revalidate
 

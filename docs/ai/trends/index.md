@@ -10,6 +10,7 @@ updated: 2026-11-25
 
 ## 文章列表
 
+- [Claude Code 靠验证，让上百 Agent 并行干活](/ai/trends/claude-code-verification) · 2026.12.02
 - [Cloudflare：一个开关，让 AI 智能体搜索你的网站](/ai/trends/cloudflare-search-for-agents) · 2026.12.02
 - [Anthropic发布了格密码的论文，可以破解加密货币吗？](/ai/trends/anthropic-lattice-bitcoin) · 2026.12.01
 - [ChatGPT四周年：AI已经改变了世界，AGI还要等多久？](/ai/trends/chatgpt-4th-anniversary) · 2026.12.01
