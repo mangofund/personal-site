@@ -1,9 +1,24 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-01T20:59:54.987335Z",
+  "generatedAt": "2026-12-02T00:00:11.006265Z",
   "source": "mei-ri-tui-song",
-  "count": 190,
+  "count": 191,
   "items": [
+    {
+      "key": "wechat||2026-12-02",
+      "id": 191,
+      "category": "wechat",
+      "slot": "",
+      "pushDate": "2026-12-02",
+      "title": "公众号数据 12月2日",
+      "summary": "后台需扫码登录，今日数据未出",
+      "body": "公众号数据 12月2日\n\n今天是 12月2日。微信公众号后台登录已失效，打开 mp.weixin.qq.com 停在扫码登录页，未能进入 PRO的茶里芒果 后台，因此后台最新完整日、近 7 天数据和最近群发文数据均未出数，无法出日报。\n\n请在下方卡片扫码登录，登录完成后数据将自动拉取。",
+      "metrics": null,
+      "status": "blocked",
+      "statusNote": "需扫码登录",
+      "fetchedAt": "2026-12-01T23:56:20.722Z",
+      "isPinned": false
+    },
     {
       "key": "alerts|MU|2026-12-02",
       "id": 190,
