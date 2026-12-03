@@ -1,4 +1,4 @@
-// 机构指标：31 个指标（S 级 18、A 级 13；核实于 2026-12-01，按机构指标空间 2026-12-02 精简结果同步）
+// 机构指标：35 个指标（S 级 21、A 级 14；核实于 2026-12-01，按机构指标空间 2026-12-02 精简结果同步；2026-12-03 新增聪明钱 4 项，与空间一致）
 // 数据来源：~/workspace/research_notes/institutional-indicators-buy-sell-20261201-0954/report.md
 // 逐项照搬报告；报告未给当前读数的项 reading 为 null，不编数。
 // 读数随每日 08:30 机构指标简报更新，最新刷新 2026-12-03，非实时。
@@ -486,6 +486,70 @@ export const INSTITUTIONAL_INDICATOR_ENTRIES_POSITIONING: InstitutionalIndicator
     updateFreq: '每日（发行人）/ 每周（ETF.com）',
     noFreeSource: false,
     detail: '截至 2026 年 11 月 20 日当周：美国 ETF 总计 +570 亿美元，但 QQQ、SPY、GLD、HYG 均净流出，是轮动而非一致的风险偏好。'
+  },
+  {
+    code: 'P3',
+    tier: 'S',
+    groupCode: 'positioning',
+    name: '13F 机构持仓合计',
+    signal: '规模 1 亿美元以上机构投资管理人每季向 SEC 申报的 13(f) 证券多头持仓合计，聪明钱持仓面的全量快照。只含多头，不含空头、现金与债券。',
+    trigger: '以相对增减仓读：相对变化 >+2pp = 机构主动加仓；−2pp 至 +2pp = 跟随市场；<−2pp = 机构主动减仓。只看方向与持续性：单季减仓不作信号，连续两季主动减仓才确认。13F 是历史快照，不是实时持仓，不作择时触发。',
+    reading: '合计 71.37 万亿美元（Q3 2026 季末，环比 −1.2%）',
+    readingDate: 'Q3 2026 季末持仓，截至 2026-12-02 汇总',
+    source: 'SEC EDGAR 13F-HR（免费）+ SEC 13F 季度数据集',
+    sourceUrl: 'https://www.sec.gov/data-research/sec-markets-data/form-13f-data-sets?output=1',
+    sourceNote: null,
+    updateFreq: '每季 · 季后 45 天内披露',
+    noFreeSource: false,
+    detail: '机构合计市值 71.37 万亿美元，相对标普 500 主动减仓 −3.23pp（合计环比 −1.2%，标普三季度 +2.03%）；申报 8,748 家。单季主动减仓，需连续两季确认。只含 13(f) 证券多头：美股、封闭式基金与 ETF；不含空头、现金、大部分债券与非 13(f) 证券。持仓是季末快照，披露时已滞后至少 45 天，管理人可能已调仓。修正申报（13F-HR/A）以最新版为准。合计值为申报汇总，SEC 不发布官方加总数；同一股票多家持有会重复计算。'
+  },
+  {
+    code: 'P4',
+    tier: 'A',
+    groupCode: 'positioning',
+    name: '内部人买卖比',
+    signal: '董事、高管与 10% 以上股东在公开市场买卖自家股票的对比，内部人用真金白银投票的方向。只计公开市场买卖，不计授予、行权、赠与与代扣税。',
+    trigger: '以笔数买/卖比读（Breakaway，2025-10 月以来分布；12 个月均值约 0.29）：≥0.60 = 内部人集中买入、逆向乐观；0.20–0.60 = 正常；<0.20 = 买入极度稀少、警告。卖出多是常态（薪酬变现），低比值本身不是卖出信号；高比值（≥0.60）才是强逆向信号。不同供应商口径不可比：本卡只用笔数口径（Breakaway），不用公司数口径与美元口径。',
+    reading: '买/卖比 0.42（2026 年 11 月，买入 1,174 笔 · 卖出 2,824 笔）',
+    readingDate: '2026 年 11 月（12 月 1 日发布）',
+    source: 'Breakaway 内部人交易统计（免费，Form 4）',
+    sourceUrl: 'https://getbreakaway.com/insiders/statistics/2026-11',
+    sourceNote: null,
+    updateFreq: '每月 · 次月初取上月终值',
+    noFreeSource: false,
+    detail: '买/卖比 0.42，高于过去 12 个月均值 0.29，处于正常区上沿；买入 10 亿美元、卖出 110 亿美元。买入 358 家公司、卖出 710 家公司。比值计 Form 4 公开市场买卖笔数（P/S 代码），不计授予、行权、赠与、代扣税；按申报日期计入月份。10b5-1 计划卖出已剔除（预设流动性，不代表最新判断），10b5-1 计划买入计入并标注。同一笔交易多方重复申报只计一次。Breakaway 记录始于 2025 年 10 月 7 日，历史序列仅 14 个月，触发线按该窗口分布设定、随序列延长复核。不同供应商口径不可比：本卡只用笔数口径（Breakaway），不用公司数口径（Quotelinks）与美元口径。'
+  },
+  {
+    code: 'P5',
+    tier: 'S',
+    groupCode: 'positioning',
+    name: '做空占比（标普 500）',
+    signal: '已卖空未回补的股数占市值的比重，空头押注的拥挤程度。做空占比高 = 空头拥挤（轧空燃料）；占比低 = 空头稀少、缺少对冲缓冲。',
+    trigger: '以标普 500 做空市值占比的历史分位读（2017-12 月以来分布；2026-11-13 结算：1.96%，约 97th 百分位）：≥2.00% = 空头极度拥挤；1.50–2.00% = 正常偏高；<1.50% = 空头稀少。读法是逆向的：占比高不是看空确认，而是潜在买盘燃料；占比低不单独构成卖出信号，只作背景。',
+    reading: '标普 500 做空 1.96%（环比 +0.04pp）',
+    readingDate: '2026-11-13 结算',
+    source: 'FINRA Equity Short Interest（免费，Rule 4560）',
+    sourceUrl: 'https://www.finra.org/finra-data/browse-catalog/equity-short-interest/data',
+    sourceNote: null,
+    updateFreq: '双周 · 结算日后第 7 个工作日公布',
+    noFreeSource: false,
+    detail: '标普 500 做空 1.96%，约历史 97th 百分位；正常偏高。中位个股做空 3.03%，做空超 10% 个股占 4.2%。卖空市值 1,325 亿美元（501 只成分股），同比 +0.36pp；全市场做空 2.24%（2.04 万亿美元，4,623 只）。FINRA 每券公布卖空股数与回补天数（days to cover）；本卡市值占比为逐券加总后自算，非 FINRA 直接公布。2026 年 5 月 FINRA 曾提议改周报，截至 2026-12-03 仍为双周。做空占比低本身不是卖出信号。'
+  },
+  {
+    code: 'P6',
+    tier: 'S',
+    groupCode: 'positioning',
+    name: 'ICI 每周基金流',
+    signal: '美国长期共同基金与 ETF 的每周净流入 / 流出，散户与配置资金实际流向的官方估计。股票类流入 = 风险偏好确认，持续流出 = 资金撤退。',
+    trigger: '以 4 周累计股票类净流读：>+$200 亿 = 资金加速入场；−$200 亿 至 +$200 亿 = 正常波动；<−$200 亿 = 资金持续流出。周度估计值会被修正，以最新修订版为准；集合投资信托（CIT）等口径事件致单周异常时在备注中注明、不单独作信号。',
+    reading: '股票类 4 周累计 +$102 亿（当周 −$86 亿）',
+    readingDate: '截至 2026-11-24 一周',
+    source: 'ICI 每周基金流（免费，覆盖 98% 以上行业资产）',
+    sourceUrl: 'https://www.ici.org/research/stats/combined_flows',
+    sourceNote: null,
+    updateFreq: '每周 · 周三公布',
+    noFreeSource: false,
+    detail: '股票类 4 周累计 +$102 亿美元，正常波动；当周 −$86 亿，债券类 −$42 亿。11/24 当周为六日感恩节区间。4 周明细（百万美元）：11/24 −8,633；11/18 +56,105；11/11 +37,022；11/4 +17,432，合计 +101,926。合并口径 = 长期共同基金净新现金流 + ETF 净发行；单看长期基金会漏掉向 ETF 的迁移。周度为估计值（覆盖 98% 以上资产），月度实际值见 ICI《Trends in Mutual Fund Investing》，两者有差异。2026-10-14 当周国内股票基金大额流出主因是集合投资信托（CIT）活动，非散户赎回——读数须看 ICI 当期注释。'
   },
 
 
