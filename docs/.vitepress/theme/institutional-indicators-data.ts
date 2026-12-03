@@ -143,6 +143,56 @@ export const LIQUIDITY_WATERFALL: { label: string; value: number; display: strin
   { label: '净流动性', value: 5.83, display: '5.83 万亿美元', total: true }
 ]
 
+// 六张图「当前程度」输入：每图参与卡片 + 当前状态（与机构指标空间同规则）
+// 状态：good 乐观 / normal 正常 / warn 警告 / null 未知（不计）。
+// 程度由 Board.vue 按参与卡片实时推导：乐观 +1、正常 0、警告 −1，等权均值；
+// m≥+0.5 乐观、+0.2≤m<+0.5 偏乐观、−0.2<m<+0.2 正常、−0.5<m≤−0.2 悲观、m≤−0.5 危险。
+// 每日 08:30 简报更新读数时同步更新这里的状态输入，只改状态，不手写程度值。
+// 图表柱条常量（VIX_VALUE 等）是冻结的 2026-12-01 快照，不随程度改动。
+export type ChartDegreeStatus = 'good' | 'normal' | 'warn' | null
+export type ChartDegreeKey = 'vix' | 'credit' | 'breadth' | 'valuation' | 'macro' | 'liquidity'
+export const CHART_DEGREE_INPUT: Record<
+  ChartDegreeKey,
+  { code: string; status: ChartDegreeStatus }[]
+> = {
+  vix: [
+    { code: 'V1', status: 'normal' },
+    { code: 'V2', status: 'normal' },
+    { code: 'V4', status: 'normal' }
+  ],
+  credit: [
+    { code: 'C1', status: 'normal' },
+    { code: 'C2', status: 'good' },
+    { code: 'C3', status: 'good' },
+    { code: 'C4', status: 'good' },
+    { code: 'C7', status: 'warn' }
+  ],
+  breadth: [
+    { code: 'BR2', status: 'warn' },
+    { code: 'BR5', status: 'warn' },
+    { code: 'S2', status: 'normal' },
+    { code: 'S4', status: 'warn' }
+  ],
+  valuation: [
+    { code: 'E1', status: 'normal' },
+    { code: 'E2', status: 'warn' },
+    { code: 'E3', status: 'warn' }
+  ],
+  macro: [
+    { code: 'M1', status: 'warn' },
+    { code: 'M3', status: 'good' },
+    { code: 'M4', status: 'good' },
+    { code: 'M5', status: 'good' },
+    { code: 'M7', status: 'good' },
+    { code: 'M8', status: 'good' }
+  ],
+  liquidity: [
+    { code: 'L4', status: 'good' },
+    { code: 'L5', status: 'normal' },
+    { code: 'L6', status: 'warn' }
+  ]
+}
+
 export const INSTITUTIONAL_INDICATOR_ENTRIES_CORE: InstitutionalIndicatorEntry[] = [
 
   {

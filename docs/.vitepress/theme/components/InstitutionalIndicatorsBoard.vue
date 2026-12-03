@@ -2,6 +2,7 @@
 import { computed, ref } from 'vue'
 import {
   BREADTH_SENTIMENT_BARS,
+  CHART_DEGREE_INPUT,
   CREDIT_SPREAD_BANDS,
   CREDIT_SPREAD_VALUE,
   INSTITUTIONAL_INDICATOR_ENTRIES,
@@ -13,6 +14,7 @@ import {
   VALUATION_BARS,
   VIX_BANDS,
   VIX_VALUE,
+  type ChartDegreeStatus,
   type IndicatorGroupCode,
   type InstitutionalIndicatorEntry
 } from '../institutional-indicators-data'
@@ -23,6 +25,43 @@ type GroupFilter = IndicatorGroupCode | 'all'
 // 高收益利差刻度 32px/百分点，3.7 → 118。
 const vixMarkerX = Math.round(VIX_VALUE * 8)
 const creditMarkerX = Math.round(CREDIT_SPREAD_VALUE * 32)
+
+// 图表「当前程度」：与机构指标空间同规则。参与卡片状态来自 CHART_DEGREE_INPUT，
+// 乐观 +1、正常 0、警告 −1，等权均值；未知（null）不计。
+// m≥+0.5 乐观、+0.2≤m<+0.5 偏乐观、−0.2<m<+0.2 正常、−0.5<m≤−0.2 悲观、m≤−0.5 危险。
+interface ChartDegree {
+  label: string
+  className: string
+  warn: number
+  normal: number
+  good: number
+}
+
+function chartDegree(cards: { code: string; status: ChartDegreeStatus }[]): ChartDegree {
+  let warn = 0
+  let normal = 0
+  let good = 0
+  for (const c of cards) {
+    if (c.status === 'warn') warn++
+    else if (c.status === 'normal') normal++
+    else if (c.status === 'good') good++
+  }
+  const n = warn + normal + good
+  if (n === 0) return { label: '未知', className: 'ii-deg-w', warn, normal, good }
+  const m = (good - warn) / n
+  if (m >= 0.5) return { label: '乐观', className: 'ii-deg-g', warn, normal, good }
+  if (m >= 0.2) return { label: '偏乐观', className: 'ii-deg-lg', warn, normal, good }
+  if (m > -0.2) return { label: '正常', className: 'ii-deg-w', warn, normal, good }
+  if (m > -0.5) return { label: '悲观', className: 'ii-deg-a', warn, normal, good }
+  return { label: '危险', className: 'ii-deg-r', warn, normal, good }
+}
+
+const vixDegree = computed(() => chartDegree(CHART_DEGREE_INPUT.vix))
+const creditDegree = computed(() => chartDegree(CHART_DEGREE_INPUT.credit))
+const breadthDegree = computed(() => chartDegree(CHART_DEGREE_INPUT.breadth))
+const valuationDegree = computed(() => chartDegree(CHART_DEGREE_INPUT.valuation))
+const macroDegree = computed(() => chartDegree(CHART_DEGREE_INPUT.macro))
+const liquidityDegree = computed(() => chartDegree(CHART_DEGREE_INPUT.liquidity))
 
 const search = ref('')
 const group = ref<GroupFilter>('all')
@@ -84,7 +123,10 @@ function hostOf(value: string): string {
         <figure class="ii-chart">
           <div class="ii-chart-head">
             <h4>VIX {{ VIX_VALUE }}</h4>
-            <span class="ii-deg ii-deg-r">程度：偏高</span>
+            <span class="ii-deg" :class="vixDegree.className"
+              >当前程度：{{ vixDegree.label }}（警告 {{ vixDegree.warn }} · 正常 {{ vixDegree.normal }} ·
+              乐观 {{ vixDegree.good }}）</span
+            >
           </div>
           <p class="ii-chart-sub">分档：&lt;15 平静 · 15–20 正常 · 20–25 偏高 · &gt;25 压力（刻度 0–40）</p>
           <svg
@@ -114,7 +156,10 @@ function hostOf(value: string): string {
         <figure class="ii-chart">
           <div class="ii-chart-head">
             <h4>高收益利差 ≈{{ CREDIT_SPREAD_VALUE }}%</h4>
-            <span class="ii-deg ii-deg-w">程度：正常</span>
+            <span class="ii-deg" :class="creditDegree.className"
+              >当前程度：{{ creditDegree.label }}（警告 {{ creditDegree.warn }} · 正常
+              {{ creditDegree.normal }} · 乐观 {{ creditDegree.good }}）</span
+            >
           </div>
           <p class="ii-chart-sub">分档：&lt;3% 过紧 · 3–5% 正常 · 5–8% 压力 · &gt;8% 危机（刻度 0–10%）</p>
           <svg
@@ -146,7 +191,10 @@ function hostOf(value: string): string {
         <figure class="ii-chart">
           <div class="ii-chart-head">
             <h4>广度与仓位</h4>
-            <span class="ii-deg ii-deg-r">程度：偏挤 / 变窄</span>
+            <span class="ii-deg" :class="breadthDegree.className"
+              >当前程度：{{ breadthDegree.label }}（警告 {{ breadthDegree.warn }} · 正常
+              {{ breadthDegree.normal }} · 乐观 {{ breadthDegree.good }}）</span
+            >
           </div>
           <p class="ii-chart-sub">0–100%，附各自警戒线（竖线）</p>
           <div v-for="b in BREADTH_SENTIMENT_BARS" :key="b.label" class="ii-bar-row">
@@ -161,7 +209,10 @@ function hostOf(value: string): string {
         <figure class="ii-chart">
           <div class="ii-chart-head">
             <h4>估值</h4>
-            <span class="ii-deg ii-deg-r">程度：长期贵</span>
+            <span class="ii-deg" :class="valuationDegree.className"
+              >当前程度：{{ valuationDegree.label }}（警告 {{ valuationDegree.warn }} · 正常
+              {{ valuationDegree.normal }} · 乐观 {{ valuationDegree.good }}）</span
+            >
           </div>
           <p class="ii-chart-sub">相对自身均值的位置</p>
           <div v-for="b in VALUATION_BARS" :key="b.label" class="ii-bar-row">
@@ -175,7 +226,10 @@ function hostOf(value: string): string {
         <figure class="ii-chart">
           <div class="ii-chart-head">
             <h4>宏观温度</h4>
-            <span class="ii-deg ii-deg-g">程度：扩张 / 健康</span>
+            <span class="ii-deg" :class="macroDegree.className"
+              >当前程度：{{ macroDegree.label }}（警告 {{ macroDegree.warn }} · 正常
+              {{ macroDegree.normal }} · 乐观 {{ macroDegree.good }}）</span
+            >
           </div>
           <p class="ii-chart-sub">附各自警戒线（竖线）</p>
           <div v-for="b in MACRO_TEMPERATURE_BARS" :key="b.label" class="ii-bar-row">
@@ -190,7 +244,10 @@ function hostOf(value: string): string {
         <figure class="ii-chart">
           <div class="ii-chart-head">
             <h4>净流动性 $5.83 万亿</h4>
-            <span class="ii-deg ii-deg-g">程度：顺风</span>
+            <span class="ii-deg" :class="liquidityDegree.className"
+              >当前程度：{{ liquidityDegree.label }}（警告 {{ liquidityDegree.warn }} · 正常
+              {{ liquidityDegree.normal }} · 乐观 {{ liquidityDegree.good }}）</span
+            >
           </div>
           <p class="ii-chart-sub">美联储资产 − TGA − 逆回购（万亿美元）</p>
           <svg
@@ -658,6 +715,16 @@ function hostOf(value: string): string {
 .ii-deg-w {
   background: #e9e9e4;
   border: 1px solid #deded8;
+  color: #181b1e;
+}
+
+.ii-deg-lg {
+  background: #7bc47a;
+  color: #181b1e;
+}
+
+.ii-deg-a {
+  background: #e6b93d;
   color: #181b1e;
 }
 
