@@ -21,8 +21,8 @@ import {
 
 type GroupFilter = IndicatorGroupCode | 'all'
 
-// 分档图当前值竖线位置（空间坐标）：VIX 刻度 8px/单位，21.96 → 176；
-// 高收益利差刻度 32px/百分点，3.7 → 118。
+// 分档图当前值竖线位置（空间坐标）：VIX 刻度 8px/单位，18.38 → 147；
+// 高收益利差刻度 32px/百分点，3.51 → 112。
 const vixMarkerX = Math.round(VIX_VALUE * 8)
 const creditMarkerX = Math.round(CREDIT_SPREAD_VALUE * 32)
 
@@ -114,7 +114,7 @@ function hostOf(value: string): string {
           <dd class="ii-snapshot-date">{{ item.note }}</dd>
         </div>
       </dl>
-      <p class="ii-note">以上为 2026-12-01 调研时点值，非实时；日更指标每天变，周更 / 月更指标按公布节奏更新。</p>
+      <p class="ii-note">以上为最新简报读数，非实时；日更指标每天变，周更 / 月更指标按公布节奏更新。</p>
     </section>
 
     <section class="ii-charts" aria-label="图表">
@@ -133,7 +133,7 @@ function hostOf(value: string): string {
             class="ii-band-chart"
             viewBox="0 0 320 54"
             role="img"
-            aria-label="VIX 分档图：当前 21.96，处于 20–25 偏高档"
+            aria-label="VIX 分档图：当前 18.38，处于 15–20 正常档"
           >
             <defs>
               <clipPath id="ii-vix-clip"><rect x="0" y="18" width="320" height="14" rx="4" /></clipPath>
@@ -166,7 +166,7 @@ function hostOf(value: string): string {
             class="ii-band-chart"
             viewBox="0 0 320 54"
             role="img"
-            aria-label="高收益利差分档图：当前约 3.7%，处于 3–5% 正常档"
+            aria-label="高收益利差分档图：当前约 3.51%，处于 3–5% 正常档"
           >
             <defs>
               <clipPath id="ii-credit-clip"><rect x="0" y="18" width="320" height="14" rx="4" /></clipPath>
@@ -272,7 +272,7 @@ function hostOf(value: string): string {
           </svg>
         </figure>
       </div>
-      <p class="ii-note">以上图表均为 2026-12-01 调研时点值，非实时。</p>
+      <p class="ii-note">以上图表按最新简报读数绘制，非实时。</p>
     </section>
 
     <div class="ii-toolbar">

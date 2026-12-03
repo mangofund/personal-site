@@ -91,7 +91,7 @@ export const BRIEFING_COPY = `机构指标简报 · 2026年12月3日
 - 前瞻市盈率 17.1 倍（11月20日，FactSet），低于 10 年均值；CAPE 约 39.4。
 下个触发：VIX 从下方穿过 25、HY 利差 20 天内走阔 100bp 以上、或标普跌破 200 日线，状态转风险规避。`
 
-// 六张图表（2026-12-01 快照值，与机构指标空间同一批数）
+// 六张图表（柱条当前值随每日 08:30 简报更新，与快照读数同一批数）
 // 图内不显示单项日期；填充宽度一律用空间卡片 pos 值（pos 字段），不是原始数值直接换算。
 export interface ChartBar {
   label: string
@@ -104,15 +104,15 @@ export interface ChartBar {
   /** 警戒线位置（%），无则不画 */
   tick?: number
 }
-export const VIX_VALUE = 21.96
+export const VIX_VALUE = 18.38
 export const VIX_BANDS: { label: string; min: number; max: number; color: string }[] = [
   { label: '<15 平静', min: 0, max: 15, color: '#2e9e6b' },
   { label: '15–20 正常', min: 15, max: 20, color: '#7bc47a' },
   { label: '20–25 偏高', min: 20, max: 25, color: '#e6b93d' },
   { label: '>25 压力', min: 25, max: 40, color: '#c94a3a' }
 ]
-// 高收益利差：图卡均取空间值 ≈3.7%（11月30日）
-export const CREDIT_SPREAD_VALUE = 3.7
+// 高收益利差：图卡均取空间值 ≈3.51%（12月3日简报）
+export const CREDIT_SPREAD_VALUE = 3.51
 export const CREDIT_SPREAD_BANDS: { label: string; min: number; max: number; color: string }[] = [
   { label: '<3% 过紧', min: 0, max: 3, color: '#7bc47a' },
   { label: '3–5% 正常', min: 3, max: 5, color: '#2e9e6b' },
@@ -121,8 +121,8 @@ export const CREDIT_SPREAD_BANDS: { label: string; min: number; max: number; col
 ]
 export const VALUATION_BARS: ChartBar[] = [
   { label: 'CAPE 约 39.4', value: 39.4, display: '均值 17.4', pos: 84, fill: '#b3372c' },
-  { label: '远期 PE 18.3×', value: 18.3, display: '5年均值 20.0', pos: 61, fill: '#0d7a4d' },
-  { label: 'ERP ≈0.7pp', value: 0.7, display: '历史 3–4pp', pos: 18, fill: '#b3372c' }
+  { label: '远期 PE 17.1×', value: 17.1, display: '5年均值 20.0', pos: 61, fill: '#0d7a4d' },
+  { label: 'ERP ≈0.8pp', value: 0.8, display: '历史 3–4pp', pos: 18, fill: '#b3372c' }
 ]
 export const BREADTH_SENTIMENT_BARS: ChartBar[] = [
   { label: '站上200日线', value: 35, display: '35%', pos: 35, fill: '#d9a83e', tick: 40 },
@@ -148,7 +148,7 @@ export const LIQUIDITY_WATERFALL: { label: string; value: number; display: strin
 // 程度由 Board.vue 按参与卡片实时推导：乐观 +1、正常 0、警告 −1，等权均值；
 // m≥+0.5 乐观、+0.2≤m<+0.5 偏乐观、−0.2<m<+0.2 正常、−0.5<m≤−0.2 悲观、m≤−0.5 危险。
 // 每日 08:30 简报更新读数时同步更新这里的状态输入，只改状态，不手写程度值。
-// 图表柱条常量（VIX_VALUE 等）是冻结的 2026-12-01 快照，不随程度改动。
+// 图表柱条当前值随每日 08:30 简报更新，与快照读数同一批数；刻度与触发线（定义）不动。
 export type ChartDegreeStatus = 'good' | 'normal' | 'warn' | null
 export type ChartDegreeKey = 'vix' | 'credit' | 'breadth' | 'valuation' | 'macro' | 'liquidity'
 export const CHART_DEGREE_INPUT: Record<
