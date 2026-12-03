@@ -1,9 +1,24 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-02T07:59:48.352377Z",
+  "generatedAt": "2026-12-02T23:59:49.138556Z",
   "source": "mei-ri-tui-song",
-  "count": 196,
+  "count": 197,
   "items": [
+    {
+      "key": "wechat||2026-12-03",
+      "id": 197,
+      "category": "wechat",
+      "slot": "",
+      "pushDate": "2026-12-03",
+      "title": "公众号数据 12月3日",
+      "summary": "需扫码登录，未读取到数据",
+      "body": "公众号数据 12月3日\n\n今天是 12月3日。微信公众号后台登录会话已失效，打开 mp.weixin.qq.com 停在扫码登录页（提示“暂未开启微信快捷登录”），未进入后台，未读取到任何数据。\n\n本期日报暂无数据。请在下方卡片扫码登录（选择 PRO的茶里芒果 账号），登录完成后可重新拉取数据。",
+      "metrics": null,
+      "status": "blocked",
+      "statusNote": "需扫码登录",
+      "fetchedAt": "2026-12-02T23:56:54.560Z",
+      "isPinned": false
+    },
     {
       "key": "gold|close|2026-12-02",
       "id": 196,
