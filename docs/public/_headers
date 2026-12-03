@@ -583,6 +583,12 @@
 /ai/trends/uber-agent-skills-evals/
   Cache-Control: public, max-age=0, must-revalidate
 
+/ai/trends/unitree-robot-fight
+  Cache-Control: public, max-age=0, must-revalidate
+
+/ai/trends/unitree-robot-fight/
+  Cache-Control: public, max-age=0, must-revalidate
+
 /ai/trends/us-market-crash-retail
   Cache-Control: public, max-age=0, must-revalidate
 
