@@ -1270,6 +1270,12 @@
 /investment/openai-125t-valuation/
   Cache-Control: public, max-age=0, must-revalidate
 
+/investment/saas-ai-budget-shift
+  Cache-Control: public, max-age=0, must-revalidate
+
+/investment/saas-ai-budget-shift/
+  Cache-Control: public, max-age=0, must-revalidate
+
 /investment/shenzhou-24
   Cache-Control: public, max-age=0, must-revalidate
 
