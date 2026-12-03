@@ -1,9 +1,39 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-03T10:59:36.937073Z",
+  "generatedAt": "2026-12-03T15:59:59.187745Z",
   "source": "mei-ri-tui-song",
   "count": 200,
   "items": [
+    {
+      "key": "alerts|MU|2026-12-03",
+      "id": 204,
+      "category": "alerts",
+      "slot": "MU",
+      "pushDate": "2026-12-03",
+      "title": "异动提醒 · 美光（MU）",
+      "summary": "MU +5.12%",
+      "body": "美光今天开盘就往上冲。\n\n10:37 左右报 756.32 美元，单日 +5.12%，前收 719.51 美元。\n\n推手是高盛：分析师 James Schneider 今天把评级从中性上调到买入，理由是 DRAM 供需一直紧到 2027 年，目标价从 1,250 美元下调到 1,100 美元。\n\n美光 CEO 在 12 月 1 日的 UBS 会上也说过，客户的供货协议签到了 2031 年以后。",
+      "metrics": null,
+      "status": "ok",
+      "statusNote": null,
+      "fetchedAt": "2026-12-03T15:40:44.057Z",
+      "isPinned": false
+    },
+    {
+      "key": "alerts|NBIS|2026-12-03",
+      "id": 203,
+      "category": "alerts",
+      "slot": "NBIS",
+      "pushDate": "2026-12-03",
+      "title": "异动提醒 · Nebius（NBIS）",
+      "summary": "NBIS +8.86%",
+      "body": "Nebius 今天 10:35 左右报 111.39 美元，单日 +8.86%，前收 102.32 美元。\n\n这波延续了 12 月 1 日的消息：公司把 AI 云的经销渠道铺开了，CDW、World Wide Technology、TD SYNNEX 都能卖它的算力，还签了多年期 GPU 容量协议。\n\nAI 算力股今天整体走强，CoreWeave、IREN 这些也都在涨。",
+      "metrics": null,
+      "status": "ok",
+      "statusNote": null,
+      "fetchedAt": "2026-12-03T15:40:43.870Z",
+      "isPinned": false
+    },
     {
       "key": "wechat||2026-12-03",
       "id": 197,
@@ -6168,36 +6198,6 @@
       "status": "ok",
       "statusNote": null,
       "fetchedAt": "2026-11-07T02:37:38.095Z",
-      "isPinned": false
-    },
-    {
-      "key": "alerts|NVDA|2026-11-06",
-      "id": 4,
-      "category": "alerts",
-      "slot": "NVDA",
-      "pushDate": "2026-11-06",
-      "title": "异动提醒 · 英伟达（NVDA）",
-      "summary": "NVDA +6.3%",
-      "body": "英伟达（NVDA）现价 $192.96，前收 $181.60，约 +6.3%，触发单日 +5% 异动线。\n原因：前一日纳指 -5.52%、费半 -12.25% 后资金回抄底；Jefferies 定性为情绪反应而非基本面反转，IREN 财报超预期带起 neocloud；当晚 21:30 的 10 月非农为关键变量。",
-      "metrics": null,
-      "status": "ok",
-      "statusNote": null,
-      "fetchedAt": "2026-11-07T02:37:38.058Z",
-      "isPinned": false
-    },
-    {
-      "key": "alerts|NBIS|2026-11-06",
-      "id": 3,
-      "category": "alerts",
-      "slot": "NBIS",
-      "pushDate": "2026-11-06",
-      "title": "异动提醒 · Nebius（NBIS）",
-      "summary": "NBIS +8.7%",
-      "body": "Nebius（NBIS）现价 $130.89，前收 $120.37，约 +8.7%，触发单日 +5% 异动线。\n原因：前一日纳指 -5.52%、费半 -12.25% 后资金回抄底；Jefferies 定性为情绪反应而非基本面反转，IREN 财报超预期带起 neocloud。",
-      "metrics": null,
-      "status": "ok",
-      "statusNote": null,
-      "fetchedAt": "2026-11-07T02:37:37.981Z",
       "isPinned": false
     }
   ]
