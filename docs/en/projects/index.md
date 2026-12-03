@@ -1,6 +1,8 @@
 ---
 title: Projects
 description: Products I build, and open-source projects by friends. Currently XMade, a Chrome extension for saving posts from X, and Bing Wallpaper for Mac.
+aside: false
+pageClass: skill-browse
 ---
 
 <script setup>

@@ -1,6 +1,8 @@
 ---
 title: 项目
 description: 我在做的产品，和朋友们做的开源项目。目前包括 Chrome 扩展 XMade、StreamLyric、必应每日壁纸 for Mac。
+aside: false
+pageClass: skill-browse
 ---
 
 <script setup>

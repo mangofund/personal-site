@@ -969,29 +969,24 @@ footer.VPDocFooter:not(:has(.edit-info, .prev-next)) {
   }
 }
 
+/* 项目区：一行 3 列，列间距与技能区一致（首页与 Projects 页共用） */
 .project-list {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 32px 56px;
-}
-
-/* 首页项目区：一行 3 列，列间距与技能区一致（Projects 页仍用 2 列） */
-.project-list-home {
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 32px 18px;
 }
 
-/* 首页项目区脚注略收：否则必应卡的两个链接会换行，把整行卡撑高、宽高比就跟技能卡对不上了 */
-.project-list-home .skill-foot {
+/* 项目区脚注略收：否则必应卡的两个链接会换行，把整行卡撑高、宽高比就跟技能卡对不上了 */
+.project-list .skill-foot {
   gap: 6px;
 }
-.project-list-home .skill-chip {
+.project-list .skill-chip {
   padding: 2px 6px;
 }
-.project-list-home .skill-controls {
+.project-list .skill-controls {
   gap: 4px;
 }
-.project-list-home .skill-controls a.skill-zip {
+.project-list .skill-controls a.skill-zip {
   padding: 5px 8px;
 }
 

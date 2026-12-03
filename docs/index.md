@@ -120,7 +120,7 @@ onUnmounted(() => { if (hcStop) hcStop() })
       <h2>项目</h2>
       <a href="projects/" style="font-size:14px;color:#1d9bf0;white-space:nowrap;">查看全部项目 →</a>
     </div>
-    <div class="project-list project-list-home">
+    <div class="project-list">
       <article class="project-tile">
         <a class="skill-thumb" :href="storeUrl" target="_blank" rel="noopener">
           <img :src="xmadeImg" alt="XMade：一键下载 X 上的推文、视频和长文" width="800" height="450" loading="lazy" decoding="async" />
