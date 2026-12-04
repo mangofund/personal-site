@@ -12,7 +12,7 @@ updated: 2026-11-20
 
 - [Claude 靠做梦整理记忆](/ai/agents/claude-agent-memory) · 2026.11.08
 - [苹果等了两年半，千问 12 月住进国行 iPhone：Agent 大战为什么会在手机上见分晓？](/ai/agents/apple-qwen-agent) · 2026.11.02
-- [DeepSeek 提出 Super-agent：AI Agent 为什么需要摆脱聊天窗口？](/ai/agents/super-agent-design) · 2026.11.02
+- [DeepSeek Super-agent 架构拆解：Router-Worker、事件驱动与记忆设计](/ai/agents/super-agent-design) · 2026.11.02
 - [瑞幸咖啡 MCP 实测：用 Grok Bot 下单了一杯冰美式](/ai/agents/luckin-coffee-mcp) · 2026.10.29
 - [Grok Bot 是什么，以及怎么真正用起来](/ai/agents/grok-bot-guide) · 2026.10.29
 - [工程师觉得自己要失业？多 Agent 真正卡在软件工程](/ai/agents/multiagent-eng-problems) · 2026.10.28

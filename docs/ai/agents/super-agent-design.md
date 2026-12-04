@@ -1,14 +1,21 @@
 ---
 image: /images/super-agent-cover.jpg
-title: DeepSeek 提出 Super-agent：AI Agent 为什么需要摆脱聊天窗口？
-description: Super-agent 不是更大的模型，而是一套让 Agent 摆脱聊天窗口、长期持续工作的架构：两层调度、事件驱动、异步执行与独立看门狗。
+title: DeepSeek Super-agent 架构拆解：Router-Worker、事件驱动与记忆设计
+description: 拆解 DeepSeek Harness 的 Super-agent 架构：Router/Worker 两层调度、Triggers 两阶段过滤、Inline & Spill 记忆、异步 ReAct 与 Watchdog 监控，附 p50/p95 实验结论与开发者实践建议。
 date: 2026-11-02
 category: AI
 tags: [AI, Agent, DeepSeek]
 draft: false
+faq:
+  - q: DeepSeek 提出的 Super-agent 是什么？和普通聊天窗口 Agent 有什么区别？
+    a: Super-agent 不是更大的基础模型，而是一套面向长期持续运行的 Agent 系统架构。它用 Router/Worker 两层调度、Triggers 事件触发、持久化记忆和后台异步执行，替代“每次都要人开新窗口手动喂上下文”的临时会话模式。
+  - q: Super-agent 的 Router 和 Worker 两层架构如何分工？
+    a: Router 充当控制平面，负责接收外部事件、理解意图、管理全局交互和分配任务；Worker 充当执行平面，每个 Worker 拥有隔离的任务上下文，可以并行运行测试、分析或写代码而互不阻塞。
+  - q: DeepSeek 原文实验里 Super-agent 的效果和代价是什么？
+    a: 在其合成工作负载测试中，完整版 Super-agent 在任务完成时间 p50 和 p95 上优于对比方案，但代价是缓存读取 Token 消耗更高；同时原文里的 dsh-superagent-prototype 属于架构原型而非成熟商业产品。
 ---
 
-# DeepSeek 提出 Super-agent：AI Agent 为什么需要摆脱聊天窗口？
+# DeepSeek Super-agent 架构拆解：Router-Worker、事件驱动与记忆设计
 
 <div class="meta-line">2026.11.02 · AI · 阅读约 23 分钟</div>
 
@@ -44,7 +51,7 @@ draft: false
 
 这个问题，可能比下一代模型又提升了多少分更值得讨论。
 
-一、Agent 已经很聪明了，为什么用起来还是累？
+## 一、Agent 已经很聪明了，为什么用起来还是累？
 
 先说一个实际场景。
 
@@ -52,7 +59,7 @@ draft: false
 
 某天，GitHub 上有人提交 Issue，反馈某个功能存在 Bug。与此同时，另一个开发者提交了 Pull Request，修改了相关代码。
 
-如果你有一位熟悉项目的同事，他可能会主动查看问题，检查 PR 是否解决了 Bug，发现遗漏后补充测试，最后通知你审核。
+如果你有一位熟悉项目的同事，他可能会主动查看问题，检查 PR 是否解决了 Bug，发现遗漏后补充测试，## 最后通知你审核。
 
 整个过程中，你不需要反复解释项目背景，也不需要把每个步骤都拆成指令。
 
@@ -76,11 +83,11 @@ AI 负责执行，人负责把任务串起来。
 
 用户需要自己配置触发器、维护任务状态、处理失败重试，甚至还得想办法让不同会话共享信息。
 
-原本应该由系统解决的问题，最后变成了用户的工作。
+原本应该由系统解决的问题，## 最后变成了用户的工作。
 
 DeepSeek 提出的 Super-agent，正是想从架构层面重新处理这些事情。
 
-二、Super-agent 想解决什么？
+## 二、Super-agent 想解决什么？
 
 按照文章的定义，Super-agent 是一种能够跨会话保持连续性、并行处理复杂任务、主动响应环境变化的 Agent 系统。
 
@@ -115,7 +122,7 @@ Super-agent 希望实现的状态，更接近一个长期参与项目的成员�
 
 从这个角度看，Super-agent 讨论的核心，其实是怎样把 AI 推理组织成一套长期运行的工作系统。
 
-三、为什么要把 Agent 拆成两层？
+## 三、为什么要把 Agent 拆成两层？
 
 DeepSeek 给出的一个重要设计，是 Router 和 Worker 的两层架构。
 
@@ -163,7 +170,7 @@ Router 类似调度中心，Worker 则是执行单元。
 
 所以两层架构提供了一个合理的起点，但并不意味着扩展性问题已经解决。
 
-四、让 Agent 主动工作，关键是事件驱动
+## 四、让 Agent 主动工作，关键是事件驱动
 
 整篇文章里，我最感兴趣的部分是事件驱动。
 
@@ -213,7 +220,7 @@ Agent 应该如何判断一件事值得自己主动处理？
 
 收到一封邮件，也不意味着应该立即回复。
 
-如果 Agent 对所有可能有用的事件都采取行动，最后可能制造出比它解决的问题更多的工作。
+如果 Agent 对所有可能有用的事件都采取行动，## 最后可能制造出比它解决的问题更多的工作。
 
 未来的 Agent 需要学会判断事情的优先级、行动成本和潜在风险。
 
@@ -223,7 +230,7 @@ Agent 应该如何判断一件事值得自己主动处理？
 
 难的是知道什么时候应该行动，什么时候应该等待，以及什么时候必须征求人的意见。
 
-五、记忆不应该依赖上下文窗口
+## 五、记忆不应该依赖上下文窗口
 
 现在很多 Agent 系统都在讨论长期记忆。
 
@@ -281,7 +288,7 @@ DeepSeek 在文章中提到了 Inline & Spill 和 Chain of Recall。
 
 这可能形成新的产品壁垒，同时也带来数据迁移和平台锁定的问题。
 
-六、Agent 为什么还需要异步执行？
+## 六、Agent 为什么还需要异步执行？
 
 假设你让 Agent 修改一个大型项目。
 
@@ -331,7 +338,7 @@ Agent 可以直接出现在用户原本工作的地方。
 
 聊天窗口依然会存在，但未必是所有 AI 工作的中心。
 
-七、Agent 可以运行在云端，但工作环境未必需要搬上云
+## 七、Agent 可以运行在云端，但工作环境未必需要搬上云
 
 Super-agent 还有一个值得关注的设计：把计算、状态和执行环境分离。
 
@@ -369,7 +376,7 @@ Super-agent 还有一个值得关注的设计：把计算、状态和执行环�
 
 所以，Super-agent 这类架构的发展，也会带来新的平台竞争。
 
-八、真正难的是让 Agent 长期可靠地工作
+## 八、真正难的是让 Agent 长期可靠地工作
 
 文章专门讨论了 Watchdog，也就是外部监控机制。
 
@@ -423,7 +430,7 @@ Super-agent 还有一个值得关注的设计：把计算、状态和执行环�
 
 一个 Agent 越有能力，越需要明确它不能做什么。
 
-九、实验结果说明了什么？
+## 九、实验结果说明了什么？
 
 DeepSeek 在文章中给出了初步实验，对比 Super-agent、去掉直通机制的版本，以及两种单会话加子代理工具的设计。
 
@@ -475,7 +482,7 @@ DeepSeek 当前的实验还不足以证明 Super-agent 在所有真实工作场�
 
 但它至少提供了一种值得继续验证的架构方向。
 
-十、Super-agent 可能改变什么？
+## 十、Super-agent 可能改变什么？
 
 读到这里，我觉得可以暂时放下技术细节，讨论它可能带来的产业变化。
 
@@ -561,7 +568,7 @@ DeepSeek 当前的实验还不足以证明 Super-agent 在所有真实工作场�
 
 否则，今天获得的便利，可能变成未来难以摆脱的平台依赖。
 
-十一、个人开发者现在应该做什么？
+## 十一、个人开发者现在应该做什么？
 
 我不认为大家需要立刻按照 Super-agent 的架构重新开发一套系统。
 
@@ -605,7 +612,7 @@ DeepSeek 当前的实验还不足以证明 Super-agent 在所有真实工作场�
 
 使用现有的 Agent、脚本、数据库和自动化工具，就能逐步实现。
 
-最后
+## 最后
 
 我一直觉得，AI Agent 目前的发展有点像早期的计算机软件。
 
@@ -646,3 +653,10 @@ DeepSeek Harness 团队：《Exploring Super-agent Design: Towards a More Autono
 原文：https://x.com/deepseekharness/status/2116857257245987236
 
 本文基于上述架构文章进行解读。关于 Agent 产品竞争、商业模式、长期记忆与平台壁垒的分析，为作者独立观点。文中涉及的实验结论仅作定性转述，不代表已在真实生产环境得到普遍验证。
+
+## 延伸阅读
+
+- [Claude 靠做梦整理记忆](/ai/agents/claude-agent-memory)
+- [工程师觉得自己要失业？多 Agent 真正卡在软件工程](/ai/agents/multiagent-eng-problems)
+- [AI Agent 会成为下一代操作系统吗？](/ai/agents/agent-os)
+- [我用 Muse 搭建了一套 X 账号自动化运营系统：从选题、写作到发布](/ai/agents/x-auto-ops)

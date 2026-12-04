@@ -1,7 +1,8 @@
 ---
-title: About Pro's MangoFund
-description: Pro's MangoFund is a personal site of notes on AI, investing, products, and technology, with a short English selection and a longer Chinese archive.
-keywords: Pro's MangoFund, about MangoFund, AI notes, investing notes
+title: "About Pro's MangoFund: AI Agents, Skills & US Stocks"
+titleTemplate: false
+description: "Pro's MangoFund (by pro): independent notes on AI agents, free Claude Code & Codex skills, Tesla & US stock research, plus open-source tools."
+keywords: Pro's MangoFund, about MangoFund, AI agents, Claude Code skills, Codex skills, US stocks notes
 ---
 
 # About Pro's MangoFund
@@ -31,6 +32,8 @@ Check each article's publication date and linked sources for information that ma
 
 The English pages are a short selection:
 
+- [Skills Store: Free Agent Skills for Claude Code & Codex](/en/skills/)
+- [Claude Skills Installation Guide (SKILL.md)](/en/ai/workflows/agent-skills-installation-guide)
 - [Bing Wallpaper for Mac: An Open-Source Port Reverse-Engineered from the Official Windows App with REA](/en/ai/products/bing-wallpaper-for-mac)
 - [Anthropic's Claude Duet vs Muse and GrokBot](/en/ai/products/claude-duet)
 - [Codex Usage Desktop Guide: See Where Your Codex Tokens and Quota Go](/en/ai/products/codex-usage-desktop-guide)
