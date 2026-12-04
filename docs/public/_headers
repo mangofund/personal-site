@@ -523,6 +523,12 @@
 /ai/trends/reddit-ai-search-traffic/
   Cache-Control: public, max-age=0, must-revalidate
 
+/ai/trends/riemann-hypothesis-humans
+  Cache-Control: public, max-age=0, must-revalidate
+
+/ai/trends/riemann-hypothesis-humans/
+  Cache-Control: public, max-age=0, must-revalidate
+
 /ai/trends/riemann-second-proof
   Cache-Control: public, max-age=0, must-revalidate
 

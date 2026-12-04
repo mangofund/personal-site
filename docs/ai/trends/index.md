@@ -1,7 +1,7 @@
 ---
 title: "趋势"
 description: "AI 行业的趋势与大事件：Anthropic 上市、英伟达与黄仁勋、Claude、算力基建与 SpaceX。"
-updated: 2026-12-03
+updated: 2026-12-04
 ---
 
 # 趋势
@@ -10,6 +10,7 @@ updated: 2026-12-03
 
 ## 文章列表
 
+- [6页论文：面向人类的黎曼猜想](/ai/trends/riemann-hypothesis-humans) · 2026.12.04
 - [机器人格斗不用人操控了，王兴兴：某种意义上人打不过机器人](/ai/trends/unitree-robot-fight) · 2026.12.03
 - [Claude Code 靠验证，让上百 Agent 并行干活](/ai/trends/claude-code-verification) · 2026.12.02
 - [Cloudflare：一个开关，让 AI 智能体搜索你的网站](/ai/trends/cloudflare-search-for-agents) · 2026.12.02
