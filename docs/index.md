@@ -67,7 +67,7 @@ onUnmounted(() => { if (hcStop) hcStop() })
       <div class="hc-panels">
         <a class="hc-panel is-active" href="/ai/trends/congress-hearings-musk">
           <span class="article-card-meta"><span class="article-card-cat">AI</span><time datetime="2026-12-04">2026.12.04</time></span>
-          <strong>历史上哪些名人都去过美国国会喝茶？下一个会是马斯克吗？</strong><small>从1998年的盖茨到2026年12月3日的黄仁勋，国会听证席上换了一批又一批科技巨头。2025年2月布卢门撒尔已向马斯克旗下六家公司发函，2026年9月纽约市议会向SpaceXAI发出传票，下一个会是马斯克吗？</small>
+          <strong>历史上哪些名人都去过美国国会喝茶？下一个会是马斯克吗？</strong><small>2026年12月3日黄仁勋在参议院银行委员会坐了三个多小时，第二天马斯克就在X上放话，真轮到他会让场面变得特别精彩，而从1998年盖茨到今天，听证席上换了一批又一批科技巨头，下一个很可能轮到马斯克。</small>
         </a>
         <a class="hc-panel" href="/ai/trends/bitcoin-quantum-crash">
           <span class="article-card-meta"><span class="article-card-cat">AI</span><time datetime="2026-12-04">2026.12.04</time></span>
