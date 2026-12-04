@@ -671,8 +671,7 @@ function hostOf(value: string): string {
   border-radius: 12px;
   background: #ffffff;
   color: #181b1e;
-  font-family: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB',
-    'Microsoft YaHei', sans-serif;
+  font-family: var(--vp-font-family-base);
 }
 
 .ii-chart-head {
@@ -748,7 +747,7 @@ function hostOf(value: string): string {
 
 .ii-band-value {
   fill: #181b1e;
-  font-family: 'IBM Plex Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+  font-family: var(--vp-font-family-mono);
   font-size: 11px;
   font-weight: 700;
 }
@@ -797,7 +796,7 @@ function hostOf(value: string): string {
 }
 
 .ii-bar-value {
-  font-family: 'IBM Plex Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+  font-family: var(--vp-font-family-mono);
   font-weight: 700;
   text-align: right;
   white-space: nowrap;
@@ -815,7 +814,7 @@ function hostOf(value: string): string {
 
 .ii-wf-value {
   fill: #181b1e;
-  font-family: 'IBM Plex Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+  font-family: var(--vp-font-family-mono);
   font-size: 11px;
   font-weight: 700;
 }

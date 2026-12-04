@@ -775,10 +775,7 @@ export default defineConfig({
     // 会话内关掉顶栏滚动条后，首屏绘制前就藏起来，避免闪一下。
     ['script', {}, `try{if(sessionStorage.getItem('mangofund:ticker-dismissed')==='1')document.documentElement.dataset.tickerDismissed='1'}catch(e){}`],
 
-    // 界面用 Source Sans 3，文章用 Source Serif 4。不用 Anthropic 专有字体文件。
-    ['link', { rel: 'preconnect', href: 'https://fonts.googleapis.com' }],
-    ['link', { rel: 'preconnect', href: 'https://fonts.gstatic.com', crossorigin: 'anonymous' }],
-    ['link', { rel: 'stylesheet', href: 'https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,200..900;1,200..900&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400;1,8..60,500&display=swap' }],
+    // 字体使用 macOS 原生 SF Pro / PingFang SC / SF Mono 栈，零外链延迟。
 
     // RSS 订阅入口
     ['link', { rel: 'alternate', type: 'application/rss+xml', title: `${SITE_TITLE} RSS`, href: `${baseNoSlash}/feed.xml` }],

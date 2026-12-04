@@ -78,9 +78,9 @@
   --btn-hover-ring: 0 0 0 1.5px rgba(20, 20, 19, .45);
   /* 分段控件内圈描边（见下方注释） */
   --btn-hover-ring-inset: inset 0 0 0 1.5px rgba(20, 20, 19, .45);
-  --vp-font-family-base: "Source Sans 3", "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", system-ui, sans-serif;
-  --mf-font-serif: "Source Serif 4", "Source Han Serif SC", "Noto Serif SC", "Songti SC", "STSong", "SimSun", serif;
-  --vp-font-family-mono: ui-monospace, Menlo, Consolas, monospace;
+  --vp-font-family-base: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "PingFang SC", "Hiragino Sans GB", "Helvetica Neue", "Noto Sans SC", "Microsoft YaHei", system-ui, sans-serif;
+  --mf-font-serif: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", system-ui, sans-serif;
+  --vp-font-family-mono: ui-monospace, "SF Mono", Menlo, Monaco, Consolas, monospace;
 }
 
 .dark {
@@ -304,12 +304,18 @@ html {
   max-width: 720px;
 }
 
+html {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
 .vp-doc h1,
 .vp-doc h2,
 .vp-doc h3,
 .archive-header h1 {
   font-family: var(--mf-font-serif);
-  font-weight: 500;
+  font-weight: 600;
   letter-spacing: -.02em;
 }
 
