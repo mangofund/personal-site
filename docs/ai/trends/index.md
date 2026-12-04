@@ -10,6 +10,7 @@ updated: 2026-12-04
 
 ## 文章列表
 
+- [我是如何打造一款留存比 TikTok 还高的消费级健康产品的](/ai/trends/praneeta-uniquehuman-retention) · 2026.12.04
 - [历史上哪些名人都去过美国国会喝茶？下一个会是马斯克吗？](/ai/trends/congress-hearings-musk) · 2026.12.04
 - [NSA说没有直接威胁，比特币一天却跌了14%](/ai/trends/bitcoin-quantum-crash) · 2026.12.04
 - [6页论文：面向人类的黎曼猜想](/ai/trends/riemann-hypothesis-humans) · 2026.12.04
