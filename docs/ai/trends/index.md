@@ -10,6 +10,7 @@ updated: 2026-12-04
 
 ## 文章列表
 
+- [NSA说没有直接威胁，比特币一天却跌了14%](/ai/trends/bitcoin-quantum-crash) · 2026.12.04
 - [6页论文：面向人类的黎曼猜想](/ai/trends/riemann-hypothesis-humans) · 2026.12.04
 - [机器人格斗不用人操控了，王兴兴：某种意义上人打不过机器人](/ai/trends/unitree-robot-fight) · 2026.12.03
 - [Claude Code 靠验证，让上百 Agent 并行干活](/ai/trends/claude-code-verification) · 2026.12.02

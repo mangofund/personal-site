@@ -52,20 +52,24 @@ onUnmounted(() => { if (hcStop) hcStop() })
 <!-- LATEST-START:以下由 scripts/gen-seo.mjs 构建时自动生成,勿手工改 -->
     <div class="home-head">
       <h1>最新文章</h1>
-      <nav class="home-topics" aria-label="文章栏目"><a class="home-topic" href="/archive?category=AI">AI<span>85</span></a><a class="home-topic" href="/indicators/institutional-indicators">指标<span>2</span></a><a class="home-topic" href="/investment/">投资<span>33</span></a><a class="home-topic" href="/thinking/">思考<span>7</span></a><a class="home-topic is-all" href="/archive">全部 127 篇 →</a></nav>
+      <nav class="home-topics" aria-label="文章栏目"><a class="home-topic" href="/archive?category=AI">AI<span>86</span></a><a class="home-topic" href="/indicators/institutional-indicators">指标<span>2</span></a><a class="home-topic" href="/investment/">投资<span>33</span></a><a class="home-topic" href="/thinking/">思考<span>7</span></a><a class="home-topic is-all" href="/archive">全部 128 篇 →</a></nav>
     </div>
     <div class="article-list latest-grid">
     <div class="home-carousel" data-carousel>
       <div class="hc-stage">
-        <a class="hc-slide is-active" href="/ai/trends/riemann-hypothesis-humans"><img class="hc-img" src="/images/2026-12-04-riemann-hypothesis-humans-cover-photo.jpg" alt="6页论文：面向人类的黎曼猜想" loading="eager" fetchpriority="high" decoding="async" /></a>
+        <a class="hc-slide is-active" href="/ai/trends/bitcoin-quantum-crash"><img class="hc-img" src="/images/2026-12-04-bitcoin-quantum-crash-cover-photo.jpg" alt="NSA说没有直接威胁，比特币一天却跌了14%" loading="eager" fetchpriority="high" decoding="async" /></a>
+        <a class="hc-slide" href="/ai/trends/riemann-hypothesis-humans"><img class="hc-img" src="/images/2026-12-04-riemann-hypothesis-humans-cover-photo.jpg" alt="6页论文：面向人类的黎曼猜想" loading="lazy" decoding="async" /></a>
         <a class="hc-slide" href="/investment/saas-ai-budget-shift"><img class="hc-img" src="/images/2026-12-03-saas-ai-budget-shift-cover-photo.jpg" alt="SaaS 提价 8% 到 12%，企业把预算转向了 AI" loading="lazy" decoding="async" /></a>
-        <a class="hc-slide" href="/ai/trends/unitree-robot-fight"><img class="hc-img" src="/images/2026-12-03-unitree-robot-fight-cover-photo.jpg" alt="机器人格斗不用人操控了，王兴兴：某种意义上人打不过机器人" loading="lazy" decoding="async" /></a>
         <button class="hc-arrow hc-prev" type="button" aria-label="上一篇">‹</button>
         <button class="hc-arrow hc-next" type="button" aria-label="下一篇">›</button>
         <div class="hc-dots"><button class="hc-dot is-active" type="button" aria-label="第 1 篇"></button><button class="hc-dot" type="button" aria-label="第 2 篇"></button><button class="hc-dot" type="button" aria-label="第 3 篇"></button></div>
       </div>
       <div class="hc-panels">
-        <a class="hc-panel is-active" href="/ai/trends/riemann-hypothesis-humans">
+        <a class="hc-panel is-active" href="/ai/trends/bitcoin-quantum-crash">
+          <span class="article-card-meta"><span class="article-card-cat">AI</span><time datetime="2026-12-04">2026.12.04</time></span>
+          <strong>NSA说没有直接威胁，比特币一天却跌了14%</strong><small>比特币一天盘中最大跌幅约14%，密码却没有被破解。投资者卖出，是在为一个还没到来的风险提前定价。NSA的声明、Anthropic的格密码论文、沉睡17年的巨鲸转账，三条消息拼在一起；按 NIST 和 NCSC 的时间表，2030年到2031年就是迁移的最后期限。</small>
+        </a>
+        <a class="hc-panel" href="/ai/trends/riemann-hypothesis-humans">
           <span class="article-card-meta"><span class="article-card-cat">AI</span><time datetime="2026-12-04">2026.12.04</time></span>
           <strong>6页论文：面向人类的黎曼猜想</strong><small>Holtz 用 6 页纸，把 1,700 万行 Lean 证明里最关键的一步写成了人类能读的数学：从 j⁴ 采样推出黎曼猜想。但最后的算术估计仍未证明，黎曼猜想不算 6 页解决。</small>
         </a>
@@ -73,19 +77,15 @@ onUnmounted(() => { if (hcStop) hcStop() })
           <span class="article-card-meta"><span class="article-card-cat">投资</span><time datetime="2026-12-03">2026.12.03</time></span>
           <strong>SaaS 提价 8% 到 12%，企业把预算转向了 AI</strong><small>SaaS 厂商续签提价 8% 到 12%，企业实际支付的软件账单中位数却下降 0.4%。与此同时，Anthropic 每家付费企业月支出增长 667%。涨价的钱没有整齐地流进 AI，裁员省下的钱也没有证据表明转成了算力——企业只是在换一种方式为软件付费。</small>
         </a>
-        <a class="hc-panel" href="/ai/trends/unitree-robot-fight">
-          <span class="article-card-meta"><span class="article-card-cat">AI</span><time datetime="2026-12-03">2026.12.03</time></span>
-          <strong>机器人格斗不用人操控了，王兴兴：某种意义上人打不过机器人</strong><small>宇树 G1 已能端到端自主格斗，王兴兴说某种意义上人已经打不过机器人了。但从擂台到客厅，机器人还要过六道关：看懂世界、掌握物体、身体协调、陌生环境泛化、可靠性与成本。</small>
-        </a>
       </div>
     </div>
+      <a class="article-card" href="/ai/trends/unitree-robot-fight">
+        <img class="article-card-thumb" src="/images/2026-12-03-unitree-robot-fight-cover-photo.jpg" alt="机器人格斗不用人操控了，王兴兴：某种意义上人打不过机器人" loading="lazy" decoding="async" />
+        <div class="article-card-body"><span class="article-card-meta"><span class="article-card-cat">AI</span><time datetime="2026-12-03">2026.12.03</time></span><strong>机器人格斗不用人操控了，王兴兴：某种意义上人打不过机器人</strong></div>
+      </a>
       <a class="article-card" href="/investment/jd-waimai-500yi">
         <img class="article-card-thumb" src="/images/jd-waimai-500yi/cover.jpg" alt="京东烧掉500亿后还是打不赢美团阿里" loading="lazy" decoding="async" />
         <div class="article-card-body"><span class="article-card-meta"><span class="article-card-cat">投资</span><time datetime="2026-12-02">2026.12.02</time></span><strong>京东烧掉500亿后还是打不赢美团阿里</strong></div>
-      </a>
-      <a class="article-card" href="/ai/trends/claude-code-verification">
-        <img class="article-card-thumb" src="/images/claude-code-verification/cover.jpg" alt="Claude Code 靠验证，让上百 Agent 并行干活" loading="lazy" decoding="async" />
-        <div class="article-card-body"><span class="article-card-meta"><span class="article-card-cat">AI</span><time datetime="2026-12-02">2026.12.02</time></span><strong>Claude Code 靠验证，让上百 Agent 并行干活</strong></div>
       </a>
       <a class="article-card" href="/ai/trends/claude-search-surge">
         <img class="article-card-thumb" src="/images/claude-search-surge/fig01_gt_compare.png" alt="Claude 搜索热度是 OpenAI 的 13 倍？开发者为什么都在用 Claude" loading="lazy" decoding="async" />
@@ -97,12 +97,12 @@ onUnmounted(() => { if (hcStop) hcStop() })
       </a>
     </div>
     <ul class="latest-rows">
+      <li><a href="/ai/trends/claude-code-verification"><span class="latest-row-head"><span class="latest-row-title">Claude Code 靠验证，让上百 Agent 并行干活</span><span class="latest-row-date">· <time datetime="2026-12-02">2026.12.02</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/claude-code-verification/cover.jpg" alt="Claude Code 靠验证，让上百 Agent 并行干活" loading="lazy" decoding="async" /><span class="latest-row-desc">Claude Code 团队约 90% 的代码由 Claude 写和审。验证循环让几十上百个 Agent 并行干活：端到端、属性、差异三类测试最值得投，失败的测试要人看，评审一轮轮递进。</span></span></a></li>
       <li><a href="/investment/buffett-munger-legendary-life"><span class="latest-row-head"><span class="latest-row-title">巴芒的传奇人生</span><span class="latest-row-date">· <time datetime="2026-12-02">2026.12.02</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/buffett-munger-legendary-life/cover.jpg" alt="巴芒的传奇人生" loading="lazy" decoding="async" /><span class="latest-row-desc">2026年12月1日，巴菲特去世，享年96岁。芒格三年前先走。这篇文章讲两个人的六十多年：格雷厄姆给了巴菲特地图，芒格把他从烟蒂堆里拉出来，两个人一起造出一台复利机器。</span></span></a></li>
       <li><a href="/ai/trends/cloudflare-search-for-agents"><span class="latest-row-head"><span class="latest-row-title">Cloudflare：一个开关，让 AI 智能体搜索你的网站</span><span class="latest-row-date">· <time datetime="2026-12-02">2026.12.02</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/2026-12-01-cloudflare-search-for-agents-cover-scrapbook.jpg" alt="Cloudflare：一个开关，让 AI 智能体搜索你的网站" loading="lazy" decoding="async" /><span class="latest-row-desc">Cloudflare 推出 Search for Agents：后台开一个开关，就自动给全站建索引、生成智能体可发现的搜索 API，还原生支持 HTTP QUERY。</span></span></a></li>
       <li><a href="/ai/trends/anthropic-lattice-bitcoin"><span class="latest-row-head"><span class="latest-row-title">Anthropic发布了格密码的论文，可以破解加密货币吗？</span><span class="latest-row-date">· <time datetime="2026-12-01">2026.12.01</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/anthropic-lattice-bitcoin/cover.jpg" alt="Anthropic发布了格密码的论文，可以破解加密货币吗？" loading="lazy" decoding="async" /><span class="latest-row-desc">Anthropic 的格密码论文没有破解比特币，也没有改变比特币的量子威胁时间表。但破 secp256k1 的门槛已经降到 50 万个量子比特以下，AI 也开始参与密码分析了。</span></span></a></li>
       <li><a href="/radar/issues/2026-W49"><span class="latest-row-head"><span class="latest-row-title">雷达 2026-W49：8 个真实产品功能缺口与 MVP 创意</span><span class="latest-row-date">· <time datetime="2026-12-01">2026.12.01</time></span></span><span class="latest-row-body"><span class="latest-row-thumb article-card-placeholder"></span><span class="latest-row-desc">2026-W49 产品缺口周报（覆盖 桌面端 / iOS / 浏览器插件 / Web / Android）：本周（2026-W49）从 223 条公开社区与商店信号中筛选出 8 个高确定性产品缺口：头部工具停服迁移（Arc 12 月下线）、多平台 AI 对话割裂、重型笔记软件移动端臃肿，以及 Google…</span></span></a></li>
       <li><a href="/ai/trends/chatgpt-4th-anniversary"><span class="latest-row-head"><span class="latest-row-title">ChatGPT四周年：AI已经改变了世界，AGI还要等多久？</span><span class="latest-row-date">· <time datetime="2026-12-01">2026.12.01</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/2026-12-01-chatgpt-4th-anniversary-cover-photo-16x9.jpg" alt="ChatGPT四周年：AI已经改变了世界，AGI还要等多久？" loading="lazy" decoding="async" /><span class="latest-row-desc">ChatGPT 发布四周年：从一个聊天窗口到 12 亿周活用户、持续工作的数字员工。AGI 还要等多久？先看四年里真正改变了什么。</span></span></a></li>
-      <li><a href="/ai/trends/anthropic-lattice-crypto"><span class="latest-row-head"><span class="latest-row-title">Anthropic发现格密码新算法，现有加密安全吗？</span><span class="latest-row-date">· <time datetime="2026-12-01">2026.12.01</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/2026-12-01-anthropic-lattice-crypto-cover-photo-16x9.jpg" alt="Anthropic发现格密码新算法，现有加密安全吗？" loading="lazy" decoding="async" /><span class="latest-row-desc">Anthropic 公布四篇格密码论文，AI 参与发现新算法并完成 Lean 4 形式化证明。RSA 没被破解，ML-KEM 与 ML-DSA 也未被实际攻破，但 2^1000 次量子操作的门槛之外，密码学的长期安全边界需要重新评估。</span></span></a></li>
     </ul>
     <!-- LATEST-END -->
   </section>

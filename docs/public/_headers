@@ -319,6 +319,12 @@
 /ai/trends/anthropic-residency-500k/
   Cache-Control: public, max-age=0, must-revalidate
 
+/ai/trends/bitcoin-quantum-crash
+  Cache-Control: public, max-age=0, must-revalidate
+
+/ai/trends/bitcoin-quantum-crash/
+  Cache-Control: public, max-age=0, must-revalidate
+
 /ai/trends/chatgpt-4th-anniversary
   Cache-Control: public, max-age=0, must-revalidate
 
