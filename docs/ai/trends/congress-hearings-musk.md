@@ -13,7 +13,7 @@ draft: false
 
 # 历史上哪些名人都去过美国国会喝茶？下一个会是马斯克吗？
 
-<div class="meta-line">2026.12.04 · AI 趋势 · 阅读约 31 分钟</div>
+<div class="meta-line">2026.12.04 · AI 趋势 · 阅读约 32 分钟</div>
 
 从1998年的盖茨到2026年12月3日的黄仁勋，国会听证席上换了一批又一批科技巨头。
 
@@ -265,7 +265,7 @@ Facebook是否应该为平台上发生的事情承担更多责任？
 
 <div class="article-figure">
 
-![2023年3月23日，周受资出席众议院能源和商务委员会听证会](/images/2026-12-04-congress-hearings-fig-zhou.png)
+![2023年3月23日，周受资出席众议院能源和商务委员会听证会](/images/2026-12-04-congress-hearings-fig-zhou.jpg)
 
 </div>
 
@@ -313,7 +313,7 @@ TikTok则强调，公司正在推进数据隔离和安全治理方案，试图�
 
 <div class="article-figure">
 
-![2023年5月16日，萨姆·奥尔特曼出席参议院司法委员会听证会](/images/2026-12-04-congress-hearings-fig-altman.png)
+![2023年5月16日，萨姆·奥尔特曼出席参议院司法委员会听证会](/images/2026-12-04-congress-hearings-fig-altman.jpg)
 
 </div>
 
@@ -349,7 +349,7 @@ AI监管将成为长期政治议题。
 
 <div class="article-figure">
 
-![2026年12月3日，黄仁勋出席参议院银行委员会听证会](/images/2026-12-04-congress-hearings-fig-huang.png)
+![2026年12月3日，黄仁勋出席参议院银行委员会听证会](/images/2026-12-04-congress-hearings-fig-huang.jpg)
 
 </div>
 
@@ -605,6 +605,20 @@ SpaceX和Starlink承担着越来越重要的战略任务。政府如何确保私
 
 因为他的商业帝国本身就是一个相互连接的系统。
 
+## 马斯克：还没轮到他，他先表了态
+
+12月4日，马斯克在 X 上回复了 SpaceX 设计负责人 Benji Taylor。Benji Taylor 转发的视频里，参议员沃伦正在追问黄仁勋，黄仁勋刚开口就被打断。
+
+马斯克回了一句，Grok 翻译自英语："对，这些都是假'听证会'。不过是政客们想捞点能上头条的话。等他们这么对我时，我会让这场面变得特别精彩 😂"
+
+这番话发在黄仁勋听证会第二天，等于提前给国会递了话：真轮到他，他不会照着剧本走。
+
+<div class="article-figure">
+
+![马斯克在 X 上回复 Whole Mars Catalog 转发的 Benji Taylor 帖子（2026年12月4日，Grok 翻译）](/images/2026-12-04-congress-hearings-fig-musk-tweet.jpg)
+
+</div>
+
 ## 结语：技术越强，越躲不开政治
 
 从1998年的比尔·盖茨，到2026年的黄仁勋，科技企业的发展史，某种程度上也是企业权力不断接受公共权力审视的历史。
@@ -651,3 +665,4 @@ SpaceX和Starlink承担着越来越重要的战略任务。政府如何确保私
 8. 美国参议院：Jensen Huang Hearing, December 3, 2026，https://www.aljazeera.com/news/2026/12/3/nvidia-ceo-jensen-huang-testifies-before-us-senate-key-takeaways
 9. 美国参议员布卢门撒尔办公室：Musk Companies and DOGE Inquiry, February 5, 2025，https://www.blumenthal.senate.gov/newsroom/press/release/musks-illegal-power-grab-blumenthal-demands-answers-from-billionaires-companies-on-glaring-conflicts-of-interest-and-data-heist
 10. 纽约市议会：SpaceXAI AI Safety Hearing, October 16, 2026，https://council.nyc.gov/press/2026/10/16/3301/
+11. Elon Musk 回复 Benji Taylor 关于参议院听证会的帖子，2026年12月4日，https://x.com/elonmusk/status/2128699528920371393
