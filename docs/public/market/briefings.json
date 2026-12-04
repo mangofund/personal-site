@@ -1,9 +1,24 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-03T15:59:59.187745Z",
+  "generatedAt": "2026-12-03T23:59:44.041302Z",
   "source": "mei-ri-tui-song",
   "count": 200,
   "items": [
+    {
+      "key": "wechat||2026-12-04",
+      "id": 205,
+      "category": "wechat",
+      "slot": "",
+      "pushDate": "2026-12-04",
+      "title": "公众号数据 12月4日",
+      "summary": "后台需扫码登录，今日数据未出",
+      "body": "公众号数据 12月4日\n\n今天是 12月4日。微信公众号后台（mp.weixin.qq.com）登不上，停在扫码页，需扫码登录，未能读取任何后台数据。\n\n今日数据尚未出数：昨日及近 7 天的阅读、分享、推荐、点赞、留言、粉丝净增，以及最近 5 篇群发文数据均未读取到。\n\n请在下方卡片扫码登录，登录完成后将自动拉取数据。",
+      "metrics": null,
+      "status": "blocked",
+      "statusNote": "需扫码登录",
+      "fetchedAt": "2026-12-03T23:57:33.068Z",
+      "isPinned": false
+    },
     {
       "key": "alerts|MU|2026-12-03",
       "id": 204,
@@ -6183,21 +6198,6 @@
       "status": "ok",
       "statusNote": null,
       "fetchedAt": "2026-11-07T02:37:38.137Z",
-      "isPinned": false
-    },
-    {
-      "key": "alerts|MU|2026-11-06",
-      "id": 5,
-      "category": "alerts",
-      "slot": "MU",
-      "pushDate": "2026-11-06",
-      "title": "异动提醒 · 美光（MU）",
-      "summary": "MU +5.8%",
-      "body": "美光（MU）现价 $694.18，前收 $656.39，约 +5.8%，触发单日 +5% 异动线。\n原因：前一日纳指 -5.52%、费半 -12.25% 后资金回抄底；Jefferies 定性为情绪反应而非基本面反转，IREN 财报超预期带起 neocloud。",
-      "metrics": null,
-      "status": "ok",
-      "statusNote": null,
-      "fetchedAt": "2026-11-07T02:37:38.095Z",
       "isPinned": false
     }
   ]
