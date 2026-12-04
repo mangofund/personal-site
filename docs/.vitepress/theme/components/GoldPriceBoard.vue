@@ -39,10 +39,10 @@ function chgClass(v: number | undefined): string {
   return v > 0 ? 'gp-up' : 'gp-down'
 }
 
-// ---- 双线折线图：横轴按日历天（11-07 → 12-01，共 25 天），11-11 无数据、折线直接连接前后两天 ----
+// ---- 双线折线图：横轴按日历天（起止随数据末点滚动），11-11 无数据、折线直接连接前后两天 ----
 const DAY_MS = 86400000
 const START_MS = Date.parse('2026-11-07T00:00:00Z')
-const TOTAL_DAYS = 24
+const TOTAL_DAYS = Math.round((Date.parse(points[points.length - 1].date + 'T00:00:00Z') - START_MS) / DAY_MS)
 const W = 720
 const H = 300
 const PAD_L = 62
@@ -76,7 +76,12 @@ const intlPath = computed(() =>
 
 const domTicks = computed(() => [0, 1, 2, 3].map((i) => domScale.lo + ((domScale.hi - domScale.lo) * i) / 3))
 const intlTicks = computed(() => [0, 1, 2, 3].map((i) => intlScale.lo + ((intlScale.hi - intlScale.lo) * i) / 3))
-const xLabels = computed(() => [0, 5, 10, 15, 20, 24].map((d) => ({ x: PAD_L + (d / TOTAL_DAYS) * PLOT_W, label: fmtDay(new Date(START_MS + d * DAY_MS).toISOString().slice(0, 10)) })))
+const xLabels = computed(() => {
+  const ds: number[] = []
+  for (let d = 0; d <= TOTAL_DAYS; d += 5) ds.push(d)
+  if (ds[ds.length - 1] !== TOTAL_DAYS) ds.push(TOTAL_DAYS)
+  return ds.map((d) => ({ x: PAD_L + (d / TOTAL_DAYS) * PLOT_W, label: fmtDay(new Date(START_MS + d * DAY_MS).toISOString().slice(0, 10)) }))
+})
 
 // ---- 数据表：按日历天展开，11-11 留空；最新在前 ----
 const tableRows = computed(() => {
@@ -124,12 +129,12 @@ const YIELDS = computed(() => [
     <section class="gp-chart" aria-label="金价走势图">
       <h2 class="gp-section-title">金价走势</h2>
       <figure class="gp-figure">
-        <figcaption>国内金价与国际金价（2026-11-07 → 2026-12-01）</figcaption>
+        <figcaption>国内金价与国际金价（{{ points[0].date }} → {{ latest.date }}）</figcaption>
         <div class="gp-legend">
           <span><i class="gp-dot-line gp-dom"></i>国内金价（元/克，左轴）</span>
           <span><i class="gp-dot-line gp-intl"></i>国际金价（美元/盎司，右轴）</span>
         </div>
-        <svg class="gp-svg" :viewBox="`0 0 ${W} ${H}`" role="img" aria-label="国内金价与国际金价双线折线图：2026年11月7日至12月1日，11月11日无数据">
+        <svg class="gp-svg" :viewBox="`0 0 ${W} ${H}`" role="img" :aria-label="`国内金价与国际金价双线折线图：2026年${fmtCnDate(points[0].date)}至${fmtCnDate(latest.date)}，11月11日无数据`">
           <g v-for="t in domTicks" :key="'g' + t">
             <line :x1="PAD_L" :y1="yDom(t)" :x2="W - PAD_R" :y2="yDom(t)" class="gp-grid" />
             <text :x="PAD_L - 8" :y="yDom(t) + 4" class="gp-axis-text" text-anchor="end">{{ fmtInt(Math.round(t)) }}</text>
@@ -228,8 +233,8 @@ const YIELDS = computed(() => [
       </dl>
     </section>
 
-    <section class="gp-history" aria-label="近 24 天数据表">
-      <h2 class="gp-section-title">近 24 天数据</h2>
+    <section class="gp-history" :aria-label="`近 ${TOTAL_DAYS} 天数据表`">
+      <h2 class="gp-section-title">近 {{ TOTAL_DAYS }} 天数据</h2>
       <table class="gp-table">
         <thead>
           <tr>
