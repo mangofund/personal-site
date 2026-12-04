@@ -385,6 +385,12 @@
 /ai/trends/cloudflare-search-for-agents/
   Cache-Control: public, max-age=0, must-revalidate
 
+/ai/trends/congress-hearings-musk
+  Cache-Control: public, max-age=0, must-revalidate
+
+/ai/trends/congress-hearings-musk/
+  Cache-Control: public, max-age=0, must-revalidate
+
 /ai/trends/cybertruck-sales-halved-price-hike
   Cache-Control: public, max-age=0, must-revalidate
 
