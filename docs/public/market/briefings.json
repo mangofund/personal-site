@@ -1,9 +1,54 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-04T15:02:14.096956Z",
+  "generatedAt": "2026-12-04T15:59:48.770591Z",
   "source": "mei-ri-tui-song",
   "count": 200,
   "items": [
+    {
+      "key": "alerts|NVDA|2026-12-04",
+      "id": 212,
+      "category": "alerts",
+      "slot": "NVDA",
+      "pushDate": "2026-12-04",
+      "title": "异动提醒 · 英伟达（NVDA）",
+      "summary": "NVDA -8.66%",
+      "body": "英伟达（NVDA）现价 137.53 美元，单日 -8.66%，上一收 150.57 美元。\n\n华尔街日报说 OpenAI 年收入停在 500 亿美元，AI 硬件股全线被抛，英伟达盘前就跌了 3.5%，开盘后跌幅扩大到 8% 以上。\n\n截至美东 10:32。",
+      "metrics": null,
+      "status": "ok",
+      "statusNote": null,
+      "fetchedAt": "2026-12-04T15:40:10.232Z",
+      "isPinned": false
+    },
+    {
+      "key": "alerts|MU|2026-12-04",
+      "id": 216,
+      "category": "alerts",
+      "slot": "MU",
+      "pushDate": "2026-12-04",
+      "title": "异动提醒 · 美光（MU）",
+      "summary": "MU -5.9%",
+      "body": "美光（MU）现价 716.41 美元，单日 -5.9%，上一收 761.10 美元。\n\n昨天刚涨 5.8%，今天跟着 AI 硬件股一起回吐，华尔街日报的 OpenAI 收入停滞消息是导火索。2 倍做多 ETF（MUU）同步跌 12.4%，方向一致。",
+      "metrics": null,
+      "status": "ok",
+      "statusNote": null,
+      "fetchedAt": "2026-12-04T15:40:10.203Z",
+      "isPinned": false
+    },
+    {
+      "key": "alerts|SPCX|2026-12-04",
+      "id": 215,
+      "category": "alerts",
+      "slot": "SPCX",
+      "pushDate": "2026-12-04",
+      "title": "异动提醒 · SpaceX（SPCX）",
+      "summary": "SPCX -5.28%",
+      "body": "SpaceX（SPCX）现价 131.41 美元，单日 -5.28%，上一收 138.74 美元。\n\n今天 AI 相关股票全线下跌，SPCX 也被带下来，跌破了 5% 的线。没有单独针对 SpaceX 的消息。\n\n截至美东 10:32。",
+      "metrics": null,
+      "status": "ok",
+      "statusNote": null,
+      "fetchedAt": "2026-12-04T15:40:10.159Z",
+      "isPinned": false
+    },
     {
       "key": "alerts|AVGO|2026-12-04",
       "id": 214,
@@ -11,12 +56,12 @@
       "slot": "AVGO",
       "pushDate": "2026-12-04",
       "title": "异动提醒 · 博通（AVGO）",
-      "summary": "AVGO -6.04%",
-      "body": "博通开盘跌 6.0%，现价 323.31 美元，昨收 344.08 美元。\n\n同一条消息：OpenAI 收入不及内部目标，AI 硬件股开盘普跌。",
+      "summary": "AVGO -8.96%",
+      "body": "博通（AVGO）现价 313.24 美元，单日 -8.96%，上一收 344.08 美元。\n\n同一条消息：华尔街日报说 OpenAI 年收入停在 500 亿美元，AI 硬件链全线下跌，博通盘前跌 4%，开盘后跌幅扩大到近 9%。\n\n截至美东 10:36。",
       "metrics": null,
       "status": "ok",
       "statusNote": null,
-      "fetchedAt": "2026-12-04T14:46:49.024Z",
+      "fetchedAt": "2026-12-04T15:40:10.123Z",
       "isPinned": false
     },
     {
@@ -26,27 +71,12 @@
       "slot": "NBIS",
       "pushDate": "2026-12-04",
       "title": "异动提醒 · Nebius（NBIS）",
-      "summary": "NBIS 约 -11%",
-      "body": "Nebius 开盘跌约 11%，现价约 101 美元，昨收 114.85 美元。\n\n云厂商跌得比芯片股更狠，CoreWeave 同样大跌。还是 OpenAI 那条消息，租算力的公司首当其冲。",
+      "summary": "NBIS -12.1%",
+      "body": "Nebius（NBIS）现价 101.00 美元，单日 -12.1%，上一收 114.85 美元。\n\n昨天刚涨 12.2%，今天跟着 AI 硬件股一起回吐，华尔街日报的 OpenAI 收入停滞消息是导火索，跌幅是 8 只里最大的。",
       "metrics": null,
       "status": "ok",
       "statusNote": null,
-      "fetchedAt": "2026-12-04T14:46:48.985Z",
-      "isPinned": false
-    },
-    {
-      "key": "alerts|NVDA|2026-12-04",
-      "id": 212,
-      "category": "alerts",
-      "slot": "NVDA",
-      "pushDate": "2026-12-04",
-      "title": "异动提醒 · 英伟达（NVDA）",
-      "summary": "NVDA -6.40%",
-      "body": "英伟达开盘跌 6.4%，现价 140.93 美元，昨收 150.57 美元。\n\n夜里华尔街日报报了 OpenAI 四季度收入没达到内部目标，AI 芯片股开盘一起跌。黄仁勋周四刚在国会作过证。",
-      "metrics": null,
-      "status": "ok",
-      "statusNote": null,
-      "fetchedAt": "2026-12-04T14:46:48.869Z",
+      "fetchedAt": "2026-12-04T15:40:10.022Z",
       "isPinned": false
     },
     {
@@ -6106,48 +6136,6 @@
       "status": "ok",
       "statusNote": null,
       "fetchedAt": "2026-11-09T14:41:30.874Z",
-      "isPinned": false
-    },
-    {
-      "key": "site||2026-11-08",
-      "id": 11,
-      "category": "site",
-      "slot": "",
-      "pushDate": "2026-11-08",
-      "title": "网站日报 · 11月8日",
-      "summary": "昨日浏览量77、收藏净增0、觉得有用0。",
-      "body": "网站日报 2026-11-08\n浏览量: 77\n收藏本站: 0（取消 0，净增 0）\n觉得有用: 0\n热门页面:\n1. 《Claude预防封号保姆级教程》 14次\n2. 首页 11次\n3. 《Claude 靠做梦整理记忆》 9次\n4. 《Anthropic 与 OpenAI 即将上市：两个创始人，如何走出不同的 AI 道路？》 9次\n5. 《如何让Grokbot帮我点一杯瑞幸咖啡》 8次\n分渠道:\n直接访问: 访问 74 · 有效 5 · 激活 0 · 新访客 72 · 回访 1\n搜索: 访问 3 · 有效 1 · 激活 0 · 新访客 3 · 回访 0\n7 日留存: 2%（2026-11-01 新访客 125 人，3 人有回访）",
-      "metrics": {
-        "pv": 77,
-        "favNet": 0,
-        "useful": 0
-      },
-      "status": "ok",
-      "statusNote": null,
-      "fetchedAt": "2026-11-09T01:39:57.237Z",
-      "isPinned": false
-    },
-    {
-      "key": "wechat||2026-11-06",
-      "id": 20,
-      "category": "wechat",
-      "slot": "",
-      "pushDate": "2026-11-06",
-      "title": "公众号数据 11月6日",
-      "summary": "昨日阅读11、粉丝净增0、近7天阅读212。",
-      "body": "公众号数据 11月6日\n\n今天是 11月6日（星期五），后台「昨日」与日表最新到 2026-11-05；2026-11-06 尚未出数。\n\n昨日（2026-11-05）\n阅读 11（日 -8%、周 -8%）· 分享 0 · 推荐 2 · 点赞 2 · 留言 0 · 收藏 0 · 打开率/送达：后台未显示 · 粉丝净增 0（新增 0 / 取消 0）；累计关注 310。11月4日阅读为 12。\n\n近 7 天（10月30日–11月5日）\n阅读 212 · 分享 12 · 推荐 3 · 点赞 7 · 留言 0 · 收藏 3；粉丝净增合计 +1（仅 10月30日 +1，其余 6 天均为 0）；当前累计关注 310。\n\n最近群发文（数据更新至 2026-11-05）\n1. 《推特2亿阅读量的文章在拼多多卖了265万背后的原因：《如何用一天重启你的人生》》（11月5日）· 阅读 5 · 分享 0 · 推荐 2 · 点赞 2 · 收藏 0 · 完读率 0% · 均阅 0.47 分钟 · 新增关注 0\n2. 《加密货币的“去中心化”，到底是不是草台班子？》（10月31日）· 阅读 126 · 分享 8 · 推荐 1 · 点赞 4 · 收藏 2 · 完读率 14% · 均阅 1.72 分钟 · 新增关注 0\n3. 《红果日活1.68亿，人均每天看两小时：真正可怕的是AI开始批量生产你的注意力》（10月30日）· 阅读 30 · 分享 2 · 推荐 0 · 点赞 1 · 收藏 1 · 完读率 17% · 均阅 0.88 分钟 · 新增关注 1\n4. 《如何让Grokbot帮我点一杯瑞幸咖啡》（10月29日）· 阅读 51 · 分享 2 · 推荐 0 · 点赞 0 · 收藏 0 · 完读率 14% · 均阅 0.53 分钟 · 新增关注 0\n5. 《Anthropic正在用Claude加速药物研发》（10月28日，未开群发通知）· 阅读 8 · 分享 0 · 推荐 0 · 点赞 0 · 收藏 0 · 完读率 13% · 均阅 0.12 分钟 · 新增关注 0\n\n建议：近 7 天 212 阅读里推荐渠道占 85.8%，加密文仍是唯一破百的稿子（阅读 126、分享 8）；11月5日新文首日只有 5 阅读、完读率 0%，先看它第二天的推荐量再定要不要改标题。下一篇可延续加密文“拆概念 + 有争议判断”的结构，并记得开群发通知。",
-      "metrics": {
-        "readsYesterday": 11,
-        "sharesYesterday": 0,
-        "likesYesterday": 2,
-        "commentsYesterday": 0,
-        "netNewFans": 0,
-        "totalFollowers": 310,
-        "reads7d": 212
-      },
-      "status": "ok",
-      "statusNote": null,
-      "fetchedAt": "2026-11-09T01:39:42.694Z",
       "isPinned": false
     }
   ]
