@@ -1,6 +1,10 @@
 // 金价：每日金价、美债、防御股、加密（2026-11-07 起）
 // 数据来源：~/workspace/goals/daily-gold-price-benchmark/hidden_files/gold-series-extract.json
 // 由每日金价两报（早报 + 收盘）抽取，每天一个点、优先取收盘值；11 月 11 日无数据，留空。
+// 口径（2026-12-04 统一）：国内金价与黄金9999一律取金价68 16:00 收盘采样（归档表“收”列）；涨跌幅一律按前一交易日 16:00 收盘价自算。
+// 收盘报 15:45 运行时 16:00 收盘尚未发布，当天点暂用 13:00 采样价，次日早报取到 16:00 收盘价后修正；周末/节假日点沿用上个交易日 16:00 收盘价。
+// 国际金价为盘中采样价（24 小时交易，无 16:00 收盘概念），涨跌为较前一交易日同口径采样价，不参与上述统一。
+// 例外：11-15 黄金9999 837.55 沿用 11-15 早报的上金所官方收盘口径修正（金价68 16:00 采样为 841.40），其涨跌 -1.62% 为官方口径，未按本系列自算。
 // sentiment 自 2026-12-01 起新增，12 月 2 日起有数据；此前全为 null。
 // 本文件只作静态数据，不联网。
 
@@ -59,7 +63,7 @@ export const GOLD_SERIES: GoldSeriesPoint[] = [
     },
     "au9999": {
       "price": 868.6,
-      "chgPct": -1.75
+      "chgPct": -2.24
     },
     "intl": {
       "price": 4071
@@ -118,7 +122,7 @@ export const GOLD_SERIES: GoldSeriesPoint[] = [
     },
     "au9999": {
       "price": 868.6,
-      "chgPct": -1.75
+      "chgPct": -2.24
     },
     "intl": {
       "price": 4071
@@ -172,12 +176,12 @@ export const GOLD_SERIES: GoldSeriesPoint[] = [
     "date": "2026-11-09",
     "slot": "morning",
     "domestic": {
-      "price": 868.56,
-      "chgPct": -1.72
+      "price": 874.87,
+      "chgPct": 0.73
     },
     "au9999": {
-      "price": 868.6,
-      "chgPct": -1.75
+      "price": 881,
+      "chgPct": 1.43
     },
     "intl": {
       "price": 4075,
@@ -232,12 +236,12 @@ export const GOLD_SERIES: GoldSeriesPoint[] = [
     "date": "2026-11-10",
     "slot": "morning",
     "domestic": {
-      "price": 874.87,
-      "chgPct": 0.73
+      "price": 880,
+      "chgPct": 0.59
     },
     "au9999": {
-      "price": 881.0,
-      "chgPct": 1.43
+      "price": 883,
+      "chgPct": 0.23
     },
     "intl": {
       "price": 4128.8,
@@ -297,7 +301,7 @@ export const GOLD_SERIES: GoldSeriesPoint[] = [
     },
     "au9999": {
       "price": 853.8,
-      "chgPct": -2.2
+      "chgPct": -1.7
     },
     "intl": {
       "price": 3965.34,
@@ -357,7 +361,7 @@ export const GOLD_SERIES: GoldSeriesPoint[] = [
     },
     "au9999": {
       "price": 841.4,
-      "chgPct": -1.17
+      "chgPct": -1.45
     },
     "intl": {
       "price": 3899.84,
@@ -417,7 +421,7 @@ export const GOLD_SERIES: GoldSeriesPoint[] = [
     },
     "au9999": {
       "price": 841.4,
-      "chgPct": -1.17
+      "chgPct": -1.45
     },
     "intl": {
       "price": 3884.69,
@@ -537,7 +541,7 @@ export const GOLD_SERIES: GoldSeriesPoint[] = [
     },
     "au9999": {
       "price": 828.5,
-      "chgPct": -1.08
+      "chgPct": -1.53
     },
     "intl": {
       "price": 3856.31,
@@ -597,7 +601,7 @@ export const GOLD_SERIES: GoldSeriesPoint[] = [
     },
     "au9999": {
       "price": 832.4,
-      "chgPct": 0.35
+      "chgPct": 0.47
     },
     "intl": {
       "price": 3870.95,
@@ -657,7 +661,7 @@ export const GOLD_SERIES: GoldSeriesPoint[] = [
     },
     "au9999": {
       "price": 810.8,
-      "chgPct": -2.61
+      "chgPct": -2.59
     },
     "intl": {
       "price": 3765.67,
@@ -777,7 +781,7 @@ export const GOLD_SERIES: GoldSeriesPoint[] = [
     },
     "au9999": {
       "price": 764.5,
-      "chgPct": -4.67
+      "chgPct": -4.5
     },
     "intl": {
       "price": 3569.3,
@@ -837,7 +841,7 @@ export const GOLD_SERIES: GoldSeriesPoint[] = [
     },
     "au9999": {
       "price": 764.5,
-      "chgPct": -4.67
+      "chgPct": -4.5
     },
     "intl": {
       "price": 3539.64,
@@ -897,7 +901,7 @@ export const GOLD_SERIES: GoldSeriesPoint[] = [
     },
     "au9999": {
       "price": 764.5,
-      "chgPct": -4.67
+      "chgPct": -4.5
     },
     "intl": {
       "price": 3539.64,
@@ -1372,12 +1376,12 @@ export const GOLD_SERIES: GoldSeriesPoint[] = [
     "date": "2026-11-30",
     "slot": "close",
     "domestic": {
-      "price": 785.63,
-      "chgPct": 0.4
+      "price": 782.13,
+      "chgPct": 0
     },
     "au9999": {
-      "price": 786.5,
-      "chgPct": 0.3
+      "price": 784.93,
+      "chgPct": 0.1
     },
     "intl": {
       "price": 3657.71,
@@ -1432,8 +1436,8 @@ export const GOLD_SERIES: GoldSeriesPoint[] = [
     "date": "2026-12-01",
     "slot": "close",
     "domestic": {
-      "price": 779.44,
-      "chgPct": -0.3
+      "price": 780.81,
+      "chgPct": -0.2
     },
     "au9999": {
       "price": 780.0,
@@ -1492,7 +1496,7 @@ export const GOLD_SERIES: GoldSeriesPoint[] = [
     "date": "2026-12-02",
     "slot": "close",
     "domestic": {
-      "price": 772.5,
+      "price": 773.86,
       "chgPct": -0.9
     },
     "au9999": {
@@ -1565,12 +1569,12 @@ export const GOLD_SERIES: GoldSeriesPoint[] = [
     "date": "2026-12-03",
     "slot": "close",
     "domestic": {
-      "price": 782.4,
-      "chgPct": 1.1
+      "price": 783.66,
+      "chgPct": 1.3
     },
     "au9999": {
-      "price": 784.3,
-      "chgPct": 1.4
+      "price": 786,
+      "chgPct": 1.6
     },
     "intl": {
       "price": 3668,
