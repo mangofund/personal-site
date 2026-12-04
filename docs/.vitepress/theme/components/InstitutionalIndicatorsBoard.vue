@@ -21,8 +21,8 @@ import {
 
 type GroupFilter = IndicatorGroupCode | 'all'
 
-// 分档图当前值竖线位置（空间坐标）：VIX 刻度 8px/单位，18.38 → 147；
-// 高收益利差刻度 32px/百分点，3.51 → 112。
+// 分档图当前值竖线位置（空间坐标）：VIX 刻度 8px/单位，18.46 → 148；
+// 高收益利差刻度 32px/百分点，3.48 → 111。
 const vixMarkerX = Math.round(VIX_VALUE * 8)
 const creditMarkerX = Math.round(CREDIT_SPREAD_VALUE * 32)
 
@@ -133,7 +133,7 @@ function hostOf(value: string): string {
             class="ii-band-chart"
             viewBox="0 0 320 54"
             role="img"
-            aria-label="VIX 分档图：当前 18.38，处于 15–20 正常档"
+            :aria-label="`VIX 分档图：当前 ${VIX_VALUE}，处于 15–20 正常档`"
           >
             <defs>
               <clipPath id="ii-vix-clip"><rect x="0" y="18" width="320" height="14" rx="4" /></clipPath>
@@ -166,7 +166,7 @@ function hostOf(value: string): string {
             class="ii-band-chart"
             viewBox="0 0 320 54"
             role="img"
-            aria-label="高收益利差分档图：当前约 3.51%，处于 3–5% 正常档"
+            :aria-label="`高收益利差分档图：当前约 ${CREDIT_SPREAD_VALUE}%，处于 3–5% 正常档`"
           >
             <defs>
               <clipPath id="ii-credit-clip"><rect x="0" y="18" width="320" height="14" rx="4" /></clipPath>
@@ -243,7 +243,7 @@ function hostOf(value: string): string {
         </figure>
         <figure class="ii-chart">
           <div class="ii-chart-head">
-            <h4>净流动性 $5.83 万亿</h4>
+            <h4>净流动性 $5.77 万亿</h4>
             <span class="ii-deg" :class="liquidityDegree.className"
               >当前程度：{{ liquidityDegree.label }}（警告 {{ liquidityDegree.warn }} · 正常
               {{ liquidityDegree.normal }} · 乐观 {{ liquidityDegree.good }}）</span
@@ -254,17 +254,17 @@ function hostOf(value: string): string {
             class="ii-waterfall"
             viewBox="0 0 320 92"
             role="img"
-            aria-label="净流动性瀑布图：美联储资产 6.73 万亿美元减去财政部一般账户 0.90 万亿美元与隔夜逆回购约 0.00 万亿美元，等于净流动性 5.83 万亿美元"
+            aria-label="净流动性瀑布图：美联储资产 6.74 万亿美元减去财政部一般账户 0.96 万亿美元与隔夜逆回购约 0.00 万亿美元，等于净流动性 5.77 万亿美元"
           >
             <line x1="0" y1="70" x2="320" y2="70" class="ii-wf-axis" />
             <rect x="10" y="14" width="62" height="56" fill="#0d7a4d" />
             <rect x="92" y="58" width="62" height="12" fill="#c94a3a" />
             <rect x="174" y="68" width="62" height="2" fill="#888888" />
             <rect x="248" y="22" width="62" height="48" fill="#0d5c46" />
-            <text x="41" y="10" class="ii-wf-value" text-anchor="middle">6.73</text>
-            <text x="123" y="54" class="ii-wf-value" text-anchor="middle">−0.90</text>
+            <text x="41" y="10" class="ii-wf-value" text-anchor="middle">6.74</text>
+            <text x="123" y="54" class="ii-wf-value" text-anchor="middle">−0.96</text>
             <text x="205" y="64" class="ii-wf-value" text-anchor="middle">−0.00</text>
-            <text x="279" y="18" class="ii-wf-value" text-anchor="middle">5.83</text>
+            <text x="279" y="18" class="ii-wf-value" text-anchor="middle">5.77</text>
             <text x="41" y="84" class="ii-wf-label" text-anchor="middle">资产</text>
             <text x="123" y="84" class="ii-wf-label" text-anchor="middle">TGA</text>
             <text x="205" y="84" class="ii-wf-label" text-anchor="middle">逆回购</text>
