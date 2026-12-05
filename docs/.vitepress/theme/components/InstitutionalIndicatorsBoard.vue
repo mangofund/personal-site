@@ -21,7 +21,7 @@ import {
 
 type GroupFilter = IndicatorGroupCode | 'all'
 
-// 分档图当前值竖线位置（空间坐标）：VIX 刻度 8px/单位，18.46 → 148；
+// 分档图当前值竖线位置（空间坐标）：VIX 刻度 8px/单位，21.67 → 173；
 // 高收益利差刻度 32px/百分点，3.48 → 111。
 const vixMarkerX = Math.round(VIX_VALUE * 8)
 const creditMarkerX = Math.round(CREDIT_SPREAD_VALUE * 32)
