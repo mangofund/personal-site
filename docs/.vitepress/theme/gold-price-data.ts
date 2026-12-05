@@ -1642,72 +1642,72 @@ export const GOLD_SERIES: GoldSeriesPoint[] = [
     "date": "2026-12-04",
     "slot": "close",
     "domestic": {
-      "price": 787.04,
-      "chgPct": 0.4
+      "price": 778.82,
+      "chgPct": -0.6
     },
     "au9999": {
       "price": 789.0,
       "chgPct": 0.4
     },
     "intl": {
-      "price": 3638.5,
-      "chgPct": -2.5
+      "price": 3795,
+      "chgPct": 0.0
     },
     "yields": {
       "m3": {
         "pct": 4.34,
-        "bp": 1
+        "bp": 0
       },
       "y2": {
-        "pct": 4.86,
-        "bp": 0
+        "pct": 4.79,
+        "bp": -7
       },
       "y5": {
-        "pct": 4.92,
-        "bp": 1
+        "pct": 4.85,
+        "bp": -7
       },
       "y10": {
-        "pct": 5.08,
-        "bp": 1
+        "pct": 5.01,
+        "bp": -7
       },
       "y30": {
-        "pct": 5.42,
-        "bp": 0
+        "pct": 5.37,
+        "bp": -5
       },
       "spread2s10sBp": 22
     },
     "stocks": {
       "brkb": {
-        "price": 574.46,
-        "chgPct": -0.3
+        "price": 581.95,
+        "chgPct": 1.3
       },
       "cost": {
-        "price": 1095.26,
-        "chgPct": 0.5
+        "price": 1105.04,
+        "chgPct": 0.9
       }
     },
     "crypto": {
       "btc": {
-        "price": 51289,
-        "chg24Pct": -8.9
+        "price": 44966,
+        "chg24Pct": -11.2
       },
       "eth": {
-        "price": 1551,
-        "chg24Pct": -1.7
+        "price": 1412,
+        "chg24Pct": -8.7
       }
     },
     "sentiment": {
       "fearGreed": {
-        "value": 47,
-        "label": "中性"
+        "value": 40,
+        "label": "恐惧"
       },
       "vix": {
-        "value": 18.46,
-        "chgPct": 0.4
+        "value": 21.67,
+        "chgPct": 17.4
       },
       "sp500": {
-        "fwdPE": 17.1,
-        "fwdEPS": 420
+        "fwdPE": 17.3,
+        "fwdEPS": 423
       }
     }
   }
