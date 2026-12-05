@@ -1,7 +1,7 @@
 ---
 title: "趋势"
 description: "AI 行业的趋势与大事件：Anthropic 上市、英伟达与黄仁勋、Claude、算力基建与 SpaceX。"
-updated: 2026-12-04
+updated: 2026-12-05
 ---
 
 # 趋势
@@ -10,6 +10,7 @@ updated: 2026-12-04
 
 ## 文章列表
 
+- [MiniMax M4登顶开源榜首，前端追上Opus 5.5](/ai/trends/minimax-m4) · 2026.12.05
 - [我是如何打造一款留存比 TikTok 还高的消费级健康产品的](/ai/trends/praneeta-uniquehuman-retention) · 2026.12.04
 - [历史上哪些名人都去过美国国会喝茶？下一个会是马斯克吗？](/ai/trends/congress-hearings-musk) · 2026.12.04
 - [NSA说没有直接威胁，比特币一天却跌了14%](/ai/trends/bitcoin-quantum-crash) · 2026.12.04

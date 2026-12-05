@@ -475,6 +475,12 @@
 /ai/trends/midterm-markets/
   Cache-Control: public, max-age=0, must-revalidate
 
+/ai/trends/minimax-m4
+  Cache-Control: public, max-age=0, must-revalidate
+
+/ai/trends/minimax-m4/
+  Cache-Control: public, max-age=0, must-revalidate
+
 /ai/trends/multi-agent-100-vs-1
   Cache-Control: public, max-age=0, must-revalidate
 
@@ -521,6 +527,12 @@
   Cache-Control: public, max-age=0, must-revalidate
 
 /ai/trends/october-cpi-rate-hike-covered-calls/
+  Cache-Control: public, max-age=0, must-revalidate
+
+/ai/trends/praneeta-uniquehuman-retention
+  Cache-Control: public, max-age=0, must-revalidate
+
+/ai/trends/praneeta-uniquehuman-retention/
   Cache-Control: public, max-age=0, must-revalidate
 
 /ai/trends/rea-software-replicability
