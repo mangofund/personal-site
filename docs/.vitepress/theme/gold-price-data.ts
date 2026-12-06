@@ -1688,12 +1688,12 @@ export const GOLD_SERIES: GoldSeriesPoint[] = [
     },
     "crypto": {
       "btc": {
-        "price": 44966,
-        "chg24Pct": -11.2
+        "price": 43568,
+        "chg24Pct": -3.4
       },
       "eth": {
-        "price": 1412,
-        "chg24Pct": -8.7
+        "price": 1388,
+        "chg24Pct": -1.1
       }
     },
     "sentiment": {
