@@ -12,6 +12,7 @@
     "radar:collect": "node scripts/radar-collect.mjs",
     "radar:analyze": "node scripts/radar-analyze.mjs",
     "radar:apply": "node scripts/radar-apply.mjs",
+    "seo:audit": "node scripts/gsc-audit.mjs",
     "unnoticed:d1:local": "node scripts/unnoticed-d1.mjs --local"
   },
   "devDependencies": {

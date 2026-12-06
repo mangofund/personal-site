@@ -25,4 +25,19 @@ llms.txt 是补充导航，不是收录要求，也不能保证 AI 引用。GEO 
 2. 在 Google Search Console 和 Bing Webmaster Tools 提交主站 sitemap；检查首页、栏目页、中英文文章的 URL 索引状态。
 3. 持续观察展示、点击、有效索引与来自 AI 搜索的访问。当前没有接入后台数据，无法给出排名或引用提升结论。
 
+## 机会词与低 CTR 自动化巡检（2026-12-06 新增）
+
+使用 `scripts/gsc-audit.mjs`（`npm run seo:audit`）定期排查高曝光低点击率页面、排位 4–20 名的近前排机会词与内容缺口：
+
+```bash
+# 仅本地元数据体检（检查过长 Title 与缺 FAQ 页面）
+npm run seo:audit -- --local
+
+# 解析 Google Search Console 导出的 Pages.csv / Queries.csv（支持中英文表头）
+npm run seo:audit -- --dir ./gsc-export --out SEO-OPPORTUNITIES.md
+
+# 直连 GSC Search Analytics API（拉取最近 28 天）
+GSC_ACCESS_TOKEN=<token> GSC_SITE_URL=sc-domain:promangofund.com npm run seo:audit -- --api
+```
+
 参考：https://developers.google.com/search/docs/appearance/ai-features

@@ -835,6 +835,12 @@
 /en/ai-products/reset-signals/qoder/
   Cache-Control: public, max-age=0, must-revalidate
 
+/en/ai/agents/super-agent-design
+  Cache-Control: public, max-age=0, must-revalidate
+
+/en/ai/agents/super-agent-design/
+  Cache-Control: public, max-age=0, must-revalidate
+
 /en/ai/coding
   Cache-Control: public, max-age=0, must-revalidate
 
@@ -877,6 +883,12 @@
 /en/ai/products/
   Cache-Control: public, max-age=0, must-revalidate
 
+/en/ai/trends/claude-prevent-ban-guide
+  Cache-Control: public, max-age=0, must-revalidate
+
+/en/ai/trends/claude-prevent-ban-guide/
+  Cache-Control: public, max-age=0, must-revalidate
+
 /en/ai/trends/claude-search-surge
   Cache-Control: public, max-age=0, must-revalidate
 
@@ -913,10 +925,22 @@
 /en/ai/workflows/ai-rap-video-generator-guide/
   Cache-Control: public, max-age=0, must-revalidate
 
+/en/ai/workflows/de-ai-writing-guide
+  Cache-Control: public, max-age=0, must-revalidate
+
+/en/ai/workflows/de-ai-writing-guide/
+  Cache-Control: public, max-age=0, must-revalidate
+
 /en/ai/workflows
   Cache-Control: public, max-age=0, must-revalidate
 
 /en/ai/workflows/
+  Cache-Control: public, max-age=0, must-revalidate
+
+/en/ai/workflows/mcp-security-checklist
+  Cache-Control: public, max-age=0, must-revalidate
+
+/en/ai/workflows/mcp-security-checklist/
   Cache-Control: public, max-age=0, must-revalidate
 
 /en/ai/workflows/website-launch-checklist

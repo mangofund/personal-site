@@ -338,8 +338,21 @@ export default defineConfig({
               text: 'Trends',
               items: [
                 {
+                  text: 'Claude Account Banned? Risk Factors & Prevention Guide (2026)',
+                  link: '/en/ai/trends/claude-prevent-ban-guide'
+                },
+                {
                   text: 'Claude vs OpenAI on Google Trends: Why Claude Search Interest Looks 13× Higher',
                   link: '/en/ai/trends/claude-search-surge'
+                }
+              ]
+            },
+            {
+              text: 'Agents',
+              items: [
+                {
+                  text: 'DeepSeek Super-agent Architecture: Router-Worker & Triggers',
+                  link: '/en/ai/agents/super-agent-design'
                 }
               ]
             },
@@ -372,6 +385,14 @@ export default defineConfig({
             {
               text: 'Workflows',
               items: [
+                {
+                  text: 'How to Remove AI Tone from Writing with SKILL.md (2026)',
+                  link: '/en/ai/workflows/de-ai-writing-guide'
+                },
+                {
+                  text: 'MCP Server Security & Custom Connector Checklist (2026)',
+                  link: '/en/ai/workflows/mcp-security-checklist'
+                },
                 {
                   text: 'How to Make an AI Rap Video: Tools, Workflow, and Pitfalls',
                   link: '/en/ai/workflows/ai-rap-video-generator-guide'
