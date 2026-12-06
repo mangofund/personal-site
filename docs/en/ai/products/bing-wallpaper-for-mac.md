@@ -1,6 +1,7 @@
 ---
 image: /images/bing-wallpaper/cover.jpg
-title: "Bing Wallpaper for Mac: An Open-Source Port Reverse-Engineered from the Official Windows App with REA"
+title: "Bing Wallpaper for Mac: Open-Source Swift Port (MIT)"
+titleTemplate: false
 description: "Bing Wallpaper is Windows-only. fairzy used REA to study the official app and rebuilt it natively for macOS in Swift: a free MIT menu-bar app with 12 markets."
 keywords: "Bing Wallpaper, Mac wallpaper, daily wallpaper, macOS, open source, REA, reverse engineering"
 date: 2026-10-22

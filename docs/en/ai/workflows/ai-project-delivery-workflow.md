@@ -1,5 +1,6 @@
 ---
-title: "AI Coding Project Delivery: From Request to Verifiable Results"
+title: "AI Coding Project Delivery: End-to-End Agent Workflow"
+titleTemplate: false
 description: "A practical AI coding workflow covering requirements, planning, implementation, tests, review, and handoff, so an agent task ends with verifiable deliverables."
 keywords: AI coding workflow, AI project delivery checklist, coding agent, software acceptance criteria, agent skills
 aside: false

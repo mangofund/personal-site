@@ -55,10 +55,64 @@
 /about/timeline/
   Cache-Control: public, max-age=0, must-revalidate
 
+/ai-products/pricing/antigravity
+  Cache-Control: public, max-age=0, must-revalidate
+
+/ai-products/pricing/antigravity/
+  Cache-Control: public, max-age=0, must-revalidate
+
+/ai-products/pricing/claude
+  Cache-Control: public, max-age=0, must-revalidate
+
+/ai-products/pricing/claude/
+  Cache-Control: public, max-age=0, must-revalidate
+
+/ai-products/pricing/codex
+  Cache-Control: public, max-age=0, must-revalidate
+
+/ai-products/pricing/codex/
+  Cache-Control: public, max-age=0, must-revalidate
+
+/ai-products/pricing/glm
+  Cache-Control: public, max-age=0, must-revalidate
+
+/ai-products/pricing/glm/
+  Cache-Control: public, max-age=0, must-revalidate
+
+/ai-products/pricing/grok-bot
+  Cache-Control: public, max-age=0, must-revalidate
+
+/ai-products/pricing/grok-bot/
+  Cache-Control: public, max-age=0, must-revalidate
+
+/ai-products/pricing/grok
+  Cache-Control: public, max-age=0, must-revalidate
+
+/ai-products/pricing/grok/
+  Cache-Control: public, max-age=0, must-revalidate
+
+/ai-products/pricing/qoder
+  Cache-Control: public, max-age=0, must-revalidate
+
+/ai-products/pricing/qoder/
+  Cache-Control: public, max-age=0, must-revalidate
+
 /ai-products/reset-signals/antigravity
   Cache-Control: public, max-age=0, must-revalidate
 
 /ai-products/reset-signals/antigravity/
+  Cache-Control: public, max-age=0, must-revalidate
+
+/ai-products/reset-signals/claude-code
+  Cache-Control: public, max-age=0, must-revalidate
+
+/ai-products/reset-signals/claude-code/
+  Cache-Control: public, max-age=0, must-revalidate
+
+/ai-products/reset-signals/codex
+  Cache-Control: public, max-age=0, must-revalidate
+
+/ai-products/reset-signals/codex/
   Cache-Control: public, max-age=0, must-revalidate
 
 /ai-products/reset-signals/glm
@@ -703,10 +757,64 @@
 /en/about/
   Cache-Control: public, max-age=0, must-revalidate
 
+/en/ai-products/pricing/antigravity
+  Cache-Control: public, max-age=0, must-revalidate
+
+/en/ai-products/pricing/antigravity/
+  Cache-Control: public, max-age=0, must-revalidate
+
+/en/ai-products/pricing/claude
+  Cache-Control: public, max-age=0, must-revalidate
+
+/en/ai-products/pricing/claude/
+  Cache-Control: public, max-age=0, must-revalidate
+
+/en/ai-products/pricing/codex
+  Cache-Control: public, max-age=0, must-revalidate
+
+/en/ai-products/pricing/codex/
+  Cache-Control: public, max-age=0, must-revalidate
+
+/en/ai-products/pricing/glm
+  Cache-Control: public, max-age=0, must-revalidate
+
+/en/ai-products/pricing/glm/
+  Cache-Control: public, max-age=0, must-revalidate
+
+/en/ai-products/pricing/grok-bot
+  Cache-Control: public, max-age=0, must-revalidate
+
+/en/ai-products/pricing/grok-bot/
+  Cache-Control: public, max-age=0, must-revalidate
+
+/en/ai-products/pricing/grok
+  Cache-Control: public, max-age=0, must-revalidate
+
+/en/ai-products/pricing/grok/
+  Cache-Control: public, max-age=0, must-revalidate
+
+/en/ai-products/pricing/qoder
+  Cache-Control: public, max-age=0, must-revalidate
+
+/en/ai-products/pricing/qoder/
+  Cache-Control: public, max-age=0, must-revalidate
+
 /en/ai-products/reset-signals/antigravity
   Cache-Control: public, max-age=0, must-revalidate
 
 /en/ai-products/reset-signals/antigravity/
+  Cache-Control: public, max-age=0, must-revalidate
+
+/en/ai-products/reset-signals/claude-code
+  Cache-Control: public, max-age=0, must-revalidate
+
+/en/ai-products/reset-signals/claude-code/
+  Cache-Control: public, max-age=0, must-revalidate
+
+/en/ai-products/reset-signals/codex
+  Cache-Control: public, max-age=0, must-revalidate
+
+/en/ai-products/reset-signals/codex/
   Cache-Control: public, max-age=0, must-revalidate
 
 /en/ai-products/reset-signals/glm

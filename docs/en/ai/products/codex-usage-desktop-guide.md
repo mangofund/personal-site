@@ -1,5 +1,6 @@
 ---
-title: "Codex Usage Desktop Guide: See Where Your Codex Tokens and Quota Go"
+title: "Codex Usage Desktop: Track Codex Tokens & Quota Locally"
+titleTemplate: false
 description: "An open-source desktop app that reads local Codex logs to show tokens, 5-hour and weekly quota, and per-project usage. Install options, setup and privacy notes."
 keywords: "Codex usage, Codex quota, Codex token tracker, Codex Usage Desktop, Codex quota reset"
 date: 2026-10-21

@@ -1,5 +1,6 @@
 ---
-title: "Website Launch Checklist: QA, SEO, Mobile, Analytics, and Rollback"
+title: "Website Launch Checklist: QA, SEO, Mobile & Rollback"
+titleTemplate: false
 description: "A pre-release website checklist: user journeys, broken links, mobile layouts, SEO metadata, social previews, analytics events, and rollback readiness."
 keywords: website launch checklist, website QA, technical SEO checklist, mobile testing, VitePress deployment
 aside: false

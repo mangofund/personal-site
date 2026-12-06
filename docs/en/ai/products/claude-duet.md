@@ -1,6 +1,7 @@
 ---
 image: /images/claude-duet/cover.jpg
-title: "Claude Duet: Anthropic's Official AI Assistant App — What It Is and Launch Details"
+title: "Claude Duet: Anthropic's Proactive AI Assistant Explained"
+titleTemplate: false
 description: "Claude Duet is Anthropic's official proactive AI assistant: morning brief, scheduled check-ins, approval before acting. Launch details, availability, and how it compares with Meta Muse and OpenAI Dots."
 keywords: "Claude Duet, AI assistant, AI butler, Anthropic, proactive AI, Claude, OpenAI Dots, Meta Muse"
 date: 2026-10-22

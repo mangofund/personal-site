@@ -490,9 +490,18 @@ const llmsSections = [...llmsByCat.entries()]
   .map(([cat, list]) => `## ${cat}\n\n${list.map((it) => `- [${it.title}](${it.link})：${it.description}（${it.dateStr}）`).join('\n')}`)
   .join('\n\n')
 
-// 中文非定时文章页（工作流指南 + 技能详情页），避免中文 llms.txt 漏掉核心资产
+// 中文非定时文章页（工作流指南 + 技能详情页 + AI 产品比价与重置页），避免中文 llms.txt 漏掉核心资产
 const zhGuideItems = []
 const zhSkillItems = []
+const zhProductItems = []
+const parseTags = (raw) => {
+  if (!raw) return []
+  const t = String(raw).trim()
+  if (t.startsWith('[') && t.endsWith(']')) {
+    return t.slice(1, -1).split(',').map((s) => s.trim().replace(/^['"]|['"]$/g, '')).filter(Boolean)
+  }
+  return []
+}
 for (const file of files) {
   if (isEnglishDoc(file)) continue
   const rel = relative(DOCS_DIR, file).split(sep).join('/')
@@ -503,12 +512,18 @@ for (const file of files) {
     zhGuideItems.push({ title: fm.title, description: fm.description, link: CANONICAL_URL + toUrlPath(file), file })
   } else if (rel.startsWith('skills/') && rel !== 'skills/index.md') {
     zhSkillItems.push({ title: fm.title, description: fm.description, link: CANONICAL_URL + toUrlPath(file), file })
+  } else if (rel.startsWith('ai-products/')) {
+    zhProductItems.push({ title: fm.title, description: fm.description, link: CANONICAL_URL + toUrlPath(file), file })
   }
 }
 zhGuideItems.sort((a, b) => a.title.localeCompare(b.title, 'zh-CN'))
 zhSkillItems.sort((a, b) => a.title.localeCompare(b.title, 'zh-CN'))
+zhProductItems.sort((a, b) => a.title.localeCompare(b.title, 'zh-CN'))
 const zhGuidesSection = zhGuideItems.length
   ? `\n## 工作流指南\n\n${zhGuideItems.map((it) => `- [${it.title}](${it.link})：${it.description}`).join('\n')}\n`
+  : ''
+const zhProductsSection = zhProductItems.length
+  ? `\n## AI 产品比价与额度重置\n\n${zhProductItems.map((it) => `- [${it.title}](${it.link})：${it.description}`).join('\n')}\n`
   : ''
 const zhSkillsSection = zhSkillItems.length
   ? `\n## 技能商店\n\n${zhSkillItems.map((it) => `- [${it.title}](${it.link})：${it.description}`).join('\n')}\n`
@@ -527,6 +542,7 @@ for (const file of files) {
     title: fm.title,
     description: fm.description || '',
     category: fm.category || '',
+    tags: parseTags(fm.tags),
     image: fm.image || (rawBody.match(/!\[[^\]]*\]\(([^)]+)\)/)?.[1] || ''),
     date: d,
     dateStr: fm.date.replace(/-/g, '.'),
@@ -604,7 +620,7 @@ const llms = `# ${SITE_TITLE}
 - [关于](${CANONICAL_URL}/about/)
 
 ${llmsSections}
-${zhGuidesSection}${zhSkillsSection}${enLlmsSection}
+${zhGuidesSection}${zhProductsSection}${zhSkillsSection}${enLlmsSection}
 ## 订阅与完整索引
 
 - RSS (中文): ${CANONICAL_URL}/feed.xml
@@ -680,6 +696,10 @@ const llmsFullParts = [
   '',
   ...zhGuideItems.map((it) => formatFullEntry(it, it.file)),
   '',
+  '## 中文 AI 产品比价与额度重置',
+  '',
+  ...zhProductItems.map((it) => formatFullEntry(it, it.file)),
+  '',
   '## 中文技能商店（Agent Skills）',
   '',
   ...zhSkillItems.map((it) => `- [${it.title}](${it.link})：${it.description}`),
@@ -722,11 +742,12 @@ ${enFeedEntries.length > 0 ? `    <lastBuildDate>${enFeedEntries[0].date.toUTCSt
 mkdirSync(join(PUBLIC_DIR, 'en'), { recursive: true })
 writeFileSync(join(PUBLIC_DIR, 'en', 'feed.xml'), enFeed)
 
-// ---- 英文首页文章流自动生成 + 英文首页 Blog JSON-LD 清单 ----
-writeFileSync(join(DOCS_DIR, '.vitepress', 'en-latest-posts.json'), JSON.stringify(enFeedEntries.slice(0, 12).map((it) => ({
+// ---- 英文首页文章流自动生成 + 英文首页 Blog JSON-LD & 相关推荐清单 ----
+writeFileSync(join(DOCS_DIR, '.vitepress', 'en-latest-posts.json'), JSON.stringify(enFeedEntries.map((it) => ({
   title: it.title,
   description: it.description,
   category: it.category || 'AI',
+  tags: it.tags || [],
   url: it.link,
   date: it.date.toISOString(),
   image: it.image ? CANONICAL_URL + (it.image.startsWith('/') ? it.image : '/' + it.image) : ''
