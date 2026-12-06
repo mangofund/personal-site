@@ -409,6 +409,12 @@
 /ai/trends/doubao-wechat-challenge/
   Cache-Control: public, max-age=0, must-revalidate
 
+/ai/trends/f5-zenity-acquisition
+  Cache-Control: public, max-age=0, must-revalidate
+
+/ai/trends/f5-zenity-acquisition/
+  Cache-Control: public, max-age=0, must-revalidate
+
 /ai/trends/gpt6-quantum-gravity
   Cache-Control: public, max-age=0, must-revalidate
 
@@ -1682,6 +1688,12 @@
   Cache-Control: public, max-age=0, must-revalidate
 
 /thinking/society/
+  Cache-Control: public, max-age=0, must-revalidate
+
+/thinking/society/liang-jiecai
+  Cache-Control: public, max-age=0, must-revalidate
+
+/thinking/society/liang-jiecai/
   Cache-Control: public, max-age=0, must-revalidate
 
 /thinking/technology/ai-most-important-ability
