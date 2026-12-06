@@ -1,7 +1,7 @@
 // 机构指标：35 个指标（S 级 21、A 级 14；核实于 2026-12-01，按机构指标空间 2026-12-02 精简结果同步；2026-12-03 新增聪明钱 4 项，与空间一致）
 // 数据来源：~/workspace/research_notes/institutional-indicators-buy-sell-20261201-0954/report.md
 // 逐项照搬报告；报告未给当前读数的项 reading 为 null，不编数。
-// 读数随每日 08:30 机构指标简报更新，最新刷新 2026-12-05，非实时。
+// 读数随每日 08:30 机构指标简报更新，最新刷新 2026-12-06，非实时。
 // 本文件只作静态数据，不联网。
 
 export type IndicatorGroupCode =
@@ -71,8 +71,8 @@ export const SNAPSHOT_READINGS: SnapshotReading[] = [
   { label: '美元指数', value: '约 104.94', note: '12月4日' }
 ]
 
-// 今日简报（2026-12-05 快照值，与机构指标空间一致）
-export const BRIEFING_DATE = '2026-12-05'
+// 今日简报（2026-12-06 快照值，与机构指标空间一致）
+export const BRIEFING_DATE = '2026-12-06'
 export const BRIEFING_SIGNALS: string[] = [
   'VIX 21.67（12月4日收盘，+17.39%），升至 20–25 偏高区间。',
   '高收益利差 3.48%（12月3日），持平，未见信用走阔。',
@@ -82,7 +82,7 @@ export const BRIEFING_SIGNALS: string[] = [
 ]
 export const BRIEFING_TRIGGER =
   '标普已跌破 200 日线（12月4日收 7,297.07，200 日均线约 7,365）；若 VIX 从下方穿过 25 且 HY 利差走阔，状态转风险规避。'
-export const BRIEFING_COPY = `机构指标简报 · 2026年12月5日
+export const BRIEFING_COPY = `机构指标简报 · 2026年12月6日
 状态：中性
 - VIX 21.67（12月4日收盘，+17.39%），升至 20–25 偏高区间。
 - 高收益利差 3.48%（12月3日），持平，未见信用走阔。
@@ -427,8 +427,8 @@ export const INSTITUTIONAL_INDICATOR_ENTRIES_LIQUIDITY: InstitutionalIndicatorEn
     name: 'SOFR（有担保隔夜融资利率）',
     signal: 'LIBOR 之后的无风险隔夜利率；融资压力指标。',
     trigger: 'SOFR 冲破联邦基金目标区间上沿（尤其月末 / 季末），或 SOFR − IORB 利差走阔，为融资紧张，去风险 / 预期美联储出手疏通。',
-    reading: '3.99%',
-    readingDate: '2026年12月2日',
+    reading: '3.93%',
+    readingDate: '2026年12月3日',
     source: 'FRED SOFR（另有 SOFR30DAYAVG）；纽约联储（免费）',
     sourceUrl: 'https://fred.stlouisfed.org/series/SOFR',
     sourceNote: null,
