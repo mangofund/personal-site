@@ -1,7 +1,7 @@
 ---
 title: "趋势"
 description: "AI 行业的趋势与大事件：Anthropic 上市、英伟达与黄仁勋、Claude、算力基建与 SpaceX。"
-updated: 2026-12-05
+updated: 2026-12-03
 ---
 
 # 趋势
@@ -10,13 +10,8 @@ updated: 2026-12-05
 
 ## 文章列表
 
-- [MiniMax M4登顶开源榜首，前端追上Opus 5.5](/ai/trends/minimax-m4) · 2026.12.05
-- [我是如何打造一款留存比 TikTok 还高的消费级健康产品的](/ai/trends/praneeta-uniquehuman-retention) · 2026.12.04
-- [历史上哪些名人都去过美国国会喝茶？下一个会是马斯克吗？](/ai/trends/congress-hearings-musk) · 2026.12.04
-- [NSA说没有直接威胁，比特币一天却跌了14%](/ai/trends/bitcoin-quantum-crash) · 2026.12.04
-- [6页论文：面向人类的黎曼猜想](/ai/trends/riemann-hypothesis-humans) · 2026.12.04
+- [F5拟以7亿美元收购Zenity，Agent安全值多少钱？](/ai/trends/f5-zenity-acquisition) · 2026.12.06
 - [机器人格斗不用人操控了，王兴兴：某种意义上人打不过机器人](/ai/trends/unitree-robot-fight) · 2026.12.03
-- [Claude Code 靠验证，让上百 Agent 并行干活](/ai/trends/claude-code-verification) · 2026.12.02
 - [Cloudflare：一个开关，让 AI 智能体搜索你的网站](/ai/trends/cloudflare-search-for-agents) · 2026.12.02
 - [Anthropic发布了格密码的论文，可以破解加密货币吗？](/ai/trends/anthropic-lattice-bitcoin) · 2026.12.01
 - [ChatGPT四周年：AI已经改变了世界，AGI还要等多久？](/ai/trends/chatgpt-4th-anniversary) · 2026.12.01
