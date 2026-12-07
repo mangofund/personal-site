@@ -1,8 +1,6 @@
 ---
 title: 项目
-description: 我在做的产品，和朋友们做的开源项目。目前包括 Chrome 扩展 XMade、StreamLyric、必应每日壁纸 for Mac。
-aside: false
-pageClass: skill-browse
+description: 我在做的产品，和朋友们做的开源项目。目前包括 Chrome 扩展 XMade、StreamLyric、iOS 应用 XShare、必应每日壁纸 for Mac。
 ---
 
 <script setup>
@@ -12,6 +10,8 @@ const bingImg = withBase('/images/bing-wallpaper/cover.jpg')
 const storeUrl = 'https://chromewebstore.google.com/detail/xmade-twitter-video-downl/bgopfpaklpnjmjbngflljdnjnblhnbjm'
 const streamlyricImg = withBase('/images/projects/streamlyric.jpg')
 const streamlyricStoreUrl = 'https://chromewebstore.google.com/detail/streamlyric-youtube-music/faagghkdpemmnbidgnooigolgkmbkkna'
+const xshareImg = withBase('/images/projects/xshare.jpg')
+const xshareStoreUrl = 'https://apps.apple.com/app/id6840067168'
 </script>
 
 # 项目
@@ -41,6 +41,19 @@ const streamlyricStoreUrl = 'https://chromewebstore.google.com/detail/streamlyri
       <span class="skill-chip">Chrome 扩展</span>
       <div class="skill-controls">
         <a class="skill-zip" :href="streamlyricStoreUrl" target="_blank" rel="noopener">去 Chrome 应用店安装 →</a>
+      </div>
+    </div>
+  </article>
+  <article class="project-tile">
+    <a class="skill-thumb" :href="xshareStoreUrl" target="_blank" rel="noopener">
+      <img :src="xshareImg" alt="XShare：把 X 帖子与长文排版成高清分享长图" width="800" height="450" loading="lazy" decoding="async" />
+    </a>
+    <h2 class="skill-title"><a :href="xshareStoreUrl" target="_blank" rel="noopener">XShare</a></h2>
+    <p class="skill-pitch">iOS 应用：把公开的 X 帖子与长文排版成高清分享长图。复制链接自动解析，3× 高清导出，多款画布主题，卡片只保存在本机，无需注册、无广告。免费，可选 Pro 订阅（月度首月 $1.99、年度首年 $14.99）。</p>
+    <div class="skill-foot">
+      <span class="skill-chip">iOS 应用 · 免费 + Pro</span>
+      <div class="skill-controls">
+        <a class="skill-zip" :href="xshareStoreUrl" target="_blank" rel="noopener">去 App Store 下载 →</a>
       </div>
     </div>
   </article>

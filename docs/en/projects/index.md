@@ -1,8 +1,6 @@
 ---
 title: Projects
-description: Products I build, and open-source projects by friends. Currently XMade, a Chrome extension for saving posts from X, and Bing Wallpaper for Mac.
-aside: false
-pageClass: skill-browse
+description: Products I build, and open-source projects by friends. Currently XMade, a Chrome extension for saving posts from X, XShare, an iOS app for turning posts into share cards, and Bing Wallpaper for Mac.
 ---
 
 <script setup>
@@ -10,6 +8,8 @@ import { withBase } from 'vitepress'
 const xmadeImg = withBase('/images/projects/xmade.jpg')
 const bingImg = withBase('/images/bing-wallpaper/cover.jpg')
 const storeUrl = 'https://chromewebstore.google.com/detail/xmade-twitter-video-downl/bgopfpaklpnjmjbngflljdnjnblhnbjm'
+const xshareImg = withBase('/images/projects/xshare.jpg')
+const xshareStoreUrl = 'https://apps.apple.com/app/id6840067168'
 </script>
 
 # Projects
@@ -26,6 +26,19 @@ const storeUrl = 'https://chromewebstore.google.com/detail/xmade-twitter-video-d
       <div class="skill-controls">
         <a class="skill-zip" :href="storeUrl" target="_blank" rel="noopener">Install from the Chrome Web Store →</a>
         <a class="skill-zip" href="/en/terms">Pricing &amp; Terms →</a>
+      </div>
+    </div>
+  </article>
+  <article class="project-tile">
+    <a class="skill-thumb" :href="xshareStoreUrl" target="_blank" rel="noopener">
+      <img :src="xshareImg" alt="XShare: turn X posts and long articles into high-resolution share cards" width="800" height="450" loading="lazy" decoding="async" />
+    </a>
+    <h2 class="skill-title"><a :href="xshareStoreUrl" target="_blank" rel="noopener">XShare</a></h2>
+    <p class="skill-pitch">iOS app that turns public X posts and long articles into crisp, high-resolution share cards. Paste a link to auto-parse, 3× HD export, multiple canvas themes, everything stored on-device. No account, no ads. Free with optional Pro subscription (monthly from $1.99, yearly from $14.99).</p>
+    <div class="skill-foot">
+      <span class="skill-chip">iOS app · Free + Pro</span>
+      <div class="skill-controls">
+        <a class="skill-zip" :href="xshareStoreUrl" target="_blank" rel="noopener">Download on the App Store →</a>
       </div>
     </div>
   </article>
