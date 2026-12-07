@@ -1,6 +1,6 @@
 ---
 title: Projects
-description: Products I build, and open-source projects by friends. Currently XMade, a Chrome extension for saving posts from X, XShare, an iOS app for turning posts into share cards, and Bing Wallpaper for Mac.
+description: Products I build, and open-source projects by friends. Currently XMade, a Chrome extension for saving posts from X, StreamLyric, a Chrome extension for synced YouTube Music lyrics, XShare, an iOS app for turning posts into share cards, and Bing Wallpaper for Mac.
 ---
 
 <script setup>
@@ -8,6 +8,8 @@ import { withBase } from 'vitepress'
 const xmadeImg = withBase('/images/projects/xmade.jpg')
 const bingImg = withBase('/images/bing-wallpaper/cover.jpg')
 const storeUrl = 'https://chromewebstore.google.com/detail/xmade-twitter-video-downl/bgopfpaklpnjmjbngflljdnjnblhnbjm'
+const streamlyricImg = withBase('/images/projects/streamlyric.jpg')
+const streamlyricStoreUrl = 'https://chromewebstore.google.com/detail/streamlyric-youtube-music/faagghkdpemmnbidgnooigolgkmbkkna'
 const xshareImg = withBase('/images/projects/xshare.jpg')
 const xshareStoreUrl = 'https://apps.apple.com/app/id6840067168'
 </script>
@@ -26,6 +28,19 @@ const xshareStoreUrl = 'https://apps.apple.com/app/id6840067168'
       <div class="skill-controls">
         <a class="skill-zip" :href="storeUrl" target="_blank" rel="noopener">Install from the Chrome Web Store →</a>
         <a class="skill-zip" href="/en/terms">Pricing &amp; Terms →</a>
+      </div>
+    </div>
+  </article>
+  <article class="project-tile">
+    <a class="skill-thumb" :href="streamlyricStoreUrl" target="_blank" rel="noopener">
+      <img :src="streamlyricImg" alt="StreamLyric: synced lyrics for YouTube Music" width="800" height="450" loading="lazy" decoding="async" />
+    </a>
+    <h2 class="skill-title"><a :href="streamlyricStoreUrl" target="_blank" rel="noopener">StreamLyric</a></h2>
+    <p class="skill-pitch">Chrome extension that adds synced lyrics to YouTube Music. Fonts, colors, and layout are all adjustable — tune it once and push it to OBS with one click, for streams and recordings.</p>
+    <div class="skill-foot">
+      <span class="skill-chip">Chrome Extension</span>
+      <div class="skill-controls">
+        <a class="skill-zip" :href="streamlyricStoreUrl" target="_blank" rel="noopener">Install from the Chrome Web Store →</a>
       </div>
     </div>
   </article>
