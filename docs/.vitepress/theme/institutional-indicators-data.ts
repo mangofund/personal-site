@@ -1,7 +1,7 @@
 // 机构指标：35 个指标（S 级 21、A 级 14；核实于 2026-12-01，按机构指标空间 2026-12-02 精简结果同步；2026-12-03 新增聪明钱 4 项，与空间一致）
 // 数据来源：~/workspace/research_notes/institutional-indicators-buy-sell-20261201-0954/report.md
 // 逐项照搬报告；报告未给当前读数的项 reading 为 null，不编数。
-// 读数随每日 08:30 机构指标简报更新，最新刷新 2026-12-06，非实时。
+// 读数随每日 08:30 机构指标简报更新，最新刷新 2026-12-07，非实时。
 // 本文件只作静态数据，不联网。
 
 export type IndicatorGroupCode =
@@ -63,32 +63,32 @@ export const SNAPSHOT_READINGS: SnapshotReading[] = [
   { label: '10 年实际利率', value: '2.95%', note: '12月3日' },
   { label: '净流动性', value: '5.77 万亿美元', note: '12月2日' },
   { label: '美银调查现金', value: '3.6%', note: '11月，逆向卖出信号' },
-  { label: '前瞻市盈率', value: '17.4 倍', note: '12月4日，FactSet' },
-  { label: '前瞻 EPS', value: '约 420 美元', note: '11月20日，FactSet' },
+  { label: '前瞻市盈率', value: '17.5 倍', note: '12月4日，FactSet' },
+  { label: '前瞻 EPS', value: '约 423 美元', note: '12月4日，FactSet' },
   { label: 'CAPE', value: '约 39.4', note: '11月' },
   { label: 'NFCI', value: '−0.407', note: '截至11月27日当周' },
   { label: '初请 4 周均值', value: '19.4 万', note: '截至11月28日当周' },
   { label: '美元指数', value: '约 104.94', note: '12月4日' }
 ]
 
-// 今日简报（2026-12-06 快照值，与机构指标空间一致）
-export const BRIEFING_DATE = '2026-12-06'
+// 今日简报（2026-12-07 快照值，与机构指标空间一致）
+export const BRIEFING_DATE = '2026-12-07'
 export const BRIEFING_SIGNALS: string[] = [
   'VIX 21.67（12月4日收盘，+17.39%），升至 20–25 偏高区间。',
   '高收益利差 3.48%（12月3日），持平，未见信用走阔。',
   '恐贪指数 40（恐惧），AAII 看涨 42.7% 仍超看跌 34.7%，情绪转冷。',
   '净流动性 5.77 万亿美元（12月2日），背景偏顺；美元指数 104.94。',
-  '前瞻市盈率 17.4 倍（12月4日，FactSet），低于 10 年均值；CAPE 约 39.4。'
+  '前瞻市盈率 17.5 倍（12月4日，FactSet），低于 10 年均值；CAPE 约 39.4。'
 ]
 export const BRIEFING_TRIGGER =
   '标普已跌破 200 日线（12月4日收 7,297.07，200 日均线约 7,365）；若 VIX 从下方穿过 25 且 HY 利差走阔，状态转风险规避。'
-export const BRIEFING_COPY = `机构指标简报 · 2026年12月6日
+export const BRIEFING_COPY = `机构指标简报 · 2026年12月7日
 状态：中性
 - VIX 21.67（12月4日收盘，+17.39%），升至 20–25 偏高区间。
 - 高收益利差 3.48%（12月3日），持平，未见信用走阔。
 - 恐贪指数 40（恐惧），AAII 看涨 42.7% 仍超看跌 34.7%，情绪转冷。
 - 净流动性 5.77 万亿美元（12月2日），背景偏顺；美元指数 104.94。
-- 前瞻市盈率 17.4 倍（12月4日，FactSet），低于 10 年均值；CAPE 约 39.4。
+- 前瞻市盈率 17.5 倍（12月4日，FactSet），低于 10 年均值；CAPE 约 39.4。
 标普已跌破 200 日线（12月4日收 7,297.07，200 日均线约 7,365）；若 VIX 从下方穿过 25 且 HY 利差走阔，状态转风险规避。`
 
 // 六张图表（柱条当前值随每日 08:30 简报更新，与快照读数同一批数）
@@ -121,7 +121,7 @@ export const CREDIT_SPREAD_BANDS: { label: string; min: number; max: number; col
 ]
 export const VALUATION_BARS: ChartBar[] = [
   { label: 'CAPE 约 39.4', value: 39.4, display: '均值 17.4', pos: 84, fill: '#b3372c' },
-  { label: '远期 PE 17.4×', value: 17.4, display: '5年均值 20.0', pos: 49, fill: '#0d7a4d' },
+  { label: '远期 PE 17.5×', value: 17.5, display: '5年均值 20.0', pos: 50, fill: '#0d7a4d' },
   { label: 'ERP ≈0.7pp', value: 0.7, display: '历史 3–4pp', pos: 18, fill: '#b3372c' }
 ]
 export const BREADTH_SENTIMENT_BARS: ChartBar[] = [
@@ -665,14 +665,14 @@ export const INSTITUTIONAL_INDICATOR_ENTRIES_VALUATION: InstitutionalIndicatorEn
     name: '标普 500 前瞻 12 个月市盈率 + 前瞻 EPS',
     signal: '价格 ÷ 未来 12 个月共识 EPS，市场为明年盈利付的价格。',
     trigger: '与自身历史比，不看绝对值：5 年均值约 20.0 倍，10 年均值约 18.7–19.1 倍。高于 22 倍为拉伸（2025 年峰值）；低于 17–18 倍为低于 10 年均值、相对便宜。前瞻 EPS 上升而市盈率下降为去估值（风险溢价上升），本身不是买入机会。',
-    reading: '前瞻市盈率 17.4 倍（12月4日）；前瞻 EPS 约 420 美元',
+    reading: '前瞻市盈率 17.5 倍（12月4日）；前瞻 EPS 约 423 美元',
     readingDate: '2026年12月4日',
     source: 'FactSet Earnings Insight（免费每周 PDF：headline 市盈率、前瞻 EPS、增速）；标普道琼斯指数（免费摘要）；完整共识数据付费',
     sourceUrl: null,
     sourceNote: 'FactSet 每周 Earnings Insight 摘要',
     updateFreq: '每周（FactSet 周五）',
     noFreeSource: false,
-    detail: '2026 年 2 月 21.5 倍；2026 年 12 月 4 日 17.4 倍为 3 年多最低。10 年均值约 18.9 倍（区间 18.7–19.1 倍）。'
+    detail: '2026 年 2 月 21.5 倍；2026 年 12 月 4 日 17.5 倍为 3 年多最低。10 年均值约 18.9 倍（区间 18.7–19.1 倍）。'
   },
   {
     code: 'E2',
