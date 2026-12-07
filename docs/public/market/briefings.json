@@ -1,9 +1,24 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-06T07:59:52.153617Z",
+  "generatedAt": "2026-12-06T23:59:52.496021Z",
   "source": "mei-ri-tui-song",
   "count": 200,
   "items": [
+    {
+      "key": "wechat||2026-12-07",
+      "id": 230,
+      "category": "wechat",
+      "slot": "",
+      "pushDate": "2026-12-07",
+      "title": "公众号数据 12月7日",
+      "summary": "需扫码登录、后台数据未出",
+      "body": "公众号数据 12月7日\n\n今天是 12月7日。微信公众号后台登录已过期，打开 mp.weixin.qq.com 停在扫码页，需扫码登录。本期未读到任何后台数据：后台最新完整日、昨日及近 7 天的阅读、分享、推荐、点赞、留言、粉丝净增、当前累计关注，以及最近 5 篇群发文数据均未出数。未编造任何数字。\n\n请在下方卡片扫码登录 PRO的茶里芒果，登录完成后数据会自动拉取。",
+      "metrics": null,
+      "status": "blocked",
+      "statusNote": "需扫码登录",
+      "fetchedAt": "2026-12-06T23:56:06.590Z",
+      "isPinned": false
+    },
     {
       "key": "gold|close|2026-12-06",
       "id": 229,
@@ -6399,21 +6414,6 @@
       "status": "partial",
       "statusNote": "国内金价未查到收盘价",
       "fetchedAt": "2026-11-10T11:04:34.016Z",
-      "isPinned": false
-    },
-    {
-      "key": "wechat||2026-11-07",
-      "id": 7,
-      "category": "wechat",
-      "slot": "",
-      "pushDate": "2026-11-07",
-      "title": "公众号数据 11月7日",
-      "summary": "",
-      "body": "公众号数据 11月7日\n\n今天是 11月7日。微信公众号后台（mp.weixin.qq.com）需扫码登录，未能进入后台，未读取任何数据：昨日、近 7 天及最近群发文的数据均尚未出数。登录后可再读取。今日无数字可报。",
-      "metrics": null,
-      "status": "blocked",
-      "statusNote": "微信公众号后台需扫码登录，未能进入后台，未读取任何数据",
-      "fetchedAt": "2026-11-10T11:04:33.995Z",
       "isPinned": false
     }
   ]
