@@ -11,7 +11,7 @@ const storeUrl = 'https://chromewebstore.google.com/detail/xmade-twitter-video-d
 const streamlyricImg = withBase('/images/projects/streamlyric.jpg')
 const streamlyricStoreUrl = 'https://chromewebstore.google.com/detail/streamlyric-youtube-music/faagghkdpemmnbidgnooigolgkmbkkna'
 const xshareImg = withBase('/images/projects/xshare.jpg')
-const xshareStoreUrl = 'https://apps.apple.com/app/id6840067168'
+const xshareStoreUrl = 'https://apps.apple.com/us/app/id6840067168'
 </script>
 
 # Projects
