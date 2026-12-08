@@ -10,6 +10,7 @@ updated: 2026-12-03
 
 ## 文章列表
 
+- [Dan Koe：如何把你的兴趣变成一门能赚钱的生活方式生意](/ai/trends/dan-koe-lifestyle-business) · 2026.12.08
 - [特斯拉到底在造什么？](/ai/trends/tesla-one-system) · 2026.12.07
 - [F5拟以7亿美元收购Zenity，Agent安全值多少钱？](/ai/trends/f5-zenity-acquisition) · 2026.12.06
 - [机器人格斗不用人操控了，王兴兴：某种意义上人打不过机器人](/ai/trends/unitree-robot-fight) · 2026.12.03
