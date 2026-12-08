@@ -55,10 +55,64 @@
 /about/timeline/
   Cache-Control: public, max-age=0, must-revalidate
 
+/ai-products/pricing/antigravity
+  Cache-Control: public, max-age=0, must-revalidate
+
+/ai-products/pricing/antigravity/
+  Cache-Control: public, max-age=0, must-revalidate
+
+/ai-products/pricing/claude
+  Cache-Control: public, max-age=0, must-revalidate
+
+/ai-products/pricing/claude/
+  Cache-Control: public, max-age=0, must-revalidate
+
+/ai-products/pricing/codex
+  Cache-Control: public, max-age=0, must-revalidate
+
+/ai-products/pricing/codex/
+  Cache-Control: public, max-age=0, must-revalidate
+
+/ai-products/pricing/glm
+  Cache-Control: public, max-age=0, must-revalidate
+
+/ai-products/pricing/glm/
+  Cache-Control: public, max-age=0, must-revalidate
+
+/ai-products/pricing/grok-bot
+  Cache-Control: public, max-age=0, must-revalidate
+
+/ai-products/pricing/grok-bot/
+  Cache-Control: public, max-age=0, must-revalidate
+
+/ai-products/pricing/grok
+  Cache-Control: public, max-age=0, must-revalidate
+
+/ai-products/pricing/grok/
+  Cache-Control: public, max-age=0, must-revalidate
+
+/ai-products/pricing/qoder
+  Cache-Control: public, max-age=0, must-revalidate
+
+/ai-products/pricing/qoder/
+  Cache-Control: public, max-age=0, must-revalidate
+
 /ai-products/reset-signals/antigravity
   Cache-Control: public, max-age=0, must-revalidate
 
 /ai-products/reset-signals/antigravity/
+  Cache-Control: public, max-age=0, must-revalidate
+
+/ai-products/reset-signals/claude-code
+  Cache-Control: public, max-age=0, must-revalidate
+
+/ai-products/reset-signals/claude-code/
+  Cache-Control: public, max-age=0, must-revalidate
+
+/ai-products/reset-signals/codex
+  Cache-Control: public, max-age=0, must-revalidate
+
+/ai-products/reset-signals/codex/
   Cache-Control: public, max-age=0, must-revalidate
 
 /ai-products/reset-signals/glm
@@ -319,6 +373,12 @@
 /ai/trends/anthropic-residency-500k/
   Cache-Control: public, max-age=0, must-revalidate
 
+/ai/trends/bitcoin-quantum-crash
+  Cache-Control: public, max-age=0, must-revalidate
+
+/ai/trends/bitcoin-quantum-crash/
+  Cache-Control: public, max-age=0, must-revalidate
+
 /ai/trends/chatgpt-4th-anniversary
   Cache-Control: public, max-age=0, must-revalidate
 
@@ -335,6 +395,12 @@
   Cache-Control: public, max-age=0, must-revalidate
 
 /ai/trends/claude-ban-reasons/
+  Cache-Control: public, max-age=0, must-revalidate
+
+/ai/trends/claude-code-verification
+  Cache-Control: public, max-age=0, must-revalidate
+
+/ai/trends/claude-code-verification/
   Cache-Control: public, max-age=0, must-revalidate
 
 /ai/trends/claude-drug-development
@@ -371,6 +437,12 @@
   Cache-Control: public, max-age=0, must-revalidate
 
 /ai/trends/cloudflare-search-for-agents/
+  Cache-Control: public, max-age=0, must-revalidate
+
+/ai/trends/congress-hearings-musk
+  Cache-Control: public, max-age=0, must-revalidate
+
+/ai/trends/congress-hearings-musk/
   Cache-Control: public, max-age=0, must-revalidate
 
 /ai/trends/cybertruck-sales-halved-price-hike
@@ -463,6 +535,12 @@
 /ai/trends/midterm-markets/
   Cache-Control: public, max-age=0, must-revalidate
 
+/ai/trends/minimax-m4
+  Cache-Control: public, max-age=0, must-revalidate
+
+/ai/trends/minimax-m4/
+  Cache-Control: public, max-age=0, must-revalidate
+
 /ai/trends/multi-agent-100-vs-1
   Cache-Control: public, max-age=0, must-revalidate
 
@@ -511,6 +589,12 @@
 /ai/trends/october-cpi-rate-hike-covered-calls/
   Cache-Control: public, max-age=0, must-revalidate
 
+/ai/trends/praneeta-uniquehuman-retention
+  Cache-Control: public, max-age=0, must-revalidate
+
+/ai/trends/praneeta-uniquehuman-retention/
+  Cache-Control: public, max-age=0, must-revalidate
+
 /ai/trends/rea-software-replicability
   Cache-Control: public, max-age=0, must-revalidate
 
@@ -521,6 +605,12 @@
   Cache-Control: public, max-age=0, must-revalidate
 
 /ai/trends/reddit-ai-search-traffic/
+  Cache-Control: public, max-age=0, must-revalidate
+
+/ai/trends/riemann-hypothesis-humans
+  Cache-Control: public, max-age=0, must-revalidate
+
+/ai/trends/riemann-hypothesis-humans/
   Cache-Control: public, max-age=0, must-revalidate
 
 /ai/trends/riemann-second-proof
@@ -563,12 +653,6 @@
   Cache-Control: public, max-age=0, must-revalidate
 
 /ai/trends/tesla-fsd-v15-rollout/
-  Cache-Control: public, max-age=0, must-revalidate
-
-/ai/trends/tesla-one-system
-  Cache-Control: public, max-age=0, must-revalidate
-
-/ai/trends/tesla-one-system/
   Cache-Control: public, max-age=0, must-revalidate
 
 /ai/trends/trump-huang-return
@@ -673,10 +757,64 @@
 /en/about/
   Cache-Control: public, max-age=0, must-revalidate
 
+/en/ai-products/pricing/antigravity
+  Cache-Control: public, max-age=0, must-revalidate
+
+/en/ai-products/pricing/antigravity/
+  Cache-Control: public, max-age=0, must-revalidate
+
+/en/ai-products/pricing/claude
+  Cache-Control: public, max-age=0, must-revalidate
+
+/en/ai-products/pricing/claude/
+  Cache-Control: public, max-age=0, must-revalidate
+
+/en/ai-products/pricing/codex
+  Cache-Control: public, max-age=0, must-revalidate
+
+/en/ai-products/pricing/codex/
+  Cache-Control: public, max-age=0, must-revalidate
+
+/en/ai-products/pricing/glm
+  Cache-Control: public, max-age=0, must-revalidate
+
+/en/ai-products/pricing/glm/
+  Cache-Control: public, max-age=0, must-revalidate
+
+/en/ai-products/pricing/grok-bot
+  Cache-Control: public, max-age=0, must-revalidate
+
+/en/ai-products/pricing/grok-bot/
+  Cache-Control: public, max-age=0, must-revalidate
+
+/en/ai-products/pricing/grok
+  Cache-Control: public, max-age=0, must-revalidate
+
+/en/ai-products/pricing/grok/
+  Cache-Control: public, max-age=0, must-revalidate
+
+/en/ai-products/pricing/qoder
+  Cache-Control: public, max-age=0, must-revalidate
+
+/en/ai-products/pricing/qoder/
+  Cache-Control: public, max-age=0, must-revalidate
+
 /en/ai-products/reset-signals/antigravity
   Cache-Control: public, max-age=0, must-revalidate
 
 /en/ai-products/reset-signals/antigravity/
+  Cache-Control: public, max-age=0, must-revalidate
+
+/en/ai-products/reset-signals/claude-code
+  Cache-Control: public, max-age=0, must-revalidate
+
+/en/ai-products/reset-signals/claude-code/
+  Cache-Control: public, max-age=0, must-revalidate
+
+/en/ai-products/reset-signals/codex
+  Cache-Control: public, max-age=0, must-revalidate
+
+/en/ai-products/reset-signals/codex/
   Cache-Control: public, max-age=0, must-revalidate
 
 /en/ai-products/reset-signals/glm
@@ -695,6 +833,12 @@
   Cache-Control: public, max-age=0, must-revalidate
 
 /en/ai-products/reset-signals/qoder/
+  Cache-Control: public, max-age=0, must-revalidate
+
+/en/ai/agents/super-agent-design
+  Cache-Control: public, max-age=0, must-revalidate
+
+/en/ai/agents/super-agent-design/
   Cache-Control: public, max-age=0, must-revalidate
 
 /en/ai/coding
@@ -739,6 +883,12 @@
 /en/ai/products/
   Cache-Control: public, max-age=0, must-revalidate
 
+/en/ai/trends/claude-prevent-ban-guide
+  Cache-Control: public, max-age=0, must-revalidate
+
+/en/ai/trends/claude-prevent-ban-guide/
+  Cache-Control: public, max-age=0, must-revalidate
+
 /en/ai/trends/claude-search-surge
   Cache-Control: public, max-age=0, must-revalidate
 
@@ -775,10 +925,22 @@
 /en/ai/workflows/ai-rap-video-generator-guide/
   Cache-Control: public, max-age=0, must-revalidate
 
+/en/ai/workflows/de-ai-writing-guide
+  Cache-Control: public, max-age=0, must-revalidate
+
+/en/ai/workflows/de-ai-writing-guide/
+  Cache-Control: public, max-age=0, must-revalidate
+
 /en/ai/workflows
   Cache-Control: public, max-age=0, must-revalidate
 
 /en/ai/workflows/
+  Cache-Control: public, max-age=0, must-revalidate
+
+/en/ai/workflows/mcp-security-checklist
+  Cache-Control: public, max-age=0, must-revalidate
+
+/en/ai/workflows/mcp-security-checklist/
   Cache-Control: public, max-age=0, must-revalidate
 
 /en/ai/workflows/website-launch-checklist
@@ -1240,6 +1402,12 @@
 /investment/
   Cache-Control: public, max-age=0, must-revalidate
 
+/investment/jd-waimai-500yi
+  Cache-Control: public, max-age=0, must-revalidate
+
+/investment/jd-waimai-500yi/
+  Cache-Control: public, max-age=0, must-revalidate
+
 /investment/lab-monkey-260k
   Cache-Control: public, max-age=0, must-revalidate
 
@@ -1268,6 +1436,12 @@
   Cache-Control: public, max-age=0, must-revalidate
 
 /investment/openai-125t-valuation/
+  Cache-Control: public, max-age=0, must-revalidate
+
+/investment/saas-ai-budget-shift
+  Cache-Control: public, max-age=0, must-revalidate
+
+/investment/saas-ai-budget-shift/
   Cache-Control: public, max-age=0, must-revalidate
 
 /investment/shenzhou-24
@@ -1646,6 +1820,12 @@
   Cache-Control: public, max-age=0, must-revalidate
 
 /thinking/society/
+  Cache-Control: public, max-age=0, must-revalidate
+
+/thinking/society/liang-jiecai
+  Cache-Control: public, max-age=0, must-revalidate
+
+/thinking/society/liang-jiecai/
   Cache-Control: public, max-age=0, must-revalidate
 
 /thinking/technology/ai-most-important-ability
