@@ -1,9 +1,24 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-07T15:00:10.923505Z",
+  "generatedAt": "2026-12-08T00:00:11.608294Z",
   "source": "mei-ri-tui-song",
   "count": 200,
   "items": [
+    {
+      "key": "wechat||2026-12-08",
+      "id": 240,
+      "category": "wechat",
+      "slot": "",
+      "pushDate": "2026-12-08",
+      "title": "公众号数据 12月8日",
+      "summary": "需扫码登录，今日数据未出",
+      "body": "公众号数据 12月8日\n\n今天是 2026年12月8日。微信公众号后台登录已失效，打开 mp.weixin.qq.com 停在扫码登录页，未能读取后台数据。\n\n本期日报暂无数据：昨日阅读、近 7 天数据、最近群发文数据均未出数。请在下方卡片扫码登录 PRO的茶里芒果，登录完成后数据将自动拉取。",
+      "metrics": null,
+      "status": "blocked",
+      "statusNote": "需扫码登录",
+      "fetchedAt": "2026-12-07T23:55:52.074Z",
+      "isPinned": false
+    },
     {
       "key": "alerts|TSLA|2026-12-07",
       "id": 239,
@@ -6458,21 +6473,6 @@
       "status": "ok",
       "statusNote": null,
       "fetchedAt": "2026-11-11T15:39:54.971Z",
-      "isPinned": false
-    },
-    {
-      "key": "alerts|MU|2026-11-11",
-      "id": 42,
-      "category": "alerts",
-      "slot": "MU",
-      "pushDate": "2026-11-11",
-      "title": "异动提醒 · 美光（MU）",
-      "summary": "MU +10.98%",
-      "body": "美光（MU）盘中涨 10.98%，现价 $804.71，前收 $725.11。\n\nCoreWeave 三季报超预期，营收 36.6 亿美元、同比涨 168%，还上调了全年指引。AI 链全线反弹，存储是弹性最大的那条腿。",
-      "metrics": null,
-      "status": "ok",
-      "statusNote": null,
-      "fetchedAt": "2026-11-11T15:39:54.913Z",
       "isPinned": false
     }
   ]
