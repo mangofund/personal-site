@@ -1,9 +1,24 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-08T07:59:54.425580Z",
+  "generatedAt": "2026-12-08T20:59:47.602179Z",
   "source": "mei-ri-tui-song",
   "count": 200,
   "items": [
+    {
+      "key": "alerts|SPCX|2026-12-09",
+      "id": 248,
+      "category": "alerts",
+      "slot": "SPCX",
+      "pushDate": "2026-12-09",
+      "title": "异动提醒 · SpaceX（SPCX）",
+      "summary": "SPCX +5.79%",
+      "body": "SpaceX（SPCX）截至美东 15:35 现报 135.63 美元，上一收盘 128.20 美元，涨 5.79%，触发 ±5% 异动线。\n\n昨天收跌 2.89%，今天反弹。ARK 周一抄底买入约 782 万美元，摩根士丹利重申增持评级，目标价 300 美元。今晚是最后 180 天 IPO 锁定期到期日，市场认为大部分抛压已经提前消化。\n\n其余 7 只都没触发：NVDA -0.90%，AVGO +0.34%，MU -1.04%，NBIS -0.79%，TSLA -0.94%，BRKB +0.18%，COST -0.97%。",
+      "metrics": null,
+      "status": "ok",
+      "statusNote": null,
+      "fetchedAt": "2026-12-08T20:39:36.542Z",
+      "isPinned": false
+    },
     {
       "key": "gold|close|2026-12-08",
       "id": 247,
@@ -6494,77 +6509,6 @@
       "status": "ok",
       "statusNote": null,
       "fetchedAt": "2026-11-13T13:12:16.392Z",
-      "isPinned": false
-    },
-    {
-      "key": "gold|morning|2026-11-13",
-      "id": 55,
-      "category": "gold",
-      "slot": "morning",
-      "pushDate": "2026-11-13",
-      "title": "📈 大盘金价参考 · 2026-11-13",
-      "summary": "国内金价 832.88 元/克、国际 3,885.62 美元/盎司",
-      "body": "📈 大盘金价参考 · 2026-11-13\n- 国内金价：832.88 元/克（-2.36%）\n- 黄金9999：853.80 元/克（-2.20%）\n- 国际黄金：3,885.62 美元/盎司（-2.89%）\n- 美债利率：短期 3个月 4.32%（+2bp）、2年期 4.86%（+13bp）；中期 5年期 4.95%（+14bp）、10年期 5.10%（+12bp）；长期 30年期 5.43%（+8bp）；2s10s 利差 24bp\n- 防御性股票：BRKB 589.83 美元（+0.27%）、COST 1,092.21 美元（+0.42%）\n- 加密货币：BTC 71,314 美元（24小时 -3.4%）、ETH 2,014.88 美元（24小时 -1.8%）\n基准价仅供参考，不等于悦黄金、粤鹏金条的产品买卖价。",
-      "metrics": {
-        "domestic": {
-          "price": 832.88,
-          "chgPct": -2.36
-        },
-        "au9999": {
-          "price": 853.8,
-          "chgPct": -2.2
-        },
-        "intl": {
-          "price": 3885.62,
-          "chgPct": -2.89
-        },
-        "yields": {
-          "m3": {
-            "pct": 4.32,
-            "bp": 2
-          },
-          "y2": {
-            "pct": 4.86,
-            "bp": 13
-          },
-          "y5": {
-            "pct": 4.95,
-            "bp": 14
-          },
-          "y10": {
-            "pct": 5.1,
-            "bp": 12
-          },
-          "y30": {
-            "pct": 5.43,
-            "bp": 8
-          },
-          "spread2s10sBp": 24
-        },
-        "stocks": {
-          "brkb": {
-            "price": 589.83,
-            "chgPct": 0.27
-          },
-          "cost": {
-            "price": 1092.21,
-            "chgPct": 0.42
-          }
-        },
-        "crypto": {
-          "btc": {
-            "price": 71314,
-            "chg24Pct": -3.4
-          },
-          "eth": {
-            "price": 2014.88,
-            "chg24Pct": -1.8
-          }
-        }
-      },
-      "status": "ok",
-      "statusNote": null,
-      "fetchedAt": "2026-11-13T13:12:16.363Z",
       "isPinned": false
     }
   ]
