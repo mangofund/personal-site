@@ -52,40 +52,40 @@ onUnmounted(() => { if (hcStop) hcStop() })
 <!-- LATEST-START:以下由 scripts/gen-seo.mjs 构建时自动生成,勿手工改 -->
     <div class="home-head">
       <h1>最新文章</h1>
-      <nav class="home-topics" aria-label="文章栏目"><a class="home-topic" href="/archive?category=AI">AI<span>90</span></a><a class="home-topic" href="/indicators/institutional-indicators">指标<span>2</span></a><a class="home-topic" href="/investment/">投资<span>33</span></a><a class="home-topic" href="/thinking/">思考<span>8</span></a><a class="home-topic is-all" href="/archive">全部 133 篇 →</a></nav>
+      <nav class="home-topics" aria-label="文章栏目"><a class="home-topic" href="/archive?category=AI">AI<span>92</span></a><a class="home-topic" href="/indicators/institutional-indicators">指标<span>2</span></a><a class="home-topic" href="/investment/">投资<span>34</span></a><a class="home-topic" href="/thinking/">思考<span>8</span></a><a class="home-topic is-all" href="/archive">全部 136 篇 →</a></nav>
     </div>
     <div class="article-list latest-grid">
     <div class="home-carousel" data-carousel>
       <div class="hc-stage">
-        <a class="hc-slide is-active" href="/thinking/society/liang-jiecai"><img class="hc-img" src="/images/liang-jiecai/cover-photo.jpg" alt="梁杰才死了，亚裔为何屡受攻击？12岁黑人小孩该如何承担责任？" loading="eager" fetchpriority="high" decoding="async" /></a>
-        <a class="hc-slide" href="/ai/trends/f5-zenity-acquisition"><img class="hc-img" src="/images/2026-12-06-f5-zenity-acquisition-cover-photo.jpg" alt="F5拟以7亿美元收购Zenity，Agent安全值多少钱？" loading="lazy" decoding="async" /></a>
-        <a class="hc-slide" href="/ai/trends/minimax-m4"><img class="hc-img" src="/images/minimax-m4/cover.jpg" alt="MiniMax M4登顶开源榜首，前端追上Opus 5.5" loading="lazy" decoding="async" /></a>
+        <a class="hc-slide is-active" href="/investment/us-stocks/tesla-spacex-merger"><img class="hc-img" src="/images/tesla-spacex-merger/cover.jpg" alt="史上最大合并谈崩了，特斯拉一天跌超10%" loading="eager" fetchpriority="high" decoding="async" /></a>
+        <a class="hc-slide" href="/ai/trends/dan-koe-lifestyle-business"><img class="hc-img" src="/images/2026-12-08-dan-koe-lifestyle-business-cover-shitu.jpg" alt="Dan Koe：如何把你的兴趣变成一门能赚钱的生活方式生意" loading="lazy" decoding="async" /></a>
+        <a class="hc-slide" href="/ai/trends/tesla-one-system"><img class="hc-img" src="/images/2026-12-07-tesla-one-system-cover.jpg" alt="特斯拉到底在造什么？" loading="lazy" decoding="async" /></a>
         <button class="hc-arrow hc-prev" type="button" aria-label="上一篇">‹</button>
         <button class="hc-arrow hc-next" type="button" aria-label="下一篇">›</button>
         <div class="hc-dots"><button class="hc-dot is-active" type="button" aria-label="第 1 篇"></button><button class="hc-dot" type="button" aria-label="第 2 篇"></button><button class="hc-dot" type="button" aria-label="第 3 篇"></button></div>
       </div>
       <div class="hc-panels">
-        <a class="hc-panel is-active" href="/thinking/society/liang-jiecai">
-          <span class="article-card-meta"><span class="article-card-cat">思考</span><time datetime="2026-12-06">2026.12.06</time></span>
-          <strong>梁杰才死了，亚裔为何屡受攻击？12岁黑人小孩该如何承担责任？</strong><small>12月4日，42岁的梁杰才死在布鲁克林地铁袭击9天后。一个人的生命，不应该因为施暴者只有12岁就被打折。</small>
+        <a class="hc-panel is-active" href="/investment/us-stocks/tesla-spacex-merger">
+          <span class="article-card-meta"><span class="article-card-cat">投资</span><time datetime="2026-12-08">2026.12.08</time></span>
+          <strong>史上最大合并谈崩了，特斯拉一天跌超10%</strong><small>12月7日，特斯拉与 SpaceX 终止合并谈判，特斯拉一天跌 10.36%，市值蒸发约 1680 亿美元。谈崩的核心是估值：没了 SpaceX 这张牌，特斯拉必须独立证明，自己值不值得 400 倍以上的市盈率。</small>
         </a>
-        <a class="hc-panel" href="/ai/trends/f5-zenity-acquisition">
-          <span class="article-card-meta"><span class="article-card-cat">AI</span><time datetime="2026-12-06">2026.12.06</time></span>
-          <strong>F5拟以7亿美元收购Zenity，Agent安全值多少钱？</strong><small>2026年12月3日，F5宣布拟以约7亿美元收购Agent安全公司Zenity，算上留任股权整体价值可能超过9亿美元，而Zenity在2027财年预计只贡献约2000万美元收入。</small>
+        <a class="hc-panel" href="/ai/trends/dan-koe-lifestyle-business">
+          <span class="article-card-meta"><span class="article-card-cat">AI</span><time datetime="2026-12-08">2026.12.08</time></span>
+          <strong>Dan Koe：如何把你的兴趣变成一门能赚钱的生活方式生意</strong><small>Dan Koe：不靠垂直细分，靠一张内容地图把兴趣变成生意——从微产品、微服务到拿到第一个客户的完整打法。</small>
         </a>
-        <a class="hc-panel" href="/ai/trends/minimax-m4">
-          <span class="article-card-meta"><span class="article-card-cat">AI</span><time datetime="2026-12-05">2026.12.05</time></span>
-          <strong>MiniMax M4登顶开源榜首，前端追上Opus 5.5</strong><small>MiniMax 12月3日发布 M4：2.74万亿参数、每 Token 只激活 660亿，30 项评测拿下 27 项开源第一。看点不在参数，在把有限算力用足：MSA2、MFlashKV、异构芯片与 MOPD 是一套系统工程。</small>
+        <a class="hc-panel" href="/ai/trends/tesla-one-system">
+          <span class="article-card-meta"><span class="article-card-cat">AI</span><time datetime="2026-12-07">2026.12.07</time></span>
+          <strong>特斯拉到底在造什么？</strong><small>特斯拉的 FSD、Robotaxi、Cybercab 和 Optimus 看起来是四个互不相干的产品，@realtheogg 的解释是：它们是同一套感知—决策—行动系统的四种应用，汽车先行只是因为路是收集真实世界数据最快的地方。</small>
         </a>
       </div>
     </div>
-      <a class="article-card" href="/ai/trends/praneeta-uniquehuman-retention">
-        <img class="article-card-thumb" src="/images/2026-12-04-praneeta-uniquehuman-retention-cover-photo.jpg" alt="我是如何打造一款留存比 TikTok 还高的消费级健康产品的" loading="lazy" decoding="async" />
-        <div class="article-card-body"><span class="article-card-meta"><span class="article-card-cat">AI</span><time datetime="2026-12-04">2026.12.04</time></span><strong>我是如何打造一款留存比 TikTok 还高的消费级健康产品的</strong></div>
+      <a class="article-card" href="/thinking/society/liang-jiecai">
+        <img class="article-card-thumb" src="/images/liang-jiecai/cover-photo.jpg" alt="梁杰才死了，亚裔为何屡受攻击？12岁黑人小孩该如何承担责任？" loading="lazy" decoding="async" />
+        <div class="article-card-body"><span class="article-card-meta"><span class="article-card-cat">思考</span><time datetime="2026-12-06">2026.12.06</time></span><strong>梁杰才死了，亚裔为何屡受攻击？12岁黑人小孩该如何承担责任？</strong></div>
       </a>
-      <a class="article-card" href="/ai/trends/congress-hearings-musk">
-        <img class="article-card-thumb" src="/images/2026-12-04-congress-hearings-musk-cover-photo.jpg" alt="历史上哪些名人都去过美国国会喝茶？下一个会是马斯克吗？" loading="lazy" decoding="async" />
-        <div class="article-card-body"><span class="article-card-meta"><span class="article-card-cat">AI</span><time datetime="2026-12-04">2026.12.04</time></span><strong>历史上哪些名人都去过美国国会喝茶？下一个会是马斯克吗？</strong></div>
+      <a class="article-card" href="/ai/trends/f5-zenity-acquisition">
+        <img class="article-card-thumb" src="/images/2026-12-06-f5-zenity-acquisition-cover-photo.jpg" alt="F5拟以7亿美元收购Zenity，Agent安全值多少钱？" loading="lazy" decoding="async" />
+        <div class="article-card-body"><span class="article-card-meta"><span class="article-card-cat">AI</span><time datetime="2026-12-06">2026.12.06</time></span><strong>F5拟以7亿美元收购Zenity，Agent安全值多少钱？</strong></div>
       </a>
       <a class="article-card" href="/ai/trends/claude-search-surge">
         <img class="article-card-thumb" src="/images/claude-search-surge/fig01_gt_compare.png" alt="Claude 搜索热度是 OpenAI 的 13 倍？开发者为什么都在用 Claude" loading="lazy" decoding="async" />
@@ -97,12 +97,12 @@ onUnmounted(() => { if (hcStop) hcStop() })
       </a>
     </div>
     <ul class="latest-rows">
+      <li><a href="/ai/trends/minimax-m4"><span class="latest-row-head"><span class="latest-row-title">MiniMax M4登顶开源榜首，前端追上Opus 5.5</span><span class="latest-row-date">· <time datetime="2026-12-05">2026.12.05</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/minimax-m4/cover.jpg" alt="MiniMax M4登顶开源榜首，前端追上Opus 5.5" loading="lazy" decoding="async" /><span class="latest-row-desc">MiniMax 12月3日发布 M4：2.74万亿参数、每 Token 只激活 660亿，30 项评测拿下 27 项开源第一。看点不在参数，在把有限算力用足：MSA2、MFlashKV、异构芯片与 MOPD 是一套系统工程。</span></span></a></li>
+      <li><a href="/ai/trends/praneeta-uniquehuman-retention"><span class="latest-row-head"><span class="latest-row-title">我是如何打造一款留存比 TikTok 还高的消费级健康产品的</span><span class="latest-row-date">· <time datetime="2026-12-04">2026.12.04</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/2026-12-04-praneeta-uniquehuman-retention-cover-photo.jpg" alt="我是如何打造一款留存比 TikTok 还高的消费级健康产品的" loading="lazy" decoding="async" /><span class="latest-row-desc">前 Apple Watch 产品经理打造的慢性病 AI 健康 Agent UniqueHuman，30 日留存 36% 超过 TikTok 的 32%，88% 用户接入 Apple Health，获客成本约 2 美元。</span></span></a></li>
+      <li><a href="/ai/trends/congress-hearings-musk"><span class="latest-row-head"><span class="latest-row-title">历史上哪些名人都去过美国国会喝茶？下一个会是马斯克吗？</span><span class="latest-row-date">· <time datetime="2026-12-04">2026.12.04</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/2026-12-04-congress-hearings-musk-cover-photo.jpg" alt="历史上哪些名人都去过美国国会喝茶？下一个会是马斯克吗？" loading="lazy" decoding="async" /><span class="latest-row-desc">2026年12月3日黄仁勋在参议院银行委员会坐了三个多小时，第二天马斯克就在X上放话，真轮到他会让场面变得特别精彩，而从1998年盖茨到今天，听证席上换了一批又一批科技巨头，下一个很可能轮到马斯克。</span></span></a></li>
       <li><a href="/ai/trends/bitcoin-quantum-crash"><span class="latest-row-head"><span class="latest-row-title">NSA说没有直接威胁，比特币一天却跌了14%</span><span class="latest-row-date">· <time datetime="2026-12-04">2026.12.04</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/2026-12-04-bitcoin-quantum-crash-cover-photo.jpg" alt="NSA说没有直接威胁，比特币一天却跌了14%" loading="lazy" decoding="async" /><span class="latest-row-desc">比特币一天盘中最大跌幅约14%，密码却没有被破解。投资者卖出，是在为一个还没到来的风险提前定价。NSA的声明、Anthropic的格密码论文、沉睡17年的巨鲸转账，三条消息拼在一起；按 NIST 和 NCSC 的时间表，2030年到2031年就是迁移的最后期限。</span></span></a></li>
       <li><a href="/ai/trends/riemann-hypothesis-humans"><span class="latest-row-head"><span class="latest-row-title">6页论文：面向人类的黎曼猜想</span><span class="latest-row-date">· <time datetime="2026-12-04">2026.12.04</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/2026-12-04-riemann-hypothesis-humans-cover-photo.jpg" alt="6页论文：面向人类的黎曼猜想" loading="lazy" decoding="async" /><span class="latest-row-desc">Holtz 用 6 页纸，把 1,700 万行 Lean 证明里最关键的一步写成了人类能读的数学：从 j⁴ 采样推出黎曼猜想。但最后的算术估计仍未证明，黎曼猜想不算 6 页解决。</span></span></a></li>
       <li><a href="/investment/saas-ai-budget-shift"><span class="latest-row-head"><span class="latest-row-title">SaaS 提价 8% 到 12%，企业把预算转向了 AI</span><span class="latest-row-date">· <time datetime="2026-12-03">2026.12.03</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/2026-12-03-saas-ai-budget-shift-cover-photo.jpg" alt="SaaS 提价 8% 到 12%，企业把预算转向了 AI" loading="lazy" decoding="async" /><span class="latest-row-desc">SaaS 厂商续签提价 8% 到 12%，企业实际支付的软件账单中位数却下降 0.4%。与此同时，Anthropic 每家付费企业月支出增长 667%。涨价的钱没有整齐地流进 AI，裁员省下的钱也没有证据表明转成了算力——企业只是在换一种方式为软件付费。</span></span></a></li>
-      <li><a href="/ai/trends/unitree-robot-fight"><span class="latest-row-head"><span class="latest-row-title">机器人格斗不用人操控了，王兴兴：某种意义上人打不过机器人</span><span class="latest-row-date">· <time datetime="2026-12-03">2026.12.03</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/2026-12-03-unitree-robot-fight-cover-photo.jpg" alt="机器人格斗不用人操控了，王兴兴：某种意义上人打不过机器人" loading="lazy" decoding="async" /><span class="latest-row-desc">宇树 G1 已能端到端自主格斗，王兴兴说某种意义上人已经打不过机器人了。但从擂台到客厅，机器人还要过六道关：看懂世界、掌握物体、身体协调、陌生环境泛化、可靠性与成本。</span></span></a></li>
-      <li><a href="/investment/jd-waimai-500yi"><span class="latest-row-head"><span class="latest-row-title">京东烧掉500亿后还是打不赢美团阿里</span><span class="latest-row-date">· <time datetime="2026-12-02">2026.12.02</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/jd-waimai-500yi/cover.jpg" alt="京东烧掉500亿后还是打不赢美团阿里" loading="lazy" decoding="async" /><span class="latest-row-desc">京东烧掉约500亿，只换来630万单日均订单、约4.95%的份额。补贴能买来2500万单的峰值，却买不到留存。外卖真正的护城河不是骑手数量，而是订单密度。</span></span></a></li>
-      <li><a href="/ai/trends/claude-code-verification"><span class="latest-row-head"><span class="latest-row-title">Claude Code 靠验证，让上百 Agent 并行干活</span><span class="latest-row-date">· <time datetime="2026-12-02">2026.12.02</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/claude-code-verification/cover.jpg" alt="Claude Code 靠验证，让上百 Agent 并行干活" loading="lazy" decoding="async" /><span class="latest-row-desc">Claude Code 团队约 90% 的代码由 Claude 写和审。验证循环让几十上百个 Agent 并行干活：端到端、属性、差异三类测试最值得投，失败的测试要人看，评审一轮轮递进。</span></span></a></li>
     </ul>
     <!-- LATEST-END -->
   </section>

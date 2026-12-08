@@ -451,6 +451,12 @@
 /ai/trends/cybertruck-sales-halved-price-hike/
   Cache-Control: public, max-age=0, must-revalidate
 
+/ai/trends/dan-koe-lifestyle-business
+  Cache-Control: public, max-age=0, must-revalidate
+
+/ai/trends/dan-koe-lifestyle-business/
+  Cache-Control: public, max-age=0, must-revalidate
+
 /ai/trends/deepseek-search-half-cent
   Cache-Control: public, max-age=0, must-revalidate
 
@@ -653,6 +659,12 @@
   Cache-Control: public, max-age=0, must-revalidate
 
 /ai/trends/tesla-fsd-v15-rollout/
+  Cache-Control: public, max-age=0, must-revalidate
+
+/ai/trends/tesla-one-system
+  Cache-Control: public, max-age=0, must-revalidate
+
+/ai/trends/tesla-one-system/
   Cache-Control: public, max-age=0, must-revalidate
 
 /ai/trends/trump-huang-return
@@ -1532,6 +1544,12 @@
   Cache-Control: public, max-age=0, must-revalidate
 
 /investment/us-stocks/pinduoduo-q3-2026-earnings/
+  Cache-Control: public, max-age=0, must-revalidate
+
+/investment/us-stocks/tesla-spacex-merger
+  Cache-Control: public, max-age=0, must-revalidate
+
+/investment/us-stocks/tesla-spacex-merger/
   Cache-Control: public, max-age=0, must-revalidate
 
 /investment/xiaomi-2026-q3

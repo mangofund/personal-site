@@ -10,6 +10,7 @@ updated: 2026-11-23
 
 ## 文章列表
 
+- [史上最大合并谈崩了，特斯拉一天跌超10%](/investment/us-stocks/tesla-spacex-merger) · 2026.12.08
 - [股神们一年都白干，段永平却赚了12%](/investment/us-stocks/masters-holdings-returns) · 2026.11.23
 - [拼多多盘中大涨近13%：营收没增长，华尔街为什么反而买单？](/investment/us-stocks/pinduoduo-q3-2026-earnings) · 2026.11.20
 - [宁德时代一天三封催款邮件？车企的钱到底卡在哪？](/investment/us-stocks/catl-li-auto-payment-terms) · 2026.11.20
