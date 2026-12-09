@@ -13,7 +13,7 @@ This page explains what information **Pro's MangoFund (`promangofund.com`, the "
 
 You do not need to register or sign in to read articles, copy skills, or download files from the Site.
 
-Chinese version: [隐私政策](/privacy). For the Xmade / XShare Chrome extension privacy policy, see [Xmade Privacy Policy](/xmade-privacy).
+Chinese version: [隐私政策](/privacy). For the XShare Chrome extension privacy policy, see [XShare Privacy Policy](/xshare-privacy).
 
 ## Information We Collect
 

@@ -9,8 +9,8 @@ aside: false
 <script setup>
 import { withBase } from 'vitepress'
 import { onMounted, onUnmounted } from 'vue'
-const xmadeImg = withBase('/images/projects/xmade.jpg')
-const storeUrl = 'https://chromewebstore.google.com/detail/xmade-twitter-video-downl/bgopfpaklpnjmjbngflljdnjnblhnbjm'
+const xshareExtImg = withBase('/images/projects/xshare-chrome.jpg')
+const storeUrl = 'https://chromewebstore.google.com/detail/bgopfpaklpnjmjbngflljdnjnblhnbjm'
 const streamlyricImg = withBase('/images/projects/streamlyric.jpg')
 const streamlyricStoreUrl = 'https://chromewebstore.google.com/detail/streamlyric-youtube-music/faagghkdpemmnbidgnooigolgkmbkkna'
 const bingImg = withBase('/images/bing-wallpaper/cover.jpg')
@@ -123,10 +123,10 @@ onUnmounted(() => { if (hcStop) hcStop() })
     <div class="project-list">
       <article class="project-tile">
         <a class="skill-thumb" :href="storeUrl" target="_blank" rel="noopener">
-          <img :src="xmadeImg" alt="XMade：一键下载 X 上的推文、视频和长文" width="800" height="450" loading="lazy" decoding="async" />
+          <img :src="xshareExtImg" alt="XShare：一键把 X 推文变成分享海报卡片" width="800" height="450" loading="lazy" decoding="async" />
         </a>
-        <h3><a :href="storeUrl" target="_blank" rel="noopener">XMade</a></h3>
-        <p class="skill-pitch">Chrome 扩展：一键下载 X 上的推文、视频和长文，整理好直接推送到微信公众号草稿。我自己每天在用的工具。</p>
+        <h3><a :href="storeUrl" target="_blank" rel="noopener">XShare</a></h3>
+        <p class="skill-pitch">Chrome 扩展：一键把 X 推文变成分享海报卡片，长文、原图、高清视频都能存，整理好直接推送到微信公众号草稿。我自己每天在用的工具。</p>
         <div class="skill-foot">
           <span class="skill-chip">Chrome 扩展</span>
           <div class="skill-controls">

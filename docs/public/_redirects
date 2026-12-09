@@ -12,3 +12,5 @@
 /wx/* /:splat?utm_source=wechat&utm_medium=short 302
 /x /?utm_source=x&utm_medium=short 302
 /x/* /:splat?utm_source=x&utm_medium=short 302
+# Xmade 隐私页 2026-12-09 改名 XShare，旧地址 301 到新地址。
+/xmade-privacy /xshare-privacy 301

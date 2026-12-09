@@ -1,6 +1,6 @@
 ---
 title: Terms of Service & Acceptable Use Policy
-description: Terms of Service, Acceptable Use Policy, free Agent Skills license, and XShare / XMade billing and refund terms for promangofund.com.
+description: Terms of Service, Acceptable Use Policy, free Agent Skills license, and XShare billing and refund terms for promangofund.com.
 updated: 2026-12-01
 comments: false
 ---
@@ -9,7 +9,7 @@ comments: false
 
 Last updated: December 1, 2026
 
-Welcome to **Pro's MangoFund (`promangofund.com`, the "Site")**. By accessing the Site, copying or downloading any file from the Skills catalog (`/skills/` or `/en/skills/`), or purchasing and using software distributed by us (including the **XShare / XMade** Chrome extension), you agree to these Terms of Service and Acceptable Use Policy.
+Welcome to **Pro's MangoFund (`promangofund.com`, the "Site")**. By accessing the Site, copying or downloading any file from the Skills catalog (`/skills/` or `/en/skills/`), or purchasing and using software distributed by us (including the **XShare** Chrome extension), you agree to these Terms of Service and Acceptable Use Policy.
 
 Chinese version: [服务条款与可接受使用政策](/terms).
 
@@ -17,7 +17,7 @@ Chinese version: [服务条款与可接受使用政策](/terms).
 
 - **Free Skills Catalog (`/skills/` & `/en/skills/`):** All Agent Skills (`SKILL.md` files and downloadable ZIP packages) listed in our Skills catalog are **100% free (`$0`)** to browse, copy, and download. There are no paywalls or hidden fees for the catalog.
 - **Editorial Content:** Articles, notes, and guides on the Site are free to read. Investing notes are personal research notes only and do not constitute financial or investment advice.
-- **Paid Software Products (XShare / XMade Pro):** The XShare / XMade Chrome extension includes a free tier and optional Pro upgrades (Monthly Pro at `$2/month`, Yearly Pro at `$14/year`, and Lifetime at `$28` one-time). All paid purchases are processed by **Creem**, acting as our Merchant of Record for payment processing, receipts, and tax compliance.
+- **Paid Software Products (XShare Pro):** The XShare Chrome extension includes a free tier and optional Pro upgrades (Monthly Pro at `$2/month`, Yearly Pro at `$14/year`, and Lifetime at `$28` one-time). All paid purchases are processed by **Creem**, acting as our Merchant of Record for payment processing, receipts, and tax compliance.
 - **No Hosted AI Image or Video Generation Platform:** `promangofund.com` does **not** host, operate, or sell any AI image generation or AI video generation platform, API, or hosted inference service.
 
 ## 2. License for Downloadable Skills
@@ -46,7 +46,7 @@ We reserve the right to revoke software licenses, refuse support, and cooperate 
 ## 5. Intellectual Property & Third-Party Platforms
 
 - Original writing, site design, and proprietary extension code belong to the Site operator. Skills adapted from open-source projects retain their upstream licenses and attribution inside each package.
-- Pro's MangoFund and XShare / XMade are independent and are not affiliated with or endorsed by X Corp. (Twitter), Anthropic, OpenAI, or Google.
+- Pro's MangoFund and XShare are independent and are not affiliated with or endorsed by X Corp. (Twitter), Anthropic, OpenAI, or Google.
 
 ## 6. Disclaimer & Limitation of Liability
 
@@ -61,4 +61,4 @@ We may update these Terms from time to time and will update the "Last updated" d
 For questions regarding these Terms, downloadable Skills, billing, or refunds, please contact us:
 
 - **Support Email:** [jeffreylsp@gmail.com](mailto:jeffreylsp@gmail.com)
-- **Related Policies:** [Privacy Policy](/en/privacy) · [Xmade Extension Privacy Policy](/xmade-privacy) · [About](/en/about/)
+- **Related Policies:** [Privacy Policy](/en/privacy) · [XShare Extension Privacy Policy](/xshare-privacy) · [About](/en/about/)

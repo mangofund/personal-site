@@ -160,11 +160,11 @@ Everything here is free to read. Support goes toward:
 
 - Hosting and the domain
 - More writing on AI, investing, and products
-- Tools such as the Chrome extension XMade
+- Tools such as the Chrome extension XShare
 
 ## About
 
-I write about AI, investing, and products, run this site and the WeChat account「PRO的茶里芒果」, and build the Chrome extension XMade.
+I write about AI, investing, and products, run this site and the WeChat account「PRO的茶里芒果」, and build the Chrome extension XShare.
 
 ---
 

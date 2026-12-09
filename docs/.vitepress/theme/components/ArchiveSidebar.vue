@@ -18,14 +18,14 @@ const skills = computed(() =>
   }))
 )
 
-// 项目目前只有 XMade,与 docs/projects/index.md、docs/en/projects/index.md 保持一致
+// 项目目前只有 XShare（Chrome 扩展）,与 docs/projects/index.md、docs/en/projects/index.md 保持一致
 const project = computed(() => ({
-  name: 'XMade',
+  name: 'XShare',
   pitch: isEnglish.value
-    ? 'A Chrome extension that downloads posts, videos, and long articles from X, then sends them to WeChat Official Account drafts.'
-    : '一键下载 X 上的推文、视频和长文，整理好直接推送到公众号草稿。',
+    ? 'Turn X posts into share cards, then send them to WeChat Official Account drafts.'
+    : '一键把 X 推文变成分享海报卡片，整理好直接推送到公众号草稿。',
   chip: isEnglish.value ? 'Chrome Extension' : 'Chrome 扩展',
-  image: withBase('/images/projects/xmade.jpg'),
+  image: withBase('/images/projects/xshare-chrome.jpg'),
   href: withBase(isEnglish.value ? '/en/projects/' : '/projects/')
 }))
 

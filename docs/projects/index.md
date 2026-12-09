@@ -1,13 +1,13 @@
 ---
 title: 项目
-description: 我在做的产品，和朋友们做的开源项目。目前包括 Chrome 扩展 XMade、StreamLyric、iOS 应用 XShare、必应每日壁纸 for Mac。
+description: 我在做的产品，和朋友们做的开源项目。目前包括 XShare（Chrome 扩展与 iOS 应用）、StreamLyric、必应每日壁纸 for Mac。
 ---
 
 <script setup>
 import { withBase } from 'vitepress'
-const xmadeImg = withBase('/images/projects/xmade.jpg')
+const xshareExtImg = withBase('/images/projects/xshare-chrome.jpg')
 const bingImg = withBase('/images/bing-wallpaper/cover.jpg')
-const storeUrl = 'https://chromewebstore.google.com/detail/xmade-twitter-video-downl/bgopfpaklpnjmjbngflljdnjnblhnbjm'
+const storeUrl = 'https://chromewebstore.google.com/detail/bgopfpaklpnjmjbngflljdnjnblhnbjm'
 const streamlyricImg = withBase('/images/projects/streamlyric.jpg')
 const streamlyricStoreUrl = 'https://chromewebstore.google.com/detail/streamlyric-youtube-music/faagghkdpemmnbidgnooigolgkmbkkna'
 const xshareImg = withBase('/images/projects/xshare.jpg')
@@ -19,10 +19,10 @@ const xshareStoreUrl = 'https://apps.apple.com/us/app/id6840067168'
 <div class="project-list">
   <article class="project-tile">
     <a class="skill-thumb" :href="storeUrl" target="_blank" rel="noopener">
-      <img :src="xmadeImg" alt="XMade：一键下载 X 上的推文、视频和长文" width="800" height="450" loading="eager" decoding="async" />
+      <img :src="xshareExtImg" alt="XShare：一键把 X 推文变成分享海报卡片" width="800" height="450" loading="eager" decoding="async" />
     </a>
-    <h2 class="skill-title"><a :href="storeUrl" target="_blank" rel="noopener">XMade / XShare</a></h2>
-    <p class="skill-pitch">本地优先 Chrome 扩展：一键保存 X 推文、原图、高清视频与长文，并可生成分享海报卡片。基础版免费，可选 Pro 升级（月度 $2/月、年度 $14/年、终身买断 $28，由 Creem 处理支付）。</p>
+    <h2 class="skill-title"><a :href="storeUrl" target="_blank" rel="noopener">XShare（Chrome 扩展）</a></h2>
+    <p class="skill-pitch">Chrome 扩展：一键把 X 推文变成精美分享海报卡片，8 套主题随便换；长文、原图、高清视频一键保存。基础版免费，可选 Pro 升级（月度 $2/月、年度 $14/年、终身买断 $28，由 Creem 处理支付）。</p>
     <div class="skill-foot">
       <span class="skill-chip">Chrome 扩展 · 免费 + Pro</span>
       <div class="skill-controls">
@@ -48,7 +48,7 @@ const xshareStoreUrl = 'https://apps.apple.com/us/app/id6840067168'
     <a class="skill-thumb" :href="xshareStoreUrl" target="_blank" rel="noopener">
       <img :src="xshareImg" alt="XShare：把 X 帖子与长文排版成高清分享长图" width="800" height="450" loading="lazy" decoding="async" />
     </a>
-    <h2 class="skill-title"><a :href="xshareStoreUrl" target="_blank" rel="noopener">XShare</a></h2>
+    <h2 class="skill-title"><a :href="xshareStoreUrl" target="_blank" rel="noopener">XShare（iOS 应用）</a></h2>
     <p class="skill-pitch">iOS 应用：把公开的 X 帖子与长文排版成高清分享长图。复制链接自动解析，3× 高清导出，多款画布主题，卡片只保存在本机，无需注册、无广告。免费，可选 Pro 订阅（月度首月 $1.99、年度首年 $14.99）。</p>
     <div class="skill-foot">
       <span class="skill-chip">iOS 应用 · 免费 + Pro</span>

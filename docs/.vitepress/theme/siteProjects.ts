@@ -11,11 +11,11 @@ export interface SiteProject {
 
 export const siteProjects: readonly SiteProject[] = [
   {
-    id: 'xmade',
-    nameZh: 'XMade',
-    nameEn: 'XMade',
-    pitchZh: '下载 X 上的推文、视频和长文',
-    pitchEn: 'Save posts, videos, and articles from X',
+    id: 'xshare',
+    nameZh: 'XShare',
+    nameEn: 'XShare',
+    pitchZh: '把 X 推文变成分享海报卡片',
+    pitchEn: 'Turn X posts into share cards',
     path: '/projects/'
   },
   {

@@ -1,6 +1,6 @@
 ---
 title: 服务条款与可接受使用政策
-description: promangofund.com 网站、免费可下载 Agent Skills 目录及 XShare / XMade 软件产品的服务条款、付费与退款规则及可接受使用政策。
+description: promangofund.com 网站、免费可下载 Agent Skills 目录及 XShare 软件产品的服务条款、付费与退款规则及可接受使用政策。
 updated: 2026-12-01
 comments: false
 ---
@@ -9,7 +9,7 @@ comments: false
 
 最后更新：2026 年 12 月 1 日
 
-欢迎访问 **PRO的茶里芒果（promangofund.com，下称「本站」）**。访问本站、复制或下载技能商店（`/skills/`）中的任何文件，或购买与使用本站发布的软件产品（包括 Chrome 扩展 **XShare / XMade**），即表示你同意受本服务条款及可接受使用政策约束。
+欢迎访问 **PRO的茶里芒果（promangofund.com，下称「本站」）**。访问本站、复制或下载技能商店（`/skills/`）中的任何文件，或购买与使用本站发布的软件产品（包括 Chrome 扩展 **XShare**），即表示你同意受本服务条款及可接受使用政策约束。
 
 如需英文版本，请查看 [Terms of Service & Acceptable Use Policy](/en/terms)。
 
@@ -17,7 +17,7 @@ comments: false
 
 - **免费技能商店（`/skills/`）**：本站技能商店收录的所有 Agent Skills（`SKILL.md` 及对应 ZIP 压缩包）均为 **100% 免费（`$0`）** 公开浏览、复制与下载，不收取任何费用。
 - **免费内容与文章**：本站文章、研究笔记与开源项目介绍免费开放阅读；投资相关文章仅代表个人记录，不构成投资建议。
-- **付费软件产品（XShare / XMade Pro）**：XShare / XMade Chrome 扩展提供免费基础功能及可选 Pro 付费升级（月度 Pro `$2/月`、年度 Pro `$14/年`、终身买断 `$28` 一次性付费）。所有付费订单均由我们的 Merchant of Record（记录商户）**Creem** 负责收款、开具收据与税务处理。
+- **付费软件产品（XShare Pro）**：XShare Chrome 扩展提供免费基础功能及可选 Pro 付费升级（月度 Pro `$2/月`、年度 Pro `$14/年`、终身买断 `$28` 一次性付费）。所有付费订单均由我们的 Merchant of Record（记录商户）**Creem** 负责收款、开具收据与税务处理。
 - **无托管式 AI 图像或视频生成服务**：本站**不运营、不托管也不售卖**任何在线 AI 图像生成或 AI 视频生成平台、API 或推理服务。
 
 ## 2. 可下载 Skills 的使用许可
@@ -46,7 +46,7 @@ comments: false
 ## 5. 知识产权与第三方服务
 
 - 本站原创文章、界面设计与自有软件代码归本站作者所有；改编自开源项目的 Skills 均在对应包内保留原作者版权与开源协议声明。
-- 本站及 XShare / XMade 与 X Corp.（Twitter）、Anthropic、OpenAI、Google 等第三方平台无隶属或背书关系。
+- 本站及 XShare 与 X Corp.（Twitter）、Anthropic、OpenAI、Google 等第三方平台无隶属或背书关系。
 
 ## 6. 免责声明与责任限制
 
@@ -61,4 +61,4 @@ comments: false
 如有任何关于本服务条款、可下载 Skills、付费订单或退款的问题，请通过以下邮箱联系我们：
 
 - **支持邮箱**：[jeffreylsp@gmail.com](mailto:jeffreylsp@gmail.com)
-- **相关页面**：[隐私政策](/privacy) · [Xmade 扩展隐私政策](/xmade-privacy) · [关于本站](/about/)
+- **相关页面**：[隐私政策](/privacy) · [XShare 扩展隐私政策](/xshare-privacy) · [关于本站](/about/)
