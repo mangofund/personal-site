@@ -4,7 +4,7 @@ title: Claude预防封号保姆级教程
 description: 从积分制、注册、支付、固定 IP、客户端分工到观察期处置与一页清单，整理 Claude 防封的社区经验（非官方）。主线：环境先于付款，稳定先于一切。2026.11.21 按 11 月 12 日生效的新版使用政策刷新。
 keywords: Claude 防封, Claude 封号, Claude预防封号, Anthropic, Clash TUN, Shadowrocket, 观察期, KYC, Pro 订阅, 社区经验
 date: 2026-10-29
-updated: 2026-11-21
+updated: 2026-12-09
 category: AI
 tags: [AI, Claude, Anthropic, 防封, 封号]
 order: 10
@@ -13,7 +13,7 @@ draft: false
 
 # Claude预防封号保姆级教程
 
-<div class="meta-line">2026.10.29 · AI · 阅读约 16 分钟</div>
+<div class="meta-line">2026.10.29 · AI · 阅读约 17 分钟</div>
 
 <div class="article-cover">
 
@@ -392,6 +392,14 @@ CLI 和 Desktop 都可以用，社区认为 Desktop 略优，会少量加分。
 我的体会是，网络决定账号能活多久，付款渠道决定被封之后你亏多少。
 
 这些做法只能降低封号的概率，没有哪一条能保证不封。如果你发现了新的情况，欢迎来 X 上找我交流，我是 @PRO_AI_99T。
+
+## 12 月新情况
+
+12 月 3 日，Anthropic 发了中期选举复盘。选举前一周，大约 0.002% 的对话被标为违反选举诚信政策，Anthropic 封了数百个账号，理由是拿 Claude 干了这四件事：给假本地新闻站写稿、编假新闻赚广告费、造假社交账号、接了钱推政治内容还不披露。Anthropic 说，多数影响有限。来源：Anthropic《Looking back on the 2026 midterms》，https://www.anthropic.com/research/2026-midterms
+
+12 月 8 日，使用政策多了一条“Do Not Develop Cryptographic Attacks”：不能用 Claude 研发破解常用密码的新方法，也不能去解这些密码体系靠的数学难题。学、教、讲已发表的东西，用现成密码、设计新密码方案，政策写明不禁。同一天，Claude 在 Opus 5.5、Fable 5.2、Mythos 5.2 上开了对应的拦截，Anthropic 说预计影响不到 0.006% 的 Opus 会话，也承认可能误拦数论、计算复杂性这类正当研究，误拦了在 Claude Code 里用 /feedback 报。来源：Anthropic 使用政策，https://www.anthropic.com/legal/aup ；Claude 更新日志，https://claude.com/changelog/cyber-safeguards-cryptanalysis
+
+这两件事跟这篇教程的关系只有一个：请求被拦一次，不等于账号违规。Anthropic 在政策里自己写了，遇到拦截本身不说明违反了使用政策。被拦了先看拦的是什么，别急着换号换环境。
 
 ## 最近更新
 
