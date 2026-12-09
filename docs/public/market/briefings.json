@@ -1,9 +1,24 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-09T16:00:12.316986Z",
+  "generatedAt": "2026-12-09T18:59:55.130783Z",
   "source": "mei-ri-tui-song",
   "count": 200,
   "items": [
+    {
+      "key": "alerts|NBIS|2026-12-10",
+      "id": 257,
+      "category": "alerts",
+      "slot": "NBIS",
+      "pushDate": "2026-12-10",
+      "title": "异动提醒 · Nebius（NBIS）",
+      "summary": "NBIS +5.61%",
+      "body": "Nebius（NBIS）今天盘中涨 5.61%，现价 97.73 美元，上一收 92.54 美元。\n\n这波主要靠两个消息。Canaccord Genuity 今天首次覆盖，给了买入评级，目标价 190 美元。昨天公司刚宣布和 Cloudflare 合作，帮企业部署 AI 应用。\n\n过去一个月这只股跌了 27%，今天这一下是超跌后的反弹，幅度不小，能不能站稳还得看。",
+      "metrics": null,
+      "status": "ok",
+      "statusNote": null,
+      "fetchedAt": "2026-12-09T18:39:36.042Z",
+      "isPinned": false
+    },
     {
       "key": "alerts|MU|2026-12-09",
       "id": 256,
@@ -6533,21 +6548,6 @@
       "status": "ok",
       "statusNote": null,
       "fetchedAt": "2026-11-14T07:08:41.721Z",
-      "isPinned": false
-    },
-    {
-      "key": "alerts|AVGO|2026-11-13",
-      "id": 51,
-      "category": "alerts",
-      "slot": "AVGO",
-      "pushDate": "2026-11-13",
-      "title": "异动提醒 · 博通（AVGO）",
-      "summary": "AVGO -6.48%",
-      "body": "博通（AVGO）现价 340.76 美元，单日跌 6.48%（前收 364.36 美元），跌破 5% 提醒线。\n\n跌因：Rothschild Redburn 把评级从买入下调到中性，目标价砍了三成到 398 美元，理由是 Anthropic、OpenAI 的 AI 融资风险。\n\n还有一层：这只股票四天里涨了约 25%，从 293.69 美元冲到 368 美元附近，今天这波算是回吐。\n\n本交易日首次触发。",
-      "metrics": null,
-      "status": "ok",
-      "statusNote": null,
-      "fetchedAt": "2026-11-13T15:41:02.278Z",
       "isPinned": false
     }
   ]
