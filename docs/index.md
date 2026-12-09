@@ -13,7 +13,8 @@ const xshareExtImg = withBase('/images/projects/xshare-chrome.jpg')
 const storeUrl = 'https://chromewebstore.google.com/detail/bgopfpaklpnjmjbngflljdnjnblhnbjm'
 const streamlyricImg = withBase('/images/projects/streamlyric.jpg')
 const streamlyricStoreUrl = 'https://chromewebstore.google.com/detail/streamlyric-youtube-music/faagghkdpemmnbidgnooigolgkmbkkna'
-const bingImg = withBase('/images/bing-wallpaper/cover.jpg')
+const xshareAppImg = withBase('/images/projects/xshare.jpg')
+const xshareAppStoreUrl = 'https://apps.apple.com/us/app/id6840067168'
 
 // 首页头条轮播:每 5 秒切换,图与下方文字同步;悬停暂停,圆点和箭头可手动切
 let hcStop = null
@@ -125,7 +126,7 @@ onUnmounted(() => { if (hcStop) hcStop() })
         <a class="skill-thumb" :href="storeUrl" target="_blank" rel="noopener">
           <img :src="xshareExtImg" alt="XShare：一键把 X 推文变成分享海报卡片" width="800" height="450" loading="lazy" decoding="async" />
         </a>
-        <h3><a :href="storeUrl" target="_blank" rel="noopener">XShare</a></h3>
+        <h3><a :href="storeUrl" target="_blank" rel="noopener">XShare（Chrome 扩展）</a></h3>
         <p class="skill-pitch">Chrome 扩展：一键把 X 推文变成分享海报卡片，长文、原图、高清视频都能存，整理好直接推送到微信公众号草稿。我自己每天在用的工具。</p>
         <div class="skill-foot">
           <span class="skill-chip">Chrome 扩展</span>
@@ -148,16 +149,15 @@ onUnmounted(() => { if (hcStop) hcStop() })
         </div>
       </article>
       <article class="project-tile">
-        <a class="skill-thumb" href="https://fairzy.github.io/bingwallpaper-for-mac/" target="_blank" rel="noopener">
-          <img :src="bingImg" alt="必应每日壁纸 for Mac：每天自动把必应每日图片设成桌面" width="800" height="450" loading="lazy" decoding="async" />
+        <a class="skill-thumb" :href="xshareAppStoreUrl" target="_blank" rel="noopener">
+          <img :src="xshareAppImg" alt="XShare：把 X 帖子与长文排版成高清分享长图" width="800" height="450" loading="lazy" decoding="async" />
         </a>
-        <h3><a href="https://fairzy.github.io/bingwallpaper-for-mac/" target="_blank" rel="noopener">必应每日壁纸 for Mac</a></h3>
-        <p class="skill-pitch">开源应用：用 REA 逆向 Windows 官方必应壁纸的行为，在 macOS 上用 Swift 原生复刻。只占菜单栏，每天自动换上必应每日图片，MIT 开源，免费。</p>
+        <h3><a :href="xshareAppStoreUrl" target="_blank" rel="noopener">XShare（iOS 应用）</a></h3>
+        <p class="skill-pitch">iOS 应用：把公开的 X 帖子与长文排版成高清分享长图。复制链接自动解析，3× 高清导出，无需注册、无广告。免费，可选 Pro 订阅。</p>
         <div class="skill-foot">
-          <span class="skill-chip">macOS 应用 · 开源</span>
+          <span class="skill-chip">iOS 应用 · 免费 + Pro</span>
           <div class="skill-controls">
-            <a class="skill-zip" href="/ai/products/bing-wallpaper-for-mac">看介绍 →</a>
-            <a class="skill-zip" href="https://github.com/fairzy/bingwallpaper-for-mac" target="_blank" rel="noopener">GitHub →</a>
+            <a class="skill-zip" :href="xshareAppStoreUrl" target="_blank" rel="noopener">去 App Store 下载 →</a>
           </div>
         </div>
       </article>
