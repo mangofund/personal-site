@@ -1,9 +1,24 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-09T07:59:53.712811Z",
+  "generatedAt": "2026-12-09T16:00:12.316986Z",
   "source": "mei-ri-tui-song",
   "count": 200,
   "items": [
+    {
+      "key": "alerts|MU|2026-12-09",
+      "id": 256,
+      "category": "alerts",
+      "slot": "MU",
+      "pushDate": "2026-12-09",
+      "title": "异动提醒 · 美光（MU）",
+      "summary": "MU +9.17%",
+      "body": "美光（MU）现价 726.17 美元，上一收 665.15 美元，单日涨 9.17%，破了 ±5% 的线。\n\n原因：CHIPS 法案绑定的两年回购限制今天到期，美光手里 351.6 亿美元的回购额度能动了，Melius 说未来一年回购规模可能到 1300 亿美元。\n\n财报 12 月 17 日出，今晚博通盘后也发财报，同夜还有美联储决议。",
+      "metrics": null,
+      "status": "ok",
+      "statusNote": null,
+      "fetchedAt": "2026-12-09T15:39:27.606Z",
+      "isPinned": false
+    },
     {
       "key": "gold|close|2026-12-09",
       "id": 255,
@@ -6533,21 +6548,6 @@
       "status": "ok",
       "statusNote": null,
       "fetchedAt": "2026-11-13T15:41:02.278Z",
-      "isPinned": false
-    },
-    {
-      "key": "alerts|NBIS|2026-11-13",
-      "id": 59,
-      "category": "alerts",
-      "slot": "NBIS",
-      "pushDate": "2026-11-13",
-      "title": "异动提醒 · Nebius（NBIS）",
-      "summary": "NBIS -7.18%",
-      "body": "NBIS 今早继续跌，$119.40，跌 7.18%。\n\n昨天 Q3 财报营收 9.81 亿美元、同比涨 571%，超了预期，但指引被下调：2026 年营收压到指引下限，资本开支提到约 270 亿美元，2027 年还要花 400–450 亿。新泽西 Vineland 数据中心因电力问题延期，微软那部分产能推到 2027 年二季度。\n\n昨天已经跌了 16.84%，两天加起来跌了约 23%。",
-      "metrics": null,
-      "status": "ok",
-      "statusNote": null,
-      "fetchedAt": "2026-11-13T14:40:01.158Z",
       "isPinned": false
     }
   ]
