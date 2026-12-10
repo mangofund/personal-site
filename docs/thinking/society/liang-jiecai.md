@@ -1,6 +1,7 @@
 ---
 title: 梁杰才死了，亚裔为何屡受攻击？12岁黑人小孩该如何承担责任？
 date: 2026-12-06
+updated: 2026-12-10
 category: 思考
 tags: [纽约, 亚裔, 少年司法]
 description: 12月4日，42岁的梁杰才死在布鲁克林地铁袭击9天后。一个人的生命，不应该因为施暴者只有12岁就被打折。
@@ -11,7 +12,7 @@ keywords: [梁杰才, 纽约地铁, 少年司法, 亚裔]
 
 # 梁杰才死了，亚裔为何屡受攻击？12岁黑人小孩该如何承担责任？
 
-<div class="meta-line">2026.12.06 · 思考 · 阅读约 8 分钟</div>
+<div class="meta-line">2026.12.06 · 思考 · 阅读约 11 分钟</div>
 
 2026年12月4日，42岁的中国厨师梁杰才（Liang Jie Cai），英文名 Jacky，在纽约一家医院去世。
 
@@ -203,13 +204,50 @@ keywords: [梁杰才, 纽约地铁, 少年司法, 亚裔]
 
 当暴力已经夺走一个人的生命，未成年人保护的边界究竟应该在哪里？
 
+## 最新进展（12 月 7 日）
+
+12 月 7 日，两个嫌犯的罪名都升级了，但结局可能天差地别：17 岁的最高可判终身监禁，12 岁的最高只关 18 个月。
+
+布鲁克林地区检察官 12 月 7 日宣布，大陪审团以两项二级谋杀罪和过失杀人罪起诉 17 岁的嫌犯，12 月 14 日提审。
+
+12 岁的那个，案发时 12 岁，12 月 3 日才满 13 岁。
+
+纽约州法律以案发时的年龄为准，他仍走家庭法院，罪名升级为二级谋杀和一级过失杀人，但最高只关 18 个月。
+
+法庭上，市法务部门提出，这个孩子此前已有两起未结案件：一起是在康尼岛木板路袭击致人内出血，另一起是殴打女同学。
+
+15 岁的女孩，警方认定她没有参与殴打，罪名降为轻罪：企图袭击、逃票和三级威胁。
+
+特朗普 12 月 7 日在肯尼迪中心荣誉奖红毯上说，这个孩子是“动物”，“应该付出大得多的代价”，“必须有报应”。
+
+他说，12 岁的孩子只关很短时间，“太荒谬了”。
+
+18 个月不是法官心软，是法律的上限：纽约州刑法规定，不满 13 岁不负刑事责任，年龄以案发时为准。
+
+不满 13 岁连“指定重罪”都不构成，家庭法院首次安置最长就是 18 个月，之后每年可延长一年，最晚到他满 18 岁（本人同意可延至 21 岁）。
+
+检方 12 月 7 日说，目前没有找到可以支撑仇恨犯罪指控的证据，同时呼吁知情者提供线索。
+
+家属没有要求按仇恨犯罪起诉，但律师认为这起案件与仇恨有关。
+
+中国外交部 12 月 7 日说，希望案件依法公正处理、严惩凶手，并已向美方提出交涉。
+
+家属的律师说，18 个月“不可接受”，呼吁议员修法，让这样的事不再发生。
+
+特朗普已同意给梁杰才在中国的家属发签证，让他们来美奔丧。
+
+截至 12 月 8 日，家属的募款已超过 800 万美元，捐款超过 11 万笔。
+
+纽约警方增加了地铁巡逻，州长增派国民警卫队到更多车站。
+
+13 岁和 15 岁的两人将于 12 月 10 日再次出庭，17 岁的提审定在 12 月 14 日。
+
 ---
 
 **关注 PRO的茶里芒果**
 
 这里写 AI、投资与产品思考，每周更新。
 
-下篇写：12 岁男孩的案子开庭之后，少年司法会怎么判？
 
 ## 参考来源
 
@@ -222,3 +260,6 @@ keywords: [梁杰才, 纽约地铁, 少年司法, 亚裔]
 7. 维基百科：[Killing of Jacky Jie Cai Liang](https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang)
 8. CGTN：[Elon Musk backs ‘Chinese lives matter’ post on X](https://medianews.tech/article.php?id=7c17490c54ee&lang=en)
 9. USA Today：[Brooklyn community marches to honor chef killed in subway attack](https://www.usatoday.com/story/news/nation/2026/12/05/brooklyn-community-marches-to-honor-chef-killed-in-subway-attack/93107498007/)
+10. CNN：[Teenage boys face murder charges in death of Brooklyn chef](https://www.cnn.com/2026/12/08/us/brooklyn-chef-subway-death-charges?cid=external-feeds_iluminar_meta)
+11. 美联社：[17-year-old indicted on murder charges in chef's NYC subway beating death](https://www.wvlt.tv/2026/12/07/17-year-old-indicted-murder-charges-chefs-nyc-subway-beating-death/)
+12. 纽约州刑法 §30.00 原文：[New York Penal Law § 30.00](https://law.justia.com/codes/new-york/2023/pen/part-1/title-c/article-30/30-00/)
