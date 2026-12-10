@@ -10,6 +10,7 @@ updated: 2026-11-23
 
 ## 文章列表
 
+- [如何精通金钱的游戏](/investment/us-stocks/how-to-master-the-game-of-money) · 2026.12.10
 - [美光351亿美元回购额度解禁，芯片法案两年禁令到期](/investment/us-stocks/micron-buyback) · 2026.12.10
 - [史上最大合并谈崩了，特斯拉一天跌超10%](/investment/us-stocks/tesla-spacex-merger) · 2026.12.08
 - [股神们一年都白干，段永平却赚了12%](/investment/us-stocks/masters-holdings-returns) · 2026.11.23

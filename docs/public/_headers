@@ -1534,6 +1534,12 @@
 /investment/us-stocks/catl-li-auto-payment-terms/
   Cache-Control: public, max-age=0, must-revalidate
 
+/investment/us-stocks/how-to-master-the-game-of-money
+  Cache-Control: public, max-age=0, must-revalidate
+
+/investment/us-stocks/how-to-master-the-game-of-money/
+  Cache-Control: public, max-age=0, must-revalidate
+
 /investment/us-stocks
   Cache-Control: public, max-age=0, must-revalidate
 

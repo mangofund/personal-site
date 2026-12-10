@@ -53,20 +53,24 @@ onUnmounted(() => { if (hcStop) hcStop() })
 <!-- LATEST-START:以下由 scripts/gen-seo.mjs 构建时自动生成,勿手工改 -->
     <div class="home-head">
       <h1>最新文章</h1>
-      <nav class="home-topics" aria-label="文章栏目"><a class="home-topic" href="/archive?category=AI">AI<span>92</span></a><a class="home-topic" href="/indicators/institutional-indicators">指标<span>2</span></a><a class="home-topic" href="/investment/">投资<span>38</span></a><a class="home-topic" href="/thinking/">思考<span>8</span></a><a class="home-topic is-all" href="/archive">全部 140 篇 →</a></nav>
+      <nav class="home-topics" aria-label="文章栏目"><a class="home-topic" href="/archive?category=AI">AI<span>92</span></a><a class="home-topic" href="/indicators/institutional-indicators">指标<span>2</span></a><a class="home-topic" href="/investment/">投资<span>39</span></a><a class="home-topic" href="/thinking/">思考<span>8</span></a><a class="home-topic is-all" href="/archive">全部 141 篇 →</a></nav>
     </div>
     <div class="article-list latest-grid">
     <div class="home-carousel" data-carousel>
       <div class="hc-stage">
-        <a class="hc-slide is-active" href="/investment/yu-e-bao-yield-decline"><img class="hc-img" src="/images/2026-12-10-yu-e-bao-cover-scrapbook.jpg" alt="1万块放余额宝一天只赚2毛钱，普通人的闲钱还能放在哪里？" loading="eager" fetchpriority="high" decoding="async" /></a>
+        <a class="hc-slide is-active" href="/investment/us-stocks/how-to-master-the-game-of-money"><img class="hc-img" src="/images/2026-12-10-antibearthesis-cover-shitu.jpg" alt="如何精通金钱的游戏" loading="eager" fetchpriority="high" decoding="async" /></a>
+        <a class="hc-slide" href="/investment/yu-e-bao-yield-decline"><img class="hc-img" src="/images/2026-12-10-yu-e-bao-cover-scrapbook.jpg" alt="1万块放余额宝一天只赚2毛钱，普通人的闲钱还能放在哪里？" loading="lazy" decoding="async" /></a>
         <a class="hc-slide" href="/investment/us-stocks/micron-buyback"><img class="hc-img" src="/images/micron-buyback/cover.jpg" alt="美光351亿美元回购额度解禁，芯片法案两年禁令到期" loading="lazy" decoding="async" /></a>
-        <a class="hc-slide" href="/investment/us-stocks/tencent-music-maus-vs-profits"><img class="hc-img" src="/images/2026-12-10-tencent-music-cover-shitu.jpg" alt="腾讯音乐两年流失6400万月活，为什么用户越来越少，利润却越来越高？" loading="lazy" decoding="async" /></a>
         <button class="hc-arrow hc-prev" type="button" aria-label="上一篇">‹</button>
         <button class="hc-arrow hc-next" type="button" aria-label="下一篇">›</button>
         <div class="hc-dots"><button class="hc-dot is-active" type="button" aria-label="第 1 篇"></button><button class="hc-dot" type="button" aria-label="第 2 篇"></button><button class="hc-dot" type="button" aria-label="第 3 篇"></button></div>
       </div>
       <div class="hc-panels">
-        <a class="hc-panel is-active" href="/investment/yu-e-bao-yield-decline">
+        <a class="hc-panel is-active" href="/investment/us-stocks/how-to-master-the-game-of-money">
+          <span class="article-card-meta"><span class="article-card-cat">投资</span><time datetime="2026-12-10">2026.12.10</time></span>
+          <strong>如何精通金钱的游戏</strong><small>@antibearthesis 发表于 X 的长文《How to master the game of money》中文翻译：富有是拥有自己的时间；从自由月数算起，讲清为什么预测市场不是工作，以及一年一天的财富日怎么做</small>
+        </a>
+        <a class="hc-panel" href="/investment/yu-e-bao-yield-decline">
           <span class="article-card-meta"><span class="article-card-cat">投资</span><time datetime="2026-12-10">2026.12.10</time></span>
           <strong>1万块放余额宝一天只赚2毛钱，普通人的闲钱还能放在哪里？</strong><small>天弘余额宝7日年化跌到0.7720%，1万元一天只赚两毛钱。货币基金收益率短期内难回2%以上，闲钱先分清用途再谈收益。</small>
         </a>
@@ -74,19 +78,15 @@ onUnmounted(() => { if (hcStop) hcStop() })
           <span class="article-card-meta"><span class="article-card-cat">投资</span><time datetime="2026-12-10">2026.12.10</time></span>
           <strong>美光351亿美元回购额度解禁，芯片法案两年禁令到期</strong><small>12月9日，美光芯片法案补贴附带的两年回购限制到期，351.6亿美元回购授权解禁，当天股价涨11.1%。补贴值不值，要看工厂按期建成、产能持续增加；美光是长期增长的AI公司，还是站在周期顶端的周期股，12月17日的财报能给出第一个答案。</small>
         </a>
-        <a class="hc-panel" href="/investment/us-stocks/tencent-music-maus-vs-profits">
-          <span class="article-card-meta"><span class="article-card-cat">投资</span><time datetime="2026-12-10">2026.12.10</time></span>
-          <strong>腾讯音乐两年流失6400万月活，为什么用户越来越少，利润却越来越高？</strong><small>腾讯音乐两年流失约6400万月活，利润却增长25%：存量用户变成更贵的会员，音乐发现的入口正在从音乐App移向短视频。</small>
-        </a>
       </div>
     </div>
+      <a class="article-card" href="/investment/us-stocks/tencent-music-maus-vs-profits">
+        <img class="article-card-thumb" src="/images/2026-12-10-tencent-music-cover-shitu.jpg" alt="腾讯音乐两年流失6400万月活，为什么用户越来越少，利润却越来越高？" loading="lazy" decoding="async" />
+        <div class="article-card-body"><span class="article-card-meta"><span class="article-card-cat">投资</span><time datetime="2026-12-10">2026.12.10</time></span><strong>腾讯音乐两年流失6400万月活，为什么用户越来越少，利润却越来越高？</strong></div>
+      </a>
       <a class="article-card" href="/investment/us-stocks/2027-top10-portfolio">
         <img class="article-card-thumb" src="/images/2026-12-10-us-stocks-2027-top10-cover-shitu.jpg" alt="2027 年只买 10 只美股，我把 84% 的仓位押在 AI 产业链上，剩下 16% 留给金融和医疗" loading="lazy" decoding="async" />
         <div class="article-card-body"><span class="article-card-meta"><span class="article-card-cat">投资</span><time datetime="2026-12-10">2026.12.10</time></span><strong>2027 年只买 10 只美股，我把 84% 的仓位押在 AI 产业链上，剩下 16% 留给金融和医疗</strong></div>
-      </a>
-      <a class="article-card" href="/investment/us-stocks/tesla-spacex-merger">
-        <img class="article-card-thumb" src="/images/tesla-spacex-merger/cover.jpg" alt="史上最大合并谈崩了，特斯拉一天跌超10%" loading="lazy" decoding="async" />
-        <div class="article-card-body"><span class="article-card-meta"><span class="article-card-cat">投资</span><time datetime="2026-12-08">2026.12.08</time></span><strong>史上最大合并谈崩了，特斯拉一天跌超10%</strong></div>
       </a>
       <a class="article-card" href="/ai/trends/claude-search-surge">
         <img class="article-card-thumb" src="/images/claude-search-surge/fig01_gt_compare.png" alt="Claude 搜索热度是 OpenAI 的 13 倍？开发者为什么都在用 Claude" loading="lazy" decoding="async" />
@@ -98,12 +98,12 @@ onUnmounted(() => { if (hcStop) hcStop() })
       </a>
     </div>
     <ul class="latest-rows">
+      <li><a href="/investment/us-stocks/tesla-spacex-merger"><span class="latest-row-head"><span class="latest-row-title">史上最大合并谈崩了，特斯拉一天跌超10%</span><span class="latest-row-date">· <time datetime="2026-12-08">2026.12.08</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/tesla-spacex-merger/cover.jpg" alt="史上最大合并谈崩了，特斯拉一天跌超10%" loading="lazy" decoding="async" /><span class="latest-row-desc">12月7日，特斯拉与 SpaceX 终止合并谈判，特斯拉一天跌 10.36%，市值蒸发约 1680 亿美元。谈崩的核心是估值：没了 SpaceX 这张牌，特斯拉必须独立证明，自己值不值得 400 倍以上的市盈率。</span></span></a></li>
       <li><a href="/ai/trends/dan-koe-lifestyle-business"><span class="latest-row-head"><span class="latest-row-title">Dan Koe：如何把你的兴趣变成一门能赚钱的生活方式生意</span><span class="latest-row-date">· <time datetime="2026-12-08">2026.12.08</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/2026-12-08-dan-koe-lifestyle-business-cover-shitu.jpg" alt="Dan Koe：如何把你的兴趣变成一门能赚钱的生活方式生意" loading="lazy" decoding="async" /><span class="latest-row-desc">Dan Koe：不靠垂直细分，靠一张内容地图把兴趣变成生意——从微产品、微服务到拿到第一个客户的完整打法。</span></span></a></li>
       <li><a href="/ai/trends/tesla-one-system"><span class="latest-row-head"><span class="latest-row-title">特斯拉到底在造什么？</span><span class="latest-row-date">· <time datetime="2026-12-07">2026.12.07</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/2026-12-07-tesla-one-system-cover.jpg" alt="特斯拉到底在造什么？" loading="lazy" decoding="async" /><span class="latest-row-desc">特斯拉的 FSD、Robotaxi、Cybercab 和 Optimus 看起来是四个互不相干的产品，@realtheogg 的解释是：它们是同一套感知—决策—行动系统的四种应用，汽车先行只是因为路是收集真实世界数据最快的地方。</span></span></a></li>
       <li><a href="/thinking/society/liang-jiecai"><span class="latest-row-head"><span class="latest-row-title">梁杰才死了，亚裔为何屡受攻击？12岁黑人小孩该如何承担责任？</span><span class="latest-row-date">· <time datetime="2026-12-06">2026.12.06</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/liang-jiecai/cover-photo.jpg" alt="梁杰才死了，亚裔为何屡受攻击？12岁黑人小孩该如何承担责任？" loading="lazy" decoding="async" /><span class="latest-row-desc">12月4日，42岁的梁杰才死在布鲁克林地铁袭击9天后。一个人的生命，不应该因为施暴者只有12岁就被打折。</span></span></a></li>
       <li><a href="/ai/trends/f5-zenity-acquisition"><span class="latest-row-head"><span class="latest-row-title">F5拟以7亿美元收购Zenity，Agent安全值多少钱？</span><span class="latest-row-date">· <time datetime="2026-12-06">2026.12.06</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/2026-12-06-f5-zenity-acquisition-cover-photo.jpg" alt="F5拟以7亿美元收购Zenity，Agent安全值多少钱？" loading="lazy" decoding="async" /><span class="latest-row-desc">2026年12月3日，F5宣布拟以约7亿美元收购Agent安全公司Zenity，算上留任股权整体价值可能超过9亿美元，而Zenity在2027财年预计只贡献约2000万美元收入。</span></span></a></li>
       <li><a href="/ai/trends/minimax-m4"><span class="latest-row-head"><span class="latest-row-title">MiniMax M4登顶开源榜首，前端追上Opus 5.5</span><span class="latest-row-date">· <time datetime="2026-12-05">2026.12.05</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/minimax-m4/cover.jpg" alt="MiniMax M4登顶开源榜首，前端追上Opus 5.5" loading="lazy" decoding="async" /><span class="latest-row-desc">MiniMax 12月3日发布 M4：2.74万亿参数、每 Token 只激活 660亿，30 项评测拿下 27 项开源第一。看点不在参数，在把有限算力用足：MSA2、MFlashKV、异构芯片与 MOPD 是一套系统工程。</span></span></a></li>
-      <li><a href="/ai/trends/praneeta-uniquehuman-retention"><span class="latest-row-head"><span class="latest-row-title">我是如何打造一款留存比 TikTok 还高的消费级健康产品的</span><span class="latest-row-date">· <time datetime="2026-12-04">2026.12.04</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/2026-12-04-praneeta-uniquehuman-retention-cover-photo.jpg" alt="我是如何打造一款留存比 TikTok 还高的消费级健康产品的" loading="lazy" decoding="async" /><span class="latest-row-desc">前 Apple Watch 产品经理打造的慢性病 AI 健康 Agent UniqueHuman，30 日留存 36% 超过 TikTok 的 32%，88% 用户接入 Apple Health，获客成本约 2 美元。</span></span></a></li>
     </ul>
     <!-- LATEST-END -->
   </section>
