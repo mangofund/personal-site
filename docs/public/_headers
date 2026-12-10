@@ -1552,6 +1552,12 @@
 /investment/us-stocks/pinduoduo-q3-2026-earnings/
   Cache-Control: public, max-age=0, must-revalidate
 
+/investment/us-stocks/tencent-music-maus-vs-profits
+  Cache-Control: public, max-age=0, must-revalidate
+
+/investment/us-stocks/tencent-music-maus-vs-profits/
+  Cache-Control: public, max-age=0, must-revalidate
+
 /investment/us-stocks/tesla-spacex-merger
   Cache-Control: public, max-age=0, must-revalidate
 

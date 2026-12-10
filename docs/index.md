@@ -53,20 +53,24 @@ onUnmounted(() => { if (hcStop) hcStop() })
 <!-- LATEST-START:以下由 scripts/gen-seo.mjs 构建时自动生成,勿手工改 -->
     <div class="home-head">
       <h1>最新文章</h1>
-      <nav class="home-topics" aria-label="文章栏目"><a class="home-topic" href="/archive?category=AI">AI<span>92</span></a><a class="home-topic" href="/indicators/institutional-indicators">指标<span>2</span></a><a class="home-topic" href="/investment/">投资<span>35</span></a><a class="home-topic" href="/thinking/">思考<span>8</span></a><a class="home-topic is-all" href="/archive">全部 137 篇 →</a></nav>
+      <nav class="home-topics" aria-label="文章栏目"><a class="home-topic" href="/archive?category=AI">AI<span>92</span></a><a class="home-topic" href="/indicators/institutional-indicators">指标<span>2</span></a><a class="home-topic" href="/investment/">投资<span>36</span></a><a class="home-topic" href="/thinking/">思考<span>8</span></a><a class="home-topic is-all" href="/archive">全部 138 篇 →</a></nav>
     </div>
     <div class="article-list latest-grid">
     <div class="home-carousel" data-carousel>
       <div class="hc-stage">
-        <a class="hc-slide is-active" href="/investment/us-stocks/2027-top10-portfolio"><img class="hc-img" src="/images/2026-12-10-us-stocks-2027-top10-cover-shitu.jpg" alt="2027 年只买 10 只美股，我把 84% 的仓位押在 AI 产业链上，剩下 16% 留给金融和医疗" loading="eager" fetchpriority="high" decoding="async" /></a>
+        <a class="hc-slide is-active" href="/investment/us-stocks/tencent-music-maus-vs-profits"><img class="hc-img" src="/images/2026-12-10-tencent-music-cover-shitu.jpg" alt="腾讯音乐两年流失6400万月活，为什么用户越来越少，利润却越来越高？" loading="eager" fetchpriority="high" decoding="async" /></a>
+        <a class="hc-slide" href="/investment/us-stocks/2027-top10-portfolio"><img class="hc-img" src="/images/2026-12-10-us-stocks-2027-top10-cover-shitu.jpg" alt="2027 年只买 10 只美股，我把 84% 的仓位押在 AI 产业链上，剩下 16% 留给金融和医疗" loading="lazy" decoding="async" /></a>
         <a class="hc-slide" href="/investment/us-stocks/tesla-spacex-merger"><img class="hc-img" src="/images/tesla-spacex-merger/cover.jpg" alt="史上最大合并谈崩了，特斯拉一天跌超10%" loading="lazy" decoding="async" /></a>
-        <a class="hc-slide" href="/ai/trends/dan-koe-lifestyle-business"><img class="hc-img" src="/images/2026-12-08-dan-koe-lifestyle-business-cover-shitu.jpg" alt="Dan Koe：如何把你的兴趣变成一门能赚钱的生活方式生意" loading="lazy" decoding="async" /></a>
         <button class="hc-arrow hc-prev" type="button" aria-label="上一篇">‹</button>
         <button class="hc-arrow hc-next" type="button" aria-label="下一篇">›</button>
         <div class="hc-dots"><button class="hc-dot is-active" type="button" aria-label="第 1 篇"></button><button class="hc-dot" type="button" aria-label="第 2 篇"></button><button class="hc-dot" type="button" aria-label="第 3 篇"></button></div>
       </div>
       <div class="hc-panels">
-        <a class="hc-panel is-active" href="/investment/us-stocks/2027-top10-portfolio">
+        <a class="hc-panel is-active" href="/investment/us-stocks/tencent-music-maus-vs-profits">
+          <span class="article-card-meta"><span class="article-card-cat">投资</span><time datetime="2026-12-10">2026.12.10</time></span>
+          <strong>腾讯音乐两年流失6400万月活，为什么用户越来越少，利润却越来越高？</strong><small>腾讯音乐两年流失约6400万月活，利润却增长25%：存量用户变成更贵的会员，音乐发现的入口正在从音乐App移向短视频。</small>
+        </a>
+        <a class="hc-panel" href="/investment/us-stocks/2027-top10-portfolio">
           <span class="article-card-meta"><span class="article-card-cat">投资</span><time datetime="2026-12-10">2026.12.10</time></span>
           <strong>2027 年只买 10 只美股，我把 84% 的仓位押在 AI 产业链上，剩下 16% 留给金融和医疗</strong><small>摩根大通 2026 年 11 月的展望说 AI 投资从建设期转向推广应用，我按这个判断把 10 只美股配成 84% 的 AI 产业链与 16% 的金融医疗，再用三层估值筛子挑能把技术变成收入和现金流的公司。</small>
         </a>
@@ -74,19 +78,15 @@ onUnmounted(() => { if (hcStop) hcStop() })
           <span class="article-card-meta"><span class="article-card-cat">投资</span><time datetime="2026-12-08">2026.12.08</time></span>
           <strong>史上最大合并谈崩了，特斯拉一天跌超10%</strong><small>12月7日，特斯拉与 SpaceX 终止合并谈判，特斯拉一天跌 10.36%，市值蒸发约 1680 亿美元。谈崩的核心是估值：没了 SpaceX 这张牌，特斯拉必须独立证明，自己值不值得 400 倍以上的市盈率。</small>
         </a>
-        <a class="hc-panel" href="/ai/trends/dan-koe-lifestyle-business">
-          <span class="article-card-meta"><span class="article-card-cat">AI</span><time datetime="2026-12-08">2026.12.08</time></span>
-          <strong>Dan Koe：如何把你的兴趣变成一门能赚钱的生活方式生意</strong><small>Dan Koe：不靠垂直细分，靠一张内容地图把兴趣变成生意——从微产品、微服务到拿到第一个客户的完整打法。</small>
-        </a>
       </div>
     </div>
+      <a class="article-card" href="/ai/trends/dan-koe-lifestyle-business">
+        <img class="article-card-thumb" src="/images/2026-12-08-dan-koe-lifestyle-business-cover-shitu.jpg" alt="Dan Koe：如何把你的兴趣变成一门能赚钱的生活方式生意" loading="lazy" decoding="async" />
+        <div class="article-card-body"><span class="article-card-meta"><span class="article-card-cat">AI</span><time datetime="2026-12-08">2026.12.08</time></span><strong>Dan Koe：如何把你的兴趣变成一门能赚钱的生活方式生意</strong></div>
+      </a>
       <a class="article-card" href="/ai/trends/tesla-one-system">
         <img class="article-card-thumb" src="/images/2026-12-07-tesla-one-system-cover.jpg" alt="特斯拉到底在造什么？" loading="lazy" decoding="async" />
         <div class="article-card-body"><span class="article-card-meta"><span class="article-card-cat">AI</span><time datetime="2026-12-07">2026.12.07</time></span><strong>特斯拉到底在造什么？</strong></div>
-      </a>
-      <a class="article-card" href="/thinking/society/liang-jiecai">
-        <img class="article-card-thumb" src="/images/liang-jiecai/cover-photo.jpg" alt="梁杰才死了，亚裔为何屡受攻击？12岁黑人小孩该如何承担责任？" loading="lazy" decoding="async" />
-        <div class="article-card-body"><span class="article-card-meta"><span class="article-card-cat">思考</span><time datetime="2026-12-06">2026.12.06</time></span><strong>梁杰才死了，亚裔为何屡受攻击？12岁黑人小孩该如何承担责任？</strong></div>
       </a>
       <a class="article-card" href="/ai/trends/claude-search-surge">
         <img class="article-card-thumb" src="/images/claude-search-surge/fig01_gt_compare.png" alt="Claude 搜索热度是 OpenAI 的 13 倍？开发者为什么都在用 Claude" loading="lazy" decoding="async" />
@@ -98,12 +98,12 @@ onUnmounted(() => { if (hcStop) hcStop() })
       </a>
     </div>
     <ul class="latest-rows">
+      <li><a href="/thinking/society/liang-jiecai"><span class="latest-row-head"><span class="latest-row-title">梁杰才死了，亚裔为何屡受攻击？12岁黑人小孩该如何承担责任？</span><span class="latest-row-date">· <time datetime="2026-12-06">2026.12.06</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/liang-jiecai/cover-photo.jpg" alt="梁杰才死了，亚裔为何屡受攻击？12岁黑人小孩该如何承担责任？" loading="lazy" decoding="async" /><span class="latest-row-desc">12月4日，42岁的梁杰才死在布鲁克林地铁袭击9天后。一个人的生命，不应该因为施暴者只有12岁就被打折。</span></span></a></li>
       <li><a href="/ai/trends/f5-zenity-acquisition"><span class="latest-row-head"><span class="latest-row-title">F5拟以7亿美元收购Zenity，Agent安全值多少钱？</span><span class="latest-row-date">· <time datetime="2026-12-06">2026.12.06</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/2026-12-06-f5-zenity-acquisition-cover-photo.jpg" alt="F5拟以7亿美元收购Zenity，Agent安全值多少钱？" loading="lazy" decoding="async" /><span class="latest-row-desc">2026年12月3日，F5宣布拟以约7亿美元收购Agent安全公司Zenity，算上留任股权整体价值可能超过9亿美元，而Zenity在2027财年预计只贡献约2000万美元收入。</span></span></a></li>
       <li><a href="/ai/trends/minimax-m4"><span class="latest-row-head"><span class="latest-row-title">MiniMax M4登顶开源榜首，前端追上Opus 5.5</span><span class="latest-row-date">· <time datetime="2026-12-05">2026.12.05</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/minimax-m4/cover.jpg" alt="MiniMax M4登顶开源榜首，前端追上Opus 5.5" loading="lazy" decoding="async" /><span class="latest-row-desc">MiniMax 12月3日发布 M4：2.74万亿参数、每 Token 只激活 660亿，30 项评测拿下 27 项开源第一。看点不在参数，在把有限算力用足：MSA2、MFlashKV、异构芯片与 MOPD 是一套系统工程。</span></span></a></li>
       <li><a href="/ai/trends/praneeta-uniquehuman-retention"><span class="latest-row-head"><span class="latest-row-title">我是如何打造一款留存比 TikTok 还高的消费级健康产品的</span><span class="latest-row-date">· <time datetime="2026-12-04">2026.12.04</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/2026-12-04-praneeta-uniquehuman-retention-cover-photo.jpg" alt="我是如何打造一款留存比 TikTok 还高的消费级健康产品的" loading="lazy" decoding="async" /><span class="latest-row-desc">前 Apple Watch 产品经理打造的慢性病 AI 健康 Agent UniqueHuman，30 日留存 36% 超过 TikTok 的 32%，88% 用户接入 Apple Health，获客成本约 2 美元。</span></span></a></li>
       <li><a href="/ai/trends/congress-hearings-musk"><span class="latest-row-head"><span class="latest-row-title">历史上哪些名人都去过美国国会喝茶？下一个会是马斯克吗？</span><span class="latest-row-date">· <time datetime="2026-12-04">2026.12.04</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/2026-12-04-congress-hearings-musk-cover-photo.jpg" alt="历史上哪些名人都去过美国国会喝茶？下一个会是马斯克吗？" loading="lazy" decoding="async" /><span class="latest-row-desc">2026年12月3日黄仁勋在参议院银行委员会坐了三个多小时，第二天马斯克就在X上放话，真轮到他会让场面变得特别精彩，而从1998年盖茨到今天，听证席上换了一批又一批科技巨头，下一个很可能轮到马斯克。</span></span></a></li>
       <li><a href="/ai/trends/bitcoin-quantum-crash"><span class="latest-row-head"><span class="latest-row-title">NSA说没有直接威胁，比特币一天却跌了14%</span><span class="latest-row-date">· <time datetime="2026-12-04">2026.12.04</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/2026-12-04-bitcoin-quantum-crash-cover-photo.jpg" alt="NSA说没有直接威胁，比特币一天却跌了14%" loading="lazy" decoding="async" /><span class="latest-row-desc">比特币一天盘中最大跌幅约14%，密码却没有被破解。投资者卖出，是在为一个还没到来的风险提前定价。NSA的声明、Anthropic的格密码论文、沉睡17年的巨鲸转账，三条消息拼在一起；按 NIST 和 NCSC 的时间表，2030年到2031年就是迁移的最后期限。</span></span></a></li>
-      <li><a href="/ai/trends/riemann-hypothesis-humans"><span class="latest-row-head"><span class="latest-row-title">6页论文：面向人类的黎曼猜想</span><span class="latest-row-date">· <time datetime="2026-12-04">2026.12.04</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/2026-12-04-riemann-hypothesis-humans-cover-photo.jpg" alt="6页论文：面向人类的黎曼猜想" loading="lazy" decoding="async" /><span class="latest-row-desc">Holtz 用 6 页纸，把 1,700 万行 Lean 证明里最关键的一步写成了人类能读的数学：从 j⁴ 采样推出黎曼猜想。但最后的算术估计仍未证明，黎曼猜想不算 6 页解决。</span></span></a></li>
     </ul>
     <!-- LATEST-END -->
   </section>
