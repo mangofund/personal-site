@@ -1576,6 +1576,12 @@
 /investment/xiaomi-2026-q3/
   Cache-Control: public, max-age=0, must-revalidate
 
+/investment/yu-e-bao-yield-decline
+  Cache-Control: public, max-age=0, must-revalidate
+
+/investment/yu-e-bao-yield-decline/
+  Cache-Control: public, max-age=0, must-revalidate
+
 /privacy
   Cache-Control: public, max-age=0, must-revalidate
 
