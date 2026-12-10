@@ -1,9 +1,39 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-10T08:00:17.750006Z",
+  "generatedAt": "2026-12-10T15:00:03.730591Z",
   "source": "mei-ri-tui-song",
   "count": 200,
   "items": [
+    {
+      "key": "alerts|AVGO|2026-12-10",
+      "id": 265,
+      "category": "alerts",
+      "slot": "AVGO",
+      "pushDate": "2026-12-10",
+      "title": "异动提醒 · 博通（AVGO）",
+      "summary": "AVGO +5.65%",
+      "body": "博通（AVGO）涨 5.65%，现价 334.26 美元，上一收 316.37 美元。截至美东时间 09:37。\n\n昨晚四季度财报超预期。非 GAAP 每股收益 3.91 美元，预期 3.81 美元。营收 354.4 亿美元，同比涨 97%。AI 芯片营收 223 亿美元，同比涨 245%。下季指引 387 亿美元，高过市场预期的 372 亿美元。股息提 11%，到 0.72 美元。盘后已经涨了 4.3%，今早开盘接着冲。",
+      "metrics": null,
+      "status": "ok",
+      "statusNote": null,
+      "fetchedAt": "2026-12-10T14:39:56.916Z",
+      "isPinned": false
+    },
+    {
+      "key": "alerts|NBIS|2026-12-10",
+      "id": 257,
+      "category": "alerts",
+      "slot": "NBIS",
+      "pushDate": "2026-12-10",
+      "title": "异动提醒 · Nebius（NBIS）",
+      "summary": "NBIS -5.27%",
+      "body": "Nebius（NBIS）跌 5.27%，现价 94.83 美元，上一收 100.11 美元。截至美东时间 09:36。\n\n昨天刚涨 8.19%，今天先是获利回吐。Seeking Alpha 的分析还指出，2027 年有约 120 亿美元资金缺口，新泽西项目延期。英伟达财报也提示了 AI 云厂商的风险，云计算股今天普遍承压。",
+      "metrics": null,
+      "status": "ok",
+      "statusNote": null,
+      "fetchedAt": "2026-12-10T14:39:56.695Z",
+      "isPinned": false
+    },
     {
       "key": "gold|close|2026-12-10",
       "id": 264,
@@ -463,21 +493,6 @@
       "status": "partial",
       "statusNote": "HYG 当周资金流未查到；11 月 CPI 官方未公布（BLS 定于北京时间今晚 21:30 发布）。纠正：上期 ICI 4 周累计“+102 亿美元”有误，按 ICI 表格复核应为 +1,018 亿美元，本期新值 +940 亿美元；GLD 持仓 1,034.43 吨实为 12-07 值，昨日误标为 12-08，今为 1,033.01 吨（12-09）。",
       "fetchedAt": "2026-12-10T00:32:22.653Z",
-      "isPinned": false
-    },
-    {
-      "key": "alerts|NBIS|2026-12-10",
-      "id": 257,
-      "category": "alerts",
-      "slot": "NBIS",
-      "pushDate": "2026-12-10",
-      "title": "异动提醒 · Nebius（NBIS）",
-      "summary": "NBIS +5.61%",
-      "body": "Nebius（NBIS）今天盘中涨 5.61%，现价 97.73 美元，上一收 92.54 美元。\n\n这波主要靠两个消息。Canaccord Genuity 今天首次覆盖，给了买入评级，目标价 190 美元。昨天公司刚宣布和 Cloudflare 合作，帮企业部署 AI 应用。\n\n过去一个月这只股跌了 27%，今天这一下是超跌后的反弹，幅度不小，能不能站稳还得看。",
-      "metrics": null,
-      "status": "ok",
-      "statusNote": null,
-      "fetchedAt": "2026-12-09T18:39:36.042Z",
       "isPinned": false
     },
     {
@@ -6520,25 +6535,6 @@
       "status": "ok",
       "statusNote": null,
       "fetchedAt": "2026-11-15T01:33:24.576Z",
-      "isPinned": false
-    },
-    {
-      "key": "site||2026-11-15",
-      "id": 66,
-      "category": "site",
-      "slot": "",
-      "pushDate": "2026-11-15",
-      "title": "网站日报 · 11月14日",
-      "summary": "昨日浏览 71",
-      "body": "网站日报 2026-11-14\n浏览量: 71\n收藏本站: 0（取消 0，净增 0）\n觉得有用: 0\n热门页面:\n1. 首页 8次\n2. 《Claude预防封号保姆级教程》 6次\n3. 《如何用一天重启你的人生》 4次\n4. 《Anthropic 开出 50 万美元年薪，招一批不懂 AI 的技术高手》 3次\n5. /skills/koubo-storyboard 3次\n分渠道:\n直接访问: 访问 59 · 有效 0 · 激活 0 · 新访客 59 · 回访 0\n搜索: 访问 9 · 有效 3 · 激活 0 · 新访客 8 · 回访 0\nchatgptcom: 访问 2 · 有效 1 · 激活 0 · 新访客 2 · 回访 0\n其他: 访问 1 · 有效 0 · 激活 0 · 新访客 1 · 回访 0\n7 日留存: 7%（2026-11-07 新访客 15 人，1 人有回访）",
-      "metrics": {
-        "pv": 71,
-        "favNet": 0,
-        "useful": 0
-      },
-      "status": "ok",
-      "statusNote": null,
-      "fetchedAt": "2026-11-15T01:33:24.550Z",
       "isPinned": false
     }
   ]
