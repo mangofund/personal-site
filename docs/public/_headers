@@ -1318,6 +1318,12 @@
 /indicators/institutional-indicators/
   Cache-Control: public, max-age=0, must-revalidate
 
+/investment/ai-debt-crisis
+  Cache-Control: public, max-age=0, must-revalidate
+
+/investment/ai-debt-crisis/
+  Cache-Control: public, max-age=0, must-revalidate
+
 /investment/ai-server-price-cost-profit
   Cache-Control: public, max-age=0, must-revalidate
 
