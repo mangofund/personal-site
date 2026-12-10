@@ -1,9 +1,24 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-10T15:00:03.730591Z",
+  "generatedAt": "2026-12-10T16:00:01.915104Z",
   "source": "mei-ri-tui-song",
   "count": 200,
   "items": [
+    {
+      "key": "alerts|NBIS|2026-12-10",
+      "id": 257,
+      "category": "alerts",
+      "slot": "NBIS",
+      "pushDate": "2026-12-10",
+      "title": "异动提醒 · Nebius（NBIS）",
+      "summary": "NBIS -6.82%",
+      "body": "Nebius（NBIS）今天跌了 6.82%，现价 93.28 美元，上一收 100.11 美元。\n\n昨天它收盘还涨了 8.19%，报 100.11 美元，Canaccord 当天首次覆盖给买入评级、目标价 190 美元，12 月 8 日还宣布了和 Cloudflare 的合作。\n\n今天直接反向跌回来，原因在板块上：英伟达在财报里点了这类 AI 云租赁商的风险，马斯克也发了警告，英国 neocloud Nscale 的消息又压了整个板块，CoreWeave、Iren 今天都在跌。\n\n另外一篇 Seeking Alpha 的分析说，Nebius 2027 年有大约 120 亿美元资金缺口，425 亿美元的资本开支计划摆在那，新泽西给微软供货的站点还延期了。",
+      "metrics": null,
+      "status": "ok",
+      "statusNote": null,
+      "fetchedAt": "2026-12-10T15:39:38.074Z",
+      "isPinned": false
+    },
     {
       "key": "alerts|AVGO|2026-12-10",
       "id": 265,
@@ -17,21 +32,6 @@
       "status": "ok",
       "statusNote": null,
       "fetchedAt": "2026-12-10T14:39:56.916Z",
-      "isPinned": false
-    },
-    {
-      "key": "alerts|NBIS|2026-12-10",
-      "id": 257,
-      "category": "alerts",
-      "slot": "NBIS",
-      "pushDate": "2026-12-10",
-      "title": "异动提醒 · Nebius（NBIS）",
-      "summary": "NBIS -5.27%",
-      "body": "Nebius（NBIS）跌 5.27%，现价 94.83 美元，上一收 100.11 美元。截至美东时间 09:36。\n\n昨天刚涨 8.19%，今天先是获利回吐。Seeking Alpha 的分析还指出，2027 年有约 120 亿美元资金缺口，新泽西项目延期。英伟达财报也提示了 AI 云厂商的风险，云计算股今天普遍承压。",
-      "metrics": null,
-      "status": "ok",
-      "statusNote": null,
-      "fetchedAt": "2026-12-10T14:39:56.695Z",
       "isPinned": false
     },
     {
