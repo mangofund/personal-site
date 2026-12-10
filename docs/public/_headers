@@ -595,6 +595,12 @@
 /ai/trends/october-cpi-rate-hike-covered-calls/
   Cache-Control: public, max-age=0, must-revalidate
 
+/ai/trends/open-weight-ai-blocked
+  Cache-Control: public, max-age=0, must-revalidate
+
+/ai/trends/open-weight-ai-blocked/
+  Cache-Control: public, max-age=0, must-revalidate
+
 /ai/trends/praneeta-uniquehuman-retention
   Cache-Control: public, max-age=0, must-revalidate
 

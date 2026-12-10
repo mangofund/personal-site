@@ -10,6 +10,7 @@ updated: 2026-12-03
 
 ## 文章列表
 
+- [如果开放权重 AI 被封锁：普通人还能拥有自己的 AI 吗？](/ai/trends/open-weight-ai-blocked) · 2026.12.10
 - [Dan Koe：如何把你的兴趣变成一门能赚钱的生活方式生意](/ai/trends/dan-koe-lifestyle-business) · 2026.12.08
 - [特斯拉到底在造什么？](/ai/trends/tesla-one-system) · 2026.12.07
 - [F5拟以7亿美元收购Zenity，Agent安全值多少钱？](/ai/trends/f5-zenity-acquisition) · 2026.12.06
