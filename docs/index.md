@@ -53,20 +53,24 @@ onUnmounted(() => { if (hcStop) hcStop() })
 <!-- LATEST-START:以下由 scripts/gen-seo.mjs 构建时自动生成,勿手工改 -->
     <div class="home-head">
       <h1>最新文章</h1>
-      <nav class="home-topics" aria-label="文章栏目"><a class="home-topic" href="/archive?category=AI">AI<span>94</span></a><a class="home-topic" href="/indicators/institutional-indicators">指标<span>2</span></a><a class="home-topic" href="/investment/">投资<span>40</span></a><a class="home-topic" href="/thinking/">思考<span>8</span></a><a class="home-topic is-all" href="/archive">全部 144 篇 →</a></nav>
+      <nav class="home-topics" aria-label="文章栏目"><a class="home-topic" href="/archive?category=AI">AI<span>94</span></a><a class="home-topic" href="/indicators/institutional-indicators">指标<span>2</span></a><a class="home-topic" href="/investment/">投资<span>41</span></a><a class="home-topic" href="/thinking/">思考<span>8</span></a><a class="home-topic is-all" href="/archive">全部 145 篇 →</a></nav>
     </div>
     <div class="article-list latest-grid">
     <div class="home-carousel" data-carousel>
       <div class="hc-stage">
-        <a class="hc-slide is-active" href="/ai/trends/qwen4-lookatmyquant"><img class="hc-img" src="/images/qwen4-lookatmyquant/cover.jpg" alt="变天？350亿参数大模型，只需要3.5GB内存？本地AI大模型门槛正在极速降低！" loading="eager" fetchpriority="high" decoding="async" /></a>
+        <a class="hc-slide is-active" href="/investment/us-stocks/nvidia-vera-rubin-lease"><img class="hc-img" src="/images/2026-12-11-nvidia-vera-rubin-lease-cover-shitu.jpg" alt="黄仁勋改变英伟达卖芯片的方式：Vera Rubin 只租不卖，AI 算力生意要变天了" loading="eager" fetchpriority="high" decoding="async" /></a>
+        <a class="hc-slide" href="/ai/trends/qwen4-lookatmyquant"><img class="hc-img" src="/images/qwen4-lookatmyquant/cover.jpg" alt="变天？350亿参数大模型，只需要3.5GB内存？本地AI大模型门槛正在极速降低！" loading="lazy" decoding="async" /></a>
         <a class="hc-slide" href="/investment/ai-debt-crisis"><img class="hc-img" src="/images/2026-12-10-ai-debt-crisis-cover-scrapbook.jpg" alt="马斯克警告：AI 行业将迎来第一场大型债务危机" loading="lazy" decoding="async" /></a>
-        <a class="hc-slide" href="/ai/trends/open-weight-ai-blocked"><img class="hc-img" src="/images/2026-12-10-open-weight-ai-cover-shitu.jpg" alt="如果开放权重 AI 被封锁：普通人还能拥有自己的 AI 吗？" loading="lazy" decoding="async" /></a>
         <button class="hc-arrow hc-prev" type="button" aria-label="上一篇">‹</button>
         <button class="hc-arrow hc-next" type="button" aria-label="下一篇">›</button>
         <div class="hc-dots"><button class="hc-dot is-active" type="button" aria-label="第 1 篇"></button><button class="hc-dot" type="button" aria-label="第 2 篇"></button><button class="hc-dot" type="button" aria-label="第 3 篇"></button></div>
       </div>
       <div class="hc-panels">
-        <a class="hc-panel is-active" href="/ai/trends/qwen4-lookatmyquant">
+        <a class="hc-panel is-active" href="/investment/us-stocks/nvidia-vera-rubin-lease">
+          <span class="article-card-meta"><span class="article-card-cat">投资</span><time datetime="2026-12-11">2026.12.11</time></span>
+          <strong>黄仁勋改变英伟达卖芯片的方式：Vera Rubin 只租不卖，AI 算力生意要变天了</strong><small>12月10日，黄仁勋向国会提交声明：从 Vera Rubin 开始，英伟达向区域云服务商只租不卖，保留设备所有权。过去卖的是芯片，现在要掌握芯片背后的使用权。</small>
+        </a>
+        <a class="hc-panel" href="/ai/trends/qwen4-lookatmyquant">
           <span class="article-card-meta"><span class="article-card-cat">AI</span><time datetime="2026-12-11">2026.12.11</time></span>
           <strong>变天？350亿参数大模型，只需要3.5GB内存？本地AI大模型门槛正在极速降低！</strong><small>Qwen4-35B-A3B 经 LookAtMyQuant 压到 3.5GB 峰值内存，但速度数是插值估算、测试是开发者自述，真正值得记住的是内存与存储的分工变了。</small>
         </a>
@@ -74,19 +78,15 @@ onUnmounted(() => { if (hcStop) hcStop() })
           <span class="article-card-meta"><span class="article-card-cat">投资</span><time datetime="2026-12-10">2026.12.10</time></span>
           <strong>马斯克警告：AI 行业将迎来第一场大型债务危机</strong><small>美联储报告显示，与 AI 算力相关的债务发行额已超6800亿美元，占今年新发投资级债券的31%。马斯克警告，融资收紧时最先倒下的是借钱扩张的 AI 基建公司。</small>
         </a>
-        <a class="hc-panel" href="/ai/trends/open-weight-ai-blocked">
-          <span class="article-card-meta"><span class="article-card-cat">AI</span><time datetime="2026-12-10">2026.12.10</time></span>
-          <strong>如果开放权重 AI 被封锁：普通人还能拥有自己的 AI 吗？</strong><small>传闻说政府和部分前沿实验室可能收紧开放权重模型。12 月 1 日 Amazon Ergo 发布，11 月 4 日 Kimi K3.1 Pro 权重公布，开放的势头是真的，窗口也可能正在收窄，保住普通人独立获得、运行和使用 AI 的选择权才是关键。</small>
-        </a>
       </div>
     </div>
+      <a class="article-card" href="/ai/trends/open-weight-ai-blocked">
+        <img class="article-card-thumb" src="/images/2026-12-10-open-weight-ai-cover-shitu.jpg" alt="如果开放权重 AI 被封锁：普通人还能拥有自己的 AI 吗？" loading="lazy" decoding="async" />
+        <div class="article-card-body"><span class="article-card-meta"><span class="article-card-cat">AI</span><time datetime="2026-12-10">2026.12.10</time></span><strong>如果开放权重 AI 被封锁：普通人还能拥有自己的 AI 吗？</strong></div>
+      </a>
       <a class="article-card" href="/investment/us-stocks/how-to-master-the-game-of-money">
         <img class="article-card-thumb" src="/images/2026-12-10-antibearthesis-cover-shitu.jpg" alt="如何精通金钱的游戏" loading="lazy" decoding="async" />
         <div class="article-card-body"><span class="article-card-meta"><span class="article-card-cat">投资</span><time datetime="2026-12-10">2026.12.10</time></span><strong>如何精通金钱的游戏</strong></div>
-      </a>
-      <a class="article-card" href="/investment/yu-e-bao-yield-decline">
-        <img class="article-card-thumb" src="/images/2026-12-10-yu-e-bao-cover-scrapbook.jpg" alt="1万块放余额宝一天只赚2毛钱，普通人的闲钱还能放在哪里？" loading="lazy" decoding="async" />
-        <div class="article-card-body"><span class="article-card-meta"><span class="article-card-cat">投资</span><time datetime="2026-12-10">2026.12.10</time></span><strong>1万块放余额宝一天只赚2毛钱，普通人的闲钱还能放在哪里？</strong></div>
       </a>
       <a class="article-card" href="/ai/trends/claude-search-surge">
         <img class="article-card-thumb" src="/images/claude-search-surge/fig01_gt_compare.png" alt="Claude 搜索热度是 OpenAI 的 13 倍？开发者为什么都在用 Claude" loading="lazy" decoding="async" />
@@ -98,12 +98,12 @@ onUnmounted(() => { if (hcStop) hcStop() })
       </a>
     </div>
     <ul class="latest-rows">
+      <li><a href="/investment/yu-e-bao-yield-decline"><span class="latest-row-head"><span class="latest-row-title">1万块放余额宝一天只赚2毛钱，普通人的闲钱还能放在哪里？</span><span class="latest-row-date">· <time datetime="2026-12-10">2026.12.10</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/2026-12-10-yu-e-bao-cover-scrapbook.jpg" alt="1万块放余额宝一天只赚2毛钱，普通人的闲钱还能放在哪里？" loading="lazy" decoding="async" /><span class="latest-row-desc">天弘余额宝7日年化跌到0.7720%，1万元一天只赚两毛钱。货币基金收益率短期内难回2%以上，闲钱先分清用途再谈收益。</span></span></a></li>
       <li><a href="/investment/us-stocks/micron-buyback"><span class="latest-row-head"><span class="latest-row-title">美光351亿美元回购额度解禁，芯片法案两年禁令到期</span><span class="latest-row-date">· <time datetime="2026-12-10">2026.12.10</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/micron-buyback/cover.jpg" alt="美光351亿美元回购额度解禁，芯片法案两年禁令到期" loading="lazy" decoding="async" /><span class="latest-row-desc">12月9日，美光芯片法案补贴附带的两年回购限制到期，351.6亿美元回购授权解禁，当天股价涨11.1%。补贴值不值，要看工厂按期建成、产能持续增加；美光是长期增长的AI公司，还是站在周期顶端的周期股，12月17日的财报能给出第一个答案。</span></span></a></li>
       <li><a href="/investment/us-stocks/tencent-music-maus-vs-profits"><span class="latest-row-head"><span class="latest-row-title">腾讯音乐两年流失6400万月活，为什么用户越来越少，利润却越来越高？</span><span class="latest-row-date">· <time datetime="2026-12-10">2026.12.10</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/2026-12-10-tencent-music-cover-shitu.jpg" alt="腾讯音乐两年流失6400万月活，为什么用户越来越少，利润却越来越高？" loading="lazy" decoding="async" /><span class="latest-row-desc">腾讯音乐两年流失约6400万月活，利润却增长25%：存量用户变成更贵的会员，音乐发现的入口正在从音乐App移向短视频。</span></span></a></li>
       <li><a href="/investment/us-stocks/2027-top10-portfolio"><span class="latest-row-head"><span class="latest-row-title">2027 年只买 10 只美股，我把 84% 的仓位押在 AI 产业链上，剩下 16% 留给金融和医疗</span><span class="latest-row-date">· <time datetime="2026-12-10">2026.12.10</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/2026-12-10-us-stocks-2027-top10-cover-shitu.jpg" alt="2027 年只买 10 只美股，我把 84% 的仓位押在 AI 产业链上，剩下 16% 留给金融和医疗" loading="lazy" decoding="async" /><span class="latest-row-desc">摩根大通 2026 年 11 月的展望说 AI 投资从建设期转向推广应用，我按这个判断把 10 只美股配成 84% 的 AI 产业链与 16% 的金融医疗，再用三层估值筛子挑能把技术变成收入和现金流的公司。</span></span></a></li>
       <li><a href="/investment/us-stocks/tesla-spacex-merger"><span class="latest-row-head"><span class="latest-row-title">史上最大合并谈崩了，特斯拉一天跌超10%</span><span class="latest-row-date">· <time datetime="2026-12-08">2026.12.08</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/tesla-spacex-merger/cover.jpg" alt="史上最大合并谈崩了，特斯拉一天跌超10%" loading="lazy" decoding="async" /><span class="latest-row-desc">12月7日，特斯拉与 SpaceX 终止合并谈判，特斯拉一天跌 10.36%，市值蒸发约 1680 亿美元。谈崩的核心是估值：没了 SpaceX 这张牌，特斯拉必须独立证明，自己值不值得 400 倍以上的市盈率。</span></span></a></li>
       <li><a href="/ai/trends/dan-koe-lifestyle-business"><span class="latest-row-head"><span class="latest-row-title">Dan Koe：如何把你的兴趣变成一门能赚钱的生活方式生意</span><span class="latest-row-date">· <time datetime="2026-12-08">2026.12.08</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/2026-12-08-dan-koe-lifestyle-business-cover-shitu.jpg" alt="Dan Koe：如何把你的兴趣变成一门能赚钱的生活方式生意" loading="lazy" decoding="async" /><span class="latest-row-desc">Dan Koe：不靠垂直细分，靠一张内容地图把兴趣变成生意——从微产品、微服务到拿到第一个客户的完整打法。</span></span></a></li>
-      <li><a href="/ai/trends/tesla-one-system"><span class="latest-row-head"><span class="latest-row-title">特斯拉到底在造什么？</span><span class="latest-row-date">· <time datetime="2026-12-07">2026.12.07</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/2026-12-07-tesla-one-system-cover.jpg" alt="特斯拉到底在造什么？" loading="lazy" decoding="async" /><span class="latest-row-desc">特斯拉的 FSD、Robotaxi、Cybercab 和 Optimus 看起来是四个互不相干的产品，@realtheogg 的解释是：它们是同一套感知—决策—行动系统的四种应用，汽车先行只是因为路是收集真实世界数据最快的地方。</span></span></a></li>
     </ul>
     <!-- LATEST-END -->
   </section>
