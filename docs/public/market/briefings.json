@@ -1,9 +1,54 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-11T07:59:28.842661Z",
+  "generatedAt": "2026-12-11T16:59:42.829812Z",
   "source": "mei-ri-tui-song",
   "count": 200,
   "items": [
+    {
+      "key": "alerts|AVGO|2026-12-12",
+      "id": 276,
+      "category": "alerts",
+      "slot": "AVGO",
+      "pushDate": "2026-12-12",
+      "title": "异动提醒 · 博通（AVGO）",
+      "summary": "AVGO +6.96%",
+      "body": "博通（AVGO）现价 345.11 美元，涨 6.96%，已过 5% 的线。\n\n财报后第二天还在涨。第四财季营收 354 亿美元，同比涨 97%，AI 半导体收入 223 亿美元。公司还把 2027 财年 AI 收入指引抬到 1250 亿美元，股息涨到每股 0.72 美元，又批了 200 亿美元回购。",
+      "metrics": null,
+      "status": "ok",
+      "statusNote": null,
+      "fetchedAt": "2026-12-11T16:38:41.431Z",
+      "isPinned": false
+    },
+    {
+      "key": "alerts|NBIS|2026-12-11",
+      "id": 267,
+      "category": "alerts",
+      "slot": "NBIS",
+      "pushDate": "2026-12-11",
+      "title": "异动提醒 · Nebius Group（NBIS）",
+      "summary": "NBIS -5.92%",
+      "body": "Nebius（NBIS）现价 84.89 美元，今天跌了 5.92%，过了 5% 这条线。\n\n昨天已经跌了 9.87%，今天接着跌。导火索还是 Nscale 暂停西弗吉尼亚数据中心施工、等项目融资，市场开始担心 neocloud 这类靠借钱建算力的公司，钱到底能不能顺利借到。NBIS 没有自己的新坏消息，是被整个板块拖着走。",
+      "metrics": null,
+      "status": "ok",
+      "statusNote": null,
+      "fetchedAt": "2026-12-11T15:38:44.570Z",
+      "isPinned": false
+    },
+    {
+      "key": "alerts|MU|2026-12-11",
+      "id": 275,
+      "category": "alerts",
+      "slot": "MU",
+      "pushDate": "2026-12-11",
+      "title": "异动提醒 · 美光（MU）",
+      "summary": "MU +5.29%",
+      "body": "美光（MU）现价 747.34 美元，今天涨了 5.29%，过了 5% 这条线。\n\n昨天跌了近 4%，今天反弹。周四晚公司说已经出货车规级 LPDDR6 样品，是业内第一家；加上 CHIPS 法案的回购限制周三到期，351.6 亿美元回购额度能用了。博通财报强、UBS 看好存储需求，也帮了忙。12 月 17 日出财报，这几天波动不会小。",
+      "metrics": null,
+      "status": "ok",
+      "statusNote": null,
+      "fetchedAt": "2026-12-11T15:38:39.373Z",
+      "isPinned": false
+    },
     {
       "key": "gold|close|2026-12-11",
       "id": 274,
@@ -335,21 +380,6 @@
       "status": "partial",
       "statusNote": "HYG 当周资金流未查到（etf.com 未更新）；其余均已查到。另：昨日简报 GLD 1,033.01 吨实为 12 月 8 日值（当时 12 月 9 日值未公布），今日已按 SPDR 日表改为 1,034.43 吨（12 月 10 日）。",
       "fetchedAt": "2026-12-11T00:35:18.081Z",
-      "isPinned": false
-    },
-    {
-      "key": "alerts|NBIS|2026-12-11",
-      "id": 267,
-      "category": "alerts",
-      "slot": "NBIS",
-      "pushDate": "2026-12-11",
-      "title": "异动提醒 · Nebius Group（NBIS）",
-      "summary": "NBIS -10.38%",
-      "body": "Nebius（NBIS）现报 89.72 美元，跌 10.38%，上一收 100.11 美元。\n昨天刚大涨过，今天跟着 AI 算力板块一起回吐，CoreWeave 也跌了 6% 左右。\n11 月 CPI 推高了 1 月加息预期，AI 基建融资的担忧压着整个板块。",
-      "metrics": null,
-      "status": "ok",
-      "statusNote": null,
-      "fetchedAt": "2026-12-10T18:41:21.838Z",
       "isPinned": false
     },
     {
@@ -6412,92 +6442,6 @@
       "status": "ok",
       "statusNote": null,
       "fetchedAt": "2026-11-17T01:35:39.312Z",
-      "isPinned": false
-    },
-    {
-      "key": "gold|close|2026-11-16",
-      "id": 74,
-      "category": "gold",
-      "slot": "close",
-      "pushDate": "2026-11-16",
-      "title": "📉 收盘金价 · 2026年11月16日",
-      "summary": "国内金价 827.65 元/克、国际 3,856.31 美元/盎司（盘中价）",
-      "body": "📉 收盘金价 · 2026年11月16日\n- 国内金价：827.65 元/克（-1.12%）\n- 黄金9999：828.50 元/克（-1.08%）\n- 国际黄金：3,856.31 美元/盎司（-0.72%，盘中价）\n- 美债利率：短期 3个月 4.32%（±0bp）、2年期 4.88%（+2bp）；中期 5年期 4.98%（+3bp）、10年期 5.15%（+5bp）；长期 30年期 5.47%（+4bp）；2s10s 利差 27bp\n- 防御性股票：BRKB 592.94 美元（+0.53%）、COST 1,106.21 美元（+1.28%）\n- 加密货币：BTC 65,158 美元（24小时 +1.3%）、ETH 1,830 美元（24小时 +3.2%）\n基准价仅供参考，不等于悦黄金、粤鹏金条的产品买卖价。",
-      "metrics": {
-        "domestic": {
-          "price": 827.65,
-          "chgPct": -1.12
-        },
-        "au9999": {
-          "price": 828.5,
-          "chgPct": -1.08
-        },
-        "intl": {
-          "price": 3856.31,
-          "chgPct": -0.72
-        },
-        "yields": {
-          "m3": {
-            "pct": 4.32,
-            "bp": 0
-          },
-          "y2": {
-            "pct": 4.88,
-            "bp": 2
-          },
-          "y5": {
-            "pct": 4.98,
-            "bp": 3
-          },
-          "y10": {
-            "pct": 5.15,
-            "bp": 5
-          },
-          "y30": {
-            "pct": 5.47,
-            "bp": 4
-          },
-          "spread2s10sBp": 27
-        },
-        "stocks": {
-          "brkb": {
-            "price": 592.94,
-            "chgPct": 0.53
-          },
-          "cost": {
-            "price": 1106.21,
-            "chgPct": 1.28
-          }
-        },
-        "crypto": {
-          "btc": {
-            "price": 65158,
-            "chg24Pct": 1.3
-          },
-          "eth": {
-            "price": 1830,
-            "chg24Pct": 3.2
-          }
-        }
-      },
-      "status": "ok",
-      "statusNote": null,
-      "fetchedAt": "2026-11-17T01:35:39.265Z",
-      "isPinned": false
-    },
-    {
-      "key": "alerts|MU|2026-11-16",
-      "id": 76,
-      "category": "alerts",
-      "slot": "MU",
-      "pushDate": "2026-11-16",
-      "title": "异动提醒 · 美光（MU）",
-      "summary": "MU -7.16%",
-      "body": "美光（MU）开盘跌 7.16%。现价 722.59 美元，前收 778.31 美元。美光自己没有新消息。半导体板块盘前一起跌，Marvell 跌 4.6%，AMD 跌 4%。博通跌 2.9%，英伟达跌 1.8%。",
-      "metrics": null,
-      "status": "ok",
-      "statusNote": null,
-      "fetchedAt": "2026-11-16T14:41:22.023Z",
       "isPinned": false
     }
   ]
