@@ -10,6 +10,7 @@ updated: 2026-12-03
 
 ## 文章列表
 
+- [变天？350亿参数大模型，只需要3.5GB内存？本地AI大模型门槛正在极速降低！](/ai/trends/qwen4-lookatmyquant) · 2026.12.11
 - [如果开放权重 AI 被封锁：普通人还能拥有自己的 AI 吗？](/ai/trends/open-weight-ai-blocked) · 2026.12.10
 - [Dan Koe：如何把你的兴趣变成一门能赚钱的生活方式生意](/ai/trends/dan-koe-lifestyle-business) · 2026.12.08
 - [特斯拉到底在造什么？](/ai/trends/tesla-one-system) · 2026.12.07

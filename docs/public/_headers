@@ -607,6 +607,12 @@
 /ai/trends/praneeta-uniquehuman-retention/
   Cache-Control: public, max-age=0, must-revalidate
 
+/ai/trends/qwen4-lookatmyquant
+  Cache-Control: public, max-age=0, must-revalidate
+
+/ai/trends/qwen4-lookatmyquant/
+  Cache-Control: public, max-age=0, must-revalidate
+
 /ai/trends/rea-software-replicability
   Cache-Control: public, max-age=0, must-revalidate
 
