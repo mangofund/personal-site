@@ -1,9 +1,94 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-11T01:59:56.022227Z",
+  "generatedAt": "2026-12-11T07:59:28.842661Z",
   "source": "mei-ri-tui-song",
   "count": 200,
   "items": [
+    {
+      "key": "gold|close|2026-12-11",
+      "id": 274,
+      "category": "gold",
+      "slot": "close",
+      "pushDate": "2026-12-11",
+      "title": "收盘金价 · 12月11日",
+      "summary": "国内金价 785.45 元/克、国际 3,681 美元/盎司（盘中价）",
+      "body": "📉 收盘金价 · 12月11日\n- 国内金价：785.45 元/克（-2.7%）\n- 黄金9999：785.40 元/克（-3.3%）\n- 国际黄金：3,681 美元/盎司（-0.0%，盘中价）\n- 美债利率：短期 3个月 4.36%（-2bp）、2年期 4.78%（0bp）；中期 5年期 4.78%（0bp）、10年期 4.93%（+1bp）；长期 30年期 5.30%（-1bp）；2s10s 利差 15bp\n- 防御性股票：BRKB 563.55 美元（-1.4%）、COST 1,066.32 美元（-1.4%）\n- 加密货币：BTC 46,700 美元（24小时 -3.7%）、ETH 1,447 美元（24小时 -2.6%）\n- 市场情绪：恐贪指数 24（极度恐惧）、VIX 26.23（+26.5%）；标普500 前瞻市盈率 17.5倍（偏低）、前瞻EPS 423美元\n基准价仅供参考，不等于悦黄金、粤鹏金条的产品买卖价。",
+      "metrics": {
+        "domestic": {
+          "price": 785.45,
+          "chgPct": -2.7
+        },
+        "au9999": {
+          "price": 785.4,
+          "chgPct": -3.3
+        },
+        "intl": {
+          "price": 3681,
+          "chgPct": -0.0
+        },
+        "yields": {
+          "m3": {
+            "pct": 4.36,
+            "bp": -2
+          },
+          "y2": {
+            "pct": 4.78,
+            "bp": 0
+          },
+          "y5": {
+            "pct": 4.78,
+            "bp": 0
+          },
+          "y10": {
+            "pct": 4.93,
+            "bp": 1
+          },
+          "y30": {
+            "pct": 5.3,
+            "bp": -1
+          },
+          "spread2s10sBp": 15
+        },
+        "stocks": {
+          "brkb": {
+            "price": 563.55,
+            "chgPct": -1.4
+          },
+          "cost": {
+            "price": 1066.32,
+            "chgPct": -1.4
+          }
+        },
+        "crypto": {
+          "btc": {
+            "price": 46700,
+            "chg24Pct": -3.7
+          },
+          "eth": {
+            "price": 1447,
+            "chg24Pct": -2.6
+          }
+        },
+        "sentiment": {
+          "fearGreed": {
+            "value": 24,
+            "label": "极度恐惧"
+          },
+          "vix": {
+            "value": 26.23,
+            "chgPct": 26.5
+          },
+          "sp500": {
+            "fwdPE": 17.5,
+            "fwdEPS": 423
+          }
+        }
+      },
+      "status": "ok",
+      "statusNote": null,
+      "fetchedAt": "2026-12-11T07:40:34.009Z",
+      "isPinned": false
+    },
     {
       "key": "alerts||2026-12-11",
       "id": 273,
@@ -6413,21 +6498,6 @@
       "status": "ok",
       "statusNote": null,
       "fetchedAt": "2026-11-16T14:41:22.023Z",
-      "isPinned": false
-    },
-    {
-      "key": "alerts|NBIS|2026-11-16",
-      "id": 75,
-      "category": "alerts",
-      "slot": "NBIS",
-      "pushDate": "2026-11-16",
-      "title": "异动提醒 · Nebius（NBIS）",
-      "summary": "NBIS -7.44%",
-      "body": "Nebius（NBIS）开盘再跌 7.44%。现价 107.26 美元，前收 115.88 美元。财报后的抛售没停，周四周五两天已经跌了 25%。三季度收入 9.81 亿美元，同比涨 571%，但全年指引下调到 30–32 亿美元。至少 7 家券商砍了目标价，DA Davidson 直接腰斩到 125 美元。",
-      "metrics": null,
-      "status": "ok",
-      "statusNote": null,
-      "fetchedAt": "2026-11-16T14:41:21.952Z",
       "isPinned": false
     }
   ]
