@@ -5,7 +5,7 @@ tags: [指标, 金价, 黄金, 美债]
 aside: false
 comments: false
 pageClass: unnoticed-page
-updated: '2026-12-11'
+updated: '2026-12-12'
 ---
 
 <IndicatorTabs />

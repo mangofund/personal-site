@@ -2007,58 +2007,58 @@ export const GOLD_SERIES: GoldSeriesPoint[] = [
     "date": "2026-12-11",
     "slot": "close",
     "domestic": {
-      "price": 785.45,
-      "chgPct": -2.7
+      "price": 794.87,
+      "chgPct": -1.5
     },
     "au9999": {
-      "price": 785.4,
-      "chgPct": -3.3
+      "price": 788.0,
+      "chgPct": -2.8
     },
     "intl": {
-      "price": 3681,
-      "chgPct": -0.0
+      "price": 3731,
+      "chgPct": 1.3
     },
     "yields": {
       "m3": {
-        "pct": 4.36,
-        "bp": -2
-      },
-      "y2": {
-        "pct": 4.78,
-        "bp": 0
-      },
-      "y5": {
-        "pct": 4.78,
-        "bp": 0
-      },
-      "y10": {
-        "pct": 4.93,
+        "pct": 4.37,
         "bp": 1
       },
-      "y30": {
-        "pct": 5.3,
-        "bp": -1
+      "y2": {
+        "pct": 4.74,
+        "bp": -4
       },
-      "spread2s10sBp": 15
+      "y5": {
+        "pct": 4.73,
+        "bp": -5
+      },
+      "y10": {
+        "pct": 4.88,
+        "bp": -5
+      },
+      "y30": {
+        "pct": 5.26,
+        "bp": -4
+      },
+      "spread2s10sBp": 14
     },
     "stocks": {
       "brkb": {
-        "price": 563.55,
-        "chgPct": -1.4
+        "price": 560.72,
+        "chgPct": -0.5
       },
       "cost": {
-        "price": 1066.32,
-        "chgPct": -1.4
+        "price": 1048.88,
+        "chgPct": -1.6
       }
     },
     "crypto": {
       "btc": {
-        "price": 46700,
-        "chg24Pct": -3.7
+        "price": 47551,
+        "chg24Pct": 1.6
       },
       "eth": {
-        "price": 1447,
-        "chg24Pct": -2.6
+        "price": 1461,
+        "chg24Pct": 1.0
       }
     },
     "sentiment": {
@@ -2067,12 +2067,12 @@ export const GOLD_SERIES: GoldSeriesPoint[] = [
         "label": "极度恐惧"
       },
       "vix": {
-        "value": 26.23,
-        "chgPct": 26.5
+        "value": 23.25,
+        "chgPct": -11.4
       },
       "sp500": {
-        "fwdPE": 17.5,
-        "fwdEPS": 423
+        "fwdPE": 16.6,
+        "fwdEPS": 425
       }
     }
   }
