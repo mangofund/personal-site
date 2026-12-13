@@ -1,9 +1,24 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-12T07:59:32.322305Z",
+  "generatedAt": "2026-12-12T23:59:52.680036Z",
   "source": "mei-ri-tui-song",
   "count": 200,
   "items": [
+    {
+      "key": "wechat||2026-12-13",
+      "id": 283,
+      "category": "wechat",
+      "slot": "",
+      "pushDate": "2026-12-13",
+      "title": "公众号数据 12月13日",
+      "summary": "需扫码登录",
+      "body": "公众号数据 12月13日\n\n今天是 2026年12月13日。打开 mp.weixin.qq.com 后停在扫码登录页，未进入「PRO的茶里芒果」后台，需扫码登录。本期数据未取到，未用旧数顶替。请在「每日推送」空间这张卡片上扫码，并在手机上确认，登录完成后会自动拉取数据。",
+      "metrics": null,
+      "status": "blocked",
+      "statusNote": "需扫码登录",
+      "fetchedAt": "2026-12-12T23:56:16.739Z",
+      "isPinned": false
+    },
     {
       "key": "gold|close|2026-12-12",
       "id": 282,
@@ -6426,25 +6441,6 @@
       "status": "ok",
       "statusNote": null,
       "fetchedAt": "2026-11-18T01:36:20.848Z",
-      "isPinned": false
-    },
-    {
-      "key": "site||2026-11-17",
-      "id": 78,
-      "category": "site",
-      "slot": "",
-      "pushDate": "2026-11-17",
-      "title": "网站日报 · 11月17日",
-      "summary": "昨日浏览 20",
-      "body": "网站日报 2026-11-16\n浏览量: 20\n收藏本站: 0（取消 0，净增 0）\n觉得有用: 0\n热门页面:\n1. 《如何让 Muse 给个人网站接入留言板和评论功能》 3次\n2. 《如何让Grokbot帮我点一杯瑞幸咖啡》 2次\n3. 《Claude预防封号保姆级教程》 2次\n4. 《Claude 搜索热度是 OpenAI 的 13 倍？开发者为什么都在用 Claude》 1次\n5. 《AI漫剧：1.5亿海外用户，多少是收入，多少只是题材？》 1次\n分渠道:\n直接访问: 访问 18 · 有效 2 · 激活 0 · 新访客 18 · 回访 0\n搜索: 访问 2 · 有效 2 · 激活 0 · 新访客 1 · 回访 0\n7 日留存: 3%（2026-11-09 新访客 37 人，1 人有回访）",
-      "metrics": {
-        "pv": 20,
-        "favNet": 0,
-        "useful": 0
-      },
-      "status": "ok",
-      "statusNote": null,
-      "fetchedAt": "2026-11-18T01:36:12.648Z",
       "isPinned": false
     }
   ]
