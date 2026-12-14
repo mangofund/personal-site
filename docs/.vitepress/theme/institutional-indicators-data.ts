@@ -1,7 +1,7 @@
 // 机构指标：35 个指标（S 级 21、A 级 14；核实于 2026-12-01，按机构指标空间 2026-12-02 精简结果同步；2026-12-03 新增聪明钱 4 项，与空间一致）
 // 数据来源：~/workspace/research_notes/institutional-indicators-buy-sell-20261201-0954/report.md
 // 逐项照搬报告；报告未给当前读数的项 reading 为 null，不编数。
-// 读数随每日 08:30 机构指标简报更新，最新刷新 2026-12-13，非实时。
+// 读数随每日 08:30 机构指标简报更新，最新刷新 2026-12-14，非实时。
 // 本文件只作静态数据，不联网。
 
 export type IndicatorGroupCode =
@@ -71,8 +71,8 @@ export const SNAPSHOT_READINGS: SnapshotReading[] = [
   { label: '美元指数', value: '约 105.49', note: '12月11日' }
 ]
 
-// 今日简报（2026-12-13 快照值，与机构指标空间一致）
-export const BRIEFING_DATE = '2026-12-13'
+// 今日简报（2026-12-14 快照值，与机构指标空间一致）
+export const BRIEFING_DATE = '2026-12-14'
 export const BRIEFING_SIGNALS: string[] = [
   'VIX 23.25（12月11日收盘，−11.36%），回落至 25 压力线下方，VIX/VIX3M 0.96 翻回升水。',
   '高收益利差 3.76%（12月10日），走阔 11bp，仍在 3–5% 正常区间。',
@@ -82,7 +82,7 @@ export const BRIEFING_SIGNALS: string[] = [
 ]
 export const BRIEFING_TRIGGER =
   '标普仍低于 200 日线约 4%（12月11日收 7,066.17，200 日均线约 7,357）；VIX 回落、期限结构翻回升水，但 HY 利差走阔、恐贪极度恐惧，状态转中性。'
-export const BRIEFING_COPY = `机构指标简报 · 2026年12月13日
+export const BRIEFING_COPY = `机构指标简报 · 2026年12月14日
 状态：中性
 - VIX 23.25（12月11日收盘，−11.36%），回落至 25 压力线下方，VIX/VIX3M 0.96 翻回升水。
 - 高收益利差 3.76%（12月10日），走阔 11bp，仍在 3–5% 正常区间。
