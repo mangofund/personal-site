@@ -1570,6 +1570,12 @@
 /investment/us-stocks/
   Cache-Control: public, max-age=0, must-revalidate
 
+/investment/us-stocks/kobeissi-top1pct-investors
+  Cache-Control: public, max-age=0, must-revalidate
+
+/investment/us-stocks/kobeissi-top1pct-investors/
+  Cache-Control: public, max-age=0, must-revalidate
+
 /investment/us-stocks/masters-holdings-returns
   Cache-Control: public, max-age=0, must-revalidate
 
