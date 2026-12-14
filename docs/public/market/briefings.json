@@ -1,9 +1,24 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-13T08:00:02.506771Z",
+  "generatedAt": "2026-12-14T00:00:22.062616Z",
   "source": "mei-ri-tui-song",
   "count": 200,
   "items": [
+    {
+      "key": "wechat||2026-12-14",
+      "id": 289,
+      "category": "wechat",
+      "slot": "",
+      "pushDate": "2026-12-14",
+      "title": "公众号数据 12月14日",
+      "summary": "需扫码登录",
+      "body": "公众号数据 12月14日\n\n今天是 2026年12月14日。打开 mp.weixin.qq.com 后停在扫码登录页，未复用到已保存的「PRO的茶里芒果」登录会话，本期后台数据无法读取。\n\n需扫码登录：请在本卡片上扫码并在手机上确认，登录完成后会自动拉取数据。本期不报任何数字，不用旧数顶替。",
+      "metrics": null,
+      "status": "blocked",
+      "statusNote": "需扫码登录",
+      "fetchedAt": "2026-12-13T23:56:11.865Z",
+      "isPinned": false
+    },
     {
       "key": "gold|close|2026-12-13",
       "id": 288,
@@ -6477,77 +6492,6 @@
       "status": "blocked",
       "statusNote": "需扫码登录",
       "fetchedAt": "2026-11-19T01:36:11.353Z",
-      "isPinned": false
-    },
-    {
-      "key": "gold|morning|2026-11-19",
-      "id": 90,
-      "category": "gold",
-      "slot": "morning",
-      "pushDate": "2026-11-19",
-      "title": "📈 大盘金价参考 · 2026年11月19日",
-      "summary": "国内金价 802.66 元/克、国际 3,752.69 美元/盎司",
-      "body": "📈 大盘金价参考 · 2026年11月19日\n- 国内金价：802.66 元/克（-2.25%）\n- 黄金9999：810.80 元/克（-2.61%）\n- 国际黄金：3,752.69 美元/盎司（+0.72%）\n- 美债利率：短期 3个月 4.34%（+1bp）、2年期 4.80%（0bp）；中期 5年期 4.89%（-1bp）、10年期 5.07%（-3bp）；长期 30年期 5.41%（-5bp）；2s10s 利差 27bp\n- 防御性股票：BRKB 574.62 美元（-2.07%）、COST 1,096.62 美元（-1.21%）\n- 加密货币：BTC 63,154 美元（24小时 -2.29%）、ETH 1,786 美元（24小时 -1.63%）\n基准价仅供参考，不等于悦黄金、粤鹏金条的产品买卖价。",
-      "metrics": {
-        "domestic": {
-          "price": 802.66,
-          "chgPct": -2.25
-        },
-        "au9999": {
-          "price": 810.8,
-          "chgPct": -2.61
-        },
-        "intl": {
-          "price": 3752.69,
-          "chgPct": 0.72
-        },
-        "yields": {
-          "m3": {
-            "pct": 4.34,
-            "bp": 1
-          },
-          "y2": {
-            "pct": 4.8,
-            "bp": 0
-          },
-          "y5": {
-            "pct": 4.89,
-            "bp": -1
-          },
-          "y10": {
-            "pct": 5.07,
-            "bp": -3
-          },
-          "y30": {
-            "pct": 5.41,
-            "bp": -5
-          },
-          "spread2s10sBp": 27
-        },
-        "stocks": {
-          "brkb": {
-            "price": 574.62,
-            "chgPct": -2.07
-          },
-          "cost": {
-            "price": 1096.62,
-            "chgPct": -1.21
-          }
-        },
-        "crypto": {
-          "btc": {
-            "price": 63154,
-            "chg24Pct": -2.29
-          },
-          "eth": {
-            "price": 1786,
-            "chg24Pct": -1.63
-          }
-        }
-      },
-      "status": "ok",
-      "statusNote": null,
-      "fetchedAt": "2026-11-19T01:36:00.788Z",
       "isPinned": false
     }
   ]
