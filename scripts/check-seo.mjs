@@ -1165,6 +1165,51 @@ for (const p of pages) {
 }
 if (imgNoAlt > 0) warnings.push(`${imgNoAlt} 张图片缺 alt 或 alt 为空（${noAltPages.size} 个页面）：${[...noAltPages].slice(0, 3).join(', ')}${noAltPages.size > 3 ? '…' : ''}`)
 
+// 8. 站内 HTML 死链检查（防止 VitePress 隐藏语言切换器等 DOM 吐出不存在的 /en/* 或 /* 404 链接）
+{
+  const allDistFiles = new Set()
+  const walkAll = (dir, prefix = '') => {
+    for (const name of readdirSync(dir)) {
+      if (name.startsWith('.')) continue
+      const full = join(dir, name)
+      const rel = `${prefix}/${name}`
+      if (statSync(full).isDirectory()) walkAll(full, rel)
+      else allDistFiles.add(rel)
+    }
+  }
+  walkAll(DIST)
+  const existsRoute = (href) => {
+    let clean = href.split('#')[0].split('?')[0]
+    if (SITE_BASE && clean.startsWith(SITE_BASE)) clean = clean.slice(SITE_BASE.length) || '/'
+    if (!clean || clean === '/') return true
+    if (allDistFiles.has(clean)) return true
+    if (allDistFiles.has(`${clean}.html`)) return true
+    const noSlash = clean.replace(/\/$/, '')
+    if (allDistFiles.has(`${noSlash}/index.html`) || allDistFiles.has(`${noSlash}.html`)) return true
+    return false
+  }
+  const brokenLinks = new Map()
+  for (const p of pages) {
+    if (isCmsAdmin(p) || p.endsWith('/404.html')) continue
+    const html = readFileSync(p, 'utf8')
+    const relPage = p.split('/dist/')[1] || p
+    for (const m of html.matchAll(/<a\b[^>]*\bhref="(\/[^"]*)"/g)) {
+      const href = m[1]
+      if (href.startsWith('//')) continue
+      const bare = SITE_BASE && href.startsWith(SITE_BASE) ? href.slice(SITE_BASE.length) : href
+      if (bare.startsWith('/api/') || bare === '/wx' || bare.startsWith('/wx/') || bare === '/x' || bare.startsWith('/x/')) continue
+      if (!existsRoute(href)) {
+        if (!brokenLinks.has(href)) brokenLinks.set(href, [])
+        if (brokenLinks.get(href).length < 3) brokenLinks.get(href).push(relPage)
+      }
+    }
+  }
+  if (brokenLinks.size > 0) {
+    const sample = [...brokenLinks.entries()].slice(0, 5).map(([h, src]) => `${h} (见 ${src[0]})`).join('; ')
+    errors.push(`发现 ${brokenLinks.size} 个站内死链（会导致 GSC 404）：${sample}${brokenLinks.size > 5 ? '…' : ''}`)
+  }
+}
+
 // 输出结果
 console.log('')
 if (errors.length === 0 && warnings.length === 0) {

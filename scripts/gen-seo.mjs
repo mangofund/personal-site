@@ -433,6 +433,7 @@ User-agent: *
 Allow: /
 Disallow: /admin/
 Disallow: /unnoticed/review
+Disallow: /cdn-cgi/
 
 # --- AI 搜索爬虫：明确允许 ---
 # 用于 ChatGPT / Claude / Perplexity 的搜索结果展示，不用于模型训练

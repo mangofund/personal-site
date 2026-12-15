@@ -211,6 +211,9 @@ export default defineConfig({
   srcExclude: ['public/skills/**'],
   // sitemap 由 scripts/gen-seo.mjs 自行生成到 public/(VitePress 内置 sitemap 不拼接 base 路径,故不用它)
   themeConfig: {
+    // 自定义 LangSwitch.vue 按 i18n-pairs.json 精确跳转；关闭 VitePress 默认 i18nRouting，
+    // 防止隐藏的 VPNavBarTranslations / VPNavScreenTranslations 在 HTML DOM 里为纯中文页吐出 /en/* 404 死链。
+    i18nRouting: false,
     // 注意：logo 不要手拼 base 前缀，VitePress 会自动 withBase；手拼会导致镜像站路径双前缀。
     logo: { src: '/images/mango-logo-nav.png', width: 18, height: 24 },
     siteTitle: SITE_TITLE,

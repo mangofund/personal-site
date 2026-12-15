@@ -137,7 +137,7 @@ function parseGscCsv(filePath) {
   const headers = rows[0].map((h) => h.toLowerCase())
   const idxKey = 0
   const findCol = (patterns, fallback) => {
-    const idx = headers.findIndex((h) => patterns.some((p) => h.includes(p)))
+    const idx = headers.findIndex((h, i) => i > 0 && patterns.some((p) => h.includes(p)))
     return idx >= 0 ? idx : fallback
   }
   const idxClicks = findCol(['click', '点击'], 1)
