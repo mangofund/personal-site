@@ -1,9 +1,24 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-14T15:59:29.298053Z",
+  "generatedAt": "2026-12-14T23:59:51.202164Z",
   "source": "mei-ri-tui-song",
   "count": 200,
   "items": [
+    {
+      "key": "wechat||2026-12-15",
+      "id": 298,
+      "category": "wechat",
+      "slot": "",
+      "pushDate": "2026-12-15",
+      "title": "公众号数据 12月15日",
+      "summary": "需扫码登录",
+      "body": "公众号数据 12月15日\n\n今天是 2026年12月15日。公众号后台停在扫码登录页，已保存的登录会话未生效，需扫码登录。本期暂无后台数据，未用旧数顶替。请在本卡片上扫码并在手机上确认，登录完成后会自动拉取数据。",
+      "metrics": null,
+      "status": "blocked",
+      "statusNote": "需扫码登录",
+      "fetchedAt": "2026-12-14T23:55:57.402Z",
+      "isPinned": false
+    },
     {
       "key": "alerts|NBIS|2026-12-14",
       "id": 297,
@@ -6524,21 +6539,6 @@
       "status": "ok",
       "statusNote": null,
       "fetchedAt": "2026-11-20T14:39:37.112Z",
-      "isPinned": false
-    },
-    {
-      "key": "alerts|SPCX|2026-11-20",
-      "id": 100,
-      "category": "alerts",
-      "slot": "SPCX",
-      "pushDate": "2026-11-20",
-      "title": "异动提醒 · SpaceX（SPCX）",
-      "summary": "SPCX -6.34%",
-      "body": "SpaceX（SPCX）现价 129.66 美元，单日跌 6.34%，前收 138.43 美元。周四刚发了 320 亿美元债券，利率 8% 以上，拿去买 AI 芯片，债主们不太乐意。加上整个 AI 板块都在跌，SpaceX 跟着往下走。华尔街对它的平均目标价还在 260 美元上下，评级没变，跌的是情绪不是基本面消息。",
-      "metrics": null,
-      "status": "ok",
-      "statusNote": null,
-      "fetchedAt": "2026-11-20T14:39:36.995Z",
       "isPinned": false
     }
   ]
