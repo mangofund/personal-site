@@ -10,6 +10,7 @@ updated: 2026-12-03
 
 ## 文章列表
 
+- [GPT-6.3额度翻了三倍，持续推理跑一天的账却贵了三倍](/ai/trends/gpt-6-3-persistent-mode-cost) · 2026.12.15
 - [智能辅助驾驶收费为什么这么难？](/ai/trends/smart-driving-subscription) · 2026.12.14
 - [变天？350亿参数大模型，只需要3.5GB内存？本地AI大模型门槛正在极速降低！](/ai/trends/qwen4-lookatmyquant) · 2026.12.11
 - [如果开放权重 AI 被封锁：普通人还能拥有自己的 AI 吗？](/ai/trends/open-weight-ai-blocked) · 2026.12.10

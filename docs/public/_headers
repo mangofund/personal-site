@@ -475,6 +475,12 @@
 /ai/trends/f5-zenity-acquisition/
   Cache-Control: public, max-age=0, must-revalidate
 
+/ai/trends/gpt-6-3-persistent-mode-cost
+  Cache-Control: public, max-age=0, must-revalidate
+
+/ai/trends/gpt-6-3-persistent-mode-cost/
+  Cache-Control: public, max-age=0, must-revalidate
+
 /ai/trends/gpt6-quantum-gravity
   Cache-Control: public, max-age=0, must-revalidate
 
