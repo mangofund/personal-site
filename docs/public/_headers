@@ -461,6 +461,12 @@
 /ai/trends/dan-koe-lifestyle-business/
   Cache-Control: public, max-age=0, must-revalidate
 
+/ai/trends/dan-koe-lucrative-ai-business-2027
+  Cache-Control: public, max-age=0, must-revalidate
+
+/ai/trends/dan-koe-lucrative-ai-business-2027/
+  Cache-Control: public, max-age=0, must-revalidate
+
 /ai/trends/deepseek-search-half-cent
   Cache-Control: public, max-age=0, must-revalidate
 
