@@ -399,6 +399,8 @@ for (const pattern of ['/admin', '/admin/', '/admin/*']) {
 for (const xml of ['/feed.xml', '/en/feed.xml', '/sitemap.xml']) {
   headerBlocks.push(`${xml}\n  Cache-Control: ${htmlCache}\n  Link: <${CANONICAL_URL}${xml}>; rel="canonical"\n`)
 }
+// /charts/* 是文章内嵌 iframe 图表碎片，不应被搜索引擎独立收录（必须在前 100 条规则内）
+headerBlocks.push(`/charts/*\n  Cache-Control: ${htmlCache}\n  X-Robots-Tag: noindex, nofollow\n`)
 const seenHeaderPaths = new Set()
 for (const file of files) {
   const path = toUrlPath(file)
@@ -434,6 +436,7 @@ Allow: /
 Disallow: /admin/
 Disallow: /unnoticed/review
 Disallow: /cdn-cgi/
+Disallow: /charts/
 
 # --- AI 搜索爬虫：明确允许 ---
 # 用于 ChatGPT / Claude / Perplexity 的搜索结果展示，不用于模型训练
