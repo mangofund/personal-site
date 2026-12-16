@@ -617,6 +617,12 @@
 /ai/trends/open-weight-ai-blocked/
   Cache-Control: public, max-age=0, must-revalidate
 
+/ai/trends/openai-enterprise-ai-gap
+  Cache-Control: public, max-age=0, must-revalidate
+
+/ai/trends/openai-enterprise-ai-gap/
+  Cache-Control: public, max-age=0, must-revalidate
+
 /ai/trends/praneeta-uniquehuman-retention
   Cache-Control: public, max-age=0, must-revalidate
 
