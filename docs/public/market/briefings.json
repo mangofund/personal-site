@@ -1,9 +1,24 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-16T14:59:51.923315Z",
+  "generatedAt": "2026-12-16T19:59:47.608344Z",
   "source": "mei-ri-tui-song",
   "count": 200,
   "items": [
+    {
+      "key": "alerts|NBIS|2026-12-17",
+      "id": 312,
+      "category": "alerts",
+      "slot": "NBIS",
+      "pushDate": "2026-12-17",
+      "title": "异动提醒 · Nebius Group（NBIS）",
+      "summary": "NBIS +7.99%",
+      "body": "Nebius（NBIS）现价 92.41 美元，涨 7.99%，昨收 85.57 美元。AI 相关股票今天回暖，New Street 12 月 14 日给了买入评级、目标价 115 美元，Canaccord 此前目标价 190 美元。Baird 今天反而降到中性、目标价从 200 美元砍到 110 美元，担心新泽西数据中心延期和 2027 年 400 亿至 450 亿美元的资本开支融资，股价没理它，照样往上走。",
+      "metrics": null,
+      "status": "ok",
+      "statusNote": null,
+      "fetchedAt": "2026-12-16T19:39:02.731Z",
+      "isPinned": false
+    },
     {
       "key": "alerts|MU|2026-12-16",
       "id": 311,
@@ -6694,77 +6709,6 @@
       "status": "ok",
       "statusNote": null,
       "fetchedAt": "2026-11-22T01:30:52.531Z",
-      "isPinned": false
-    },
-    {
-      "key": "gold|morning|2026-11-22",
-      "id": 117,
-      "category": "gold",
-      "slot": "morning",
-      "pushDate": "2026-11-22",
-      "title": "📈 大盘金价参考 · 11月22日（周末休市，国内取上个交易日收盘）",
-      "summary": "国内金价 769.39 元/克、国际 3,538.19 美元/盎司",
-      "body": "📈 大盘金价参考 · 11月22日（周末休市，国内取上个交易日收盘）\n- 国内金价：769.39 元/克（-4.13%）\n- 黄金9999：764.50 元/克（-4.67%）\n- 国际黄金：3,538.19 美元/盎司（-2.38%）\n- 美债利率：短期 3个月 4.32%（-2bp）、2年期 4.63%（-13bp）；中期 5年期 4.71%（-15bp）、10年期 4.92%（-12bp）；长期 30年期 5.31%（-9bp）；2s10s 利差 29bp\n- 防御性股票：BRKB 570.00 美元（-0.36%）、COST 1,102.15 美元（+0.76%）\n- 加密货币：BTC 60,215 美元（24小时 +2.22%）、ETH 1,682 美元（24小时 +3.80%）\n基准价仅供参考，不等于悦黄金、粤鹏金条的产品买卖价。",
-      "metrics": {
-        "domestic": {
-          "price": 769.39,
-          "chgPct": -4.13
-        },
-        "au9999": {
-          "price": 764.5,
-          "chgPct": -4.67
-        },
-        "intl": {
-          "price": 3538.19,
-          "chgPct": -2.38
-        },
-        "yields": {
-          "m3": {
-            "pct": 4.32,
-            "bp": -2
-          },
-          "y2": {
-            "pct": 4.63,
-            "bp": -13
-          },
-          "y5": {
-            "pct": 4.71,
-            "bp": -15
-          },
-          "y10": {
-            "pct": 4.92,
-            "bp": -12
-          },
-          "y30": {
-            "pct": 5.31,
-            "bp": -9
-          },
-          "spread2s10sBp": 29
-        },
-        "stocks": {
-          "brkb": {
-            "price": 570,
-            "chgPct": -0.36
-          },
-          "cost": {
-            "price": 1102.15,
-            "chgPct": 0.76
-          }
-        },
-        "crypto": {
-          "btc": {
-            "price": 60215,
-            "chg24Pct": 2.22
-          },
-          "eth": {
-            "price": 1682,
-            "chg24Pct": 3.8
-          }
-        }
-      },
-      "status": "ok",
-      "statusNote": null,
-      "fetchedAt": "2026-11-22T01:30:52.470Z",
       "isPinned": false
     }
   ]
