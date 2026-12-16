@@ -10,6 +10,7 @@ updated: 2026-12-03
 
 ## 文章列表
 
+- [李飞飞：你能给太阳申请专利吗？AI为什么必须保持开放科学](/ai/trends/fei-fei-li-patent-the-sun-open-science) · 2026.12.16
 - [头部企业AI用量是普通企业的8.1倍，半年前这个差距还是4.9倍](/ai/trends/openai-enterprise-ai-gap) · 2026.12.16
 - [Dan Koe：2027年最赚钱的AI生意](/ai/trends/dan-koe-lucrative-ai-business-2027) · 2026.12.15
 - [GPT-6.3额度翻了三倍，持续推理跑一天的账却贵了三倍](/ai/trends/gpt-6-3-persistent-mode-cost) · 2026.12.15
