@@ -1,9 +1,54 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-17T08:00:06.832429Z",
+  "generatedAt": "2026-12-17T15:59:36.841182Z",
   "source": "mei-ri-tui-song",
   "count": 200,
   "items": [
+    {
+      "key": "alerts|AVGO|2026-12-17",
+      "id": 320,
+      "category": "alerts",
+      "slot": "AVGO",
+      "pushDate": "2026-12-17",
+      "title": "异动提醒 · 博通（AVGO）",
+      "summary": "AVGO +5.18%",
+      "body": "博通（AVGO）现报 379.35 美元，今天涨了 5.18%，昨收 360.68 美元，过了 5% 这条线。\n\n芯片股今天整体在涨，纳指早盘涨 2.7%。博通这边，12 月 9 日财报把 2027 财年 AI 芯片收入指引从 1150 亿美元提到 1250 亿美元；昨晚又传 SpaceX 要跟它一起做 AI 芯片，马斯克否认了，买盘没退。",
+      "metrics": null,
+      "status": "ok",
+      "statusNote": null,
+      "fetchedAt": "2026-12-17T15:38:41.927Z",
+      "isPinned": false
+    },
+    {
+      "key": "alerts|NBIS|2026-12-17",
+      "id": 312,
+      "category": "alerts",
+      "slot": "NBIS",
+      "pushDate": "2026-12-17",
+      "title": "异动提醒 · Nebius Group（NBIS）",
+      "summary": "NBIS +11.20%",
+      "body": "Nebius Group（NBIS）开盘后涨 11.20%，报 103.86 美元，昨收 93.40 美元。没出自家消息，是跟着芯片股一起冲：中方称美方愿向中国出口更多芯片，GPU 云这一组整体被带起来。",
+      "metrics": null,
+      "status": "ok",
+      "statusNote": null,
+      "fetchedAt": "2026-12-17T14:39:01.330Z",
+      "isPinned": false
+    },
+    {
+      "key": "alerts|NVDA|2026-12-17",
+      "id": 319,
+      "category": "alerts",
+      "slot": "NVDA",
+      "pushDate": "2026-12-17",
+      "title": "异动提醒 · 英伟达（NVDA）",
+      "summary": "NVDA +7.56%",
+      "body": "英伟达（NVDA）开盘后涨 7.56%，报 132.61 美元，昨收 123.28 美元。芯片股延续昨日反弹，中方称特朗普表示美方愿向中国出口更多芯片；另有报道说 Anthropic 正谈约 170 亿美元融资，用来买英伟达的芯片。",
+      "metrics": null,
+      "status": "ok",
+      "statusNote": null,
+      "fetchedAt": "2026-12-17T14:38:52.892Z",
+      "isPinned": false
+    },
     {
       "key": "gold|close|2026-12-17",
       "id": 318,
@@ -87,21 +132,6 @@
       "status": "ok",
       "statusNote": null,
       "fetchedAt": "2026-12-17T07:41:17.390Z",
-      "isPinned": false
-    },
-    {
-      "key": "alerts|NBIS|2026-12-17",
-      "id": 312,
-      "category": "alerts",
-      "slot": "NBIS",
-      "pushDate": "2026-12-17",
-      "title": "异动提醒 · Nebius Group（NBIS）",
-      "summary": "NBIS +7.99%",
-      "body": "Nebius（NBIS）现价 92.41 美元，涨 7.99%，昨收 85.57 美元。AI 相关股票今天回暖，New Street 12 月 14 日给了买入评级、目标价 115 美元，Canaccord 此前目标价 190 美元。Baird 今天反而降到中性、目标价从 200 美元砍到 110 美元，担心新泽西数据中心延期和 2027 年 400 亿至 450 亿美元的资本开支融资，股价没理它，照样往上走。",
-      "metrics": null,
-      "status": "ok",
-      "statusNote": null,
-      "fetchedAt": "2026-12-17T01:30:42.611Z",
       "isPinned": false
     },
     {
@@ -6670,92 +6700,6 @@
       "status": "ok",
       "statusNote": null,
       "fetchedAt": "2026-11-23T14:40:51.701Z",
-      "isPinned": false
-    },
-    {
-      "key": "wechat||2026-11-23",
-      "id": 119,
-      "category": "wechat",
-      "slot": "",
-      "pushDate": "2026-11-23",
-      "title": "公众号数据 11月23日",
-      "summary": "需扫码登录，未读取到数据",
-      "body": "公众号数据 11月23日\n\n今天是 2026-11-23。打开公众号后台 mp.weixin.qq.com 后停在扫码登录页，需扫码登录，未进入后台，未读取到任何数据。\n\n请扫码登录 PRO的茶里芒果 后台后，再重新读取数据。",
-      "metrics": null,
-      "status": "blocked",
-      "statusNote": "需扫码登录",
-      "fetchedAt": "2026-11-23T01:37:08.388Z",
-      "isPinned": false
-    },
-    {
-      "key": "gold|close|2026-11-22",
-      "id": 118,
-      "category": "gold",
-      "slot": "close",
-      "pushDate": "2026-11-22",
-      "title": "📉 收盘金价 · 2026年11月22日（周末休市，国内取上个交易日收盘）",
-      "summary": "国内金价 769.39 元/克、国际 3,539.64 美元/盎司（盘中价）",
-      "body": "📉 收盘金价 · 2026年11月22日（周末休市，国内取上个交易日收盘）\n- 国内金价：769.39 元/克（-4.13%）\n- 黄金9999：764.50 元/克（-4.67%）\n- 国际黄金：3,539.64 美元/盎司（-2.34%，盘中价）\n- 美债利率：短期 3个月 4.32%（-2bp）、2年期 4.63%（-13bp）；中期 5年期 4.71%（-15bp）、10年期 4.92%（-12bp）；长期 30年期 5.31%（-9bp）；2s10s 利差 29bp\n- 防御性股票：BRKB 570.00 美元（-0.36%）、COST 1,102.15 美元（+0.76%）\n- 加密货币：BTC 59,156 美元（24小时 +6.06%）、ETH 1,664 美元（24小时 +6.58%）\n基准价仅供参考，不等于悦黄金、粤鹏金条的产品买卖价。",
-      "metrics": {
-        "domestic": {
-          "price": 769.39,
-          "chgPct": -4.13
-        },
-        "au9999": {
-          "price": 764.5,
-          "chgPct": -4.67
-        },
-        "intl": {
-          "price": 3539.64,
-          "chgPct": -2.34
-        },
-        "yields": {
-          "m3": {
-            "pct": 4.32,
-            "bp": -2
-          },
-          "y2": {
-            "pct": 4.63,
-            "bp": -13
-          },
-          "y5": {
-            "pct": 4.71,
-            "bp": -15
-          },
-          "y10": {
-            "pct": 4.92,
-            "bp": -12
-          },
-          "y30": {
-            "pct": 5.31,
-            "bp": -9
-          },
-          "spread2s10sBp": 29
-        },
-        "stocks": {
-          "brkb": {
-            "price": 570,
-            "chgPct": -0.36
-          },
-          "cost": {
-            "price": 1102.15,
-            "chgPct": 0.76
-          }
-        },
-        "crypto": {
-          "btc": {
-            "price": 59156,
-            "chg24Pct": 6.06
-          },
-          "eth": {
-            "price": 1664,
-            "chg24Pct": 6.58
-          }
-        }
-      },
-      "status": "ok",
-      "statusNote": null,
-      "fetchedAt": "2026-11-23T01:37:00.056Z",
       "isPinned": false
     }
   ]
