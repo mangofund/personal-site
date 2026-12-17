@@ -2226,8 +2226,8 @@ export const GOLD_SERIES: GoldSeriesPoint[] = [
     "date": "2026-12-16",
     "slot": "close",
     "domestic": {
-      "price": 794.7,
-      "chgPct": -0.47
+      "price": 793.22,
+      "chgPct": -0.66
     },
     "au9999": {
       "price": 797,
@@ -2294,7 +2294,80 @@ export const GOLD_SERIES: GoldSeriesPoint[] = [
         "fwdEPS": 424
       }
     }
+  },
+  {
+    "date": "2026-12-17",
+    "slot": "close",
+    "domestic": {
+      "price": 794.65,
+      "chgPct": 0.2
+    },
+    "au9999": {
+      "price": 795.11,
+      "chgPct": -0.2
+    },
+    "intl": {
+      "price": 3683,
+      "chgPct": 0.7
+    },
+    "yields": {
+      "m3": {
+        "pct": 4.39,
+        "bp": 0
+      },
+      "y2": {
+        "pct": 4.71,
+        "bp": 4
+      },
+      "y5": {
+        "pct": 4.73,
+        "bp": 7
+      },
+      "y10": {
+        "pct": 4.9,
+        "bp": 6
+      },
+      "y30": {
+        "pct": 5.3,
+        "bp": 6
+      },
+      "spread2s10sBp": 19
+    },
+    "stocks": {
+      "brkb": {
+        "price": 558.17,
+        "chgPct": 0.7
+      },
+      "cost": {
+        "price": 1013.51,
+        "chgPct": 0.2
+      }
+    },
+    "crypto": {
+      "btc": {
+        "price": 45075,
+        "chg24Pct": 1.6
+      },
+      "eth": {
+        "price": 1405,
+        "chg24Pct": 0.9
+      }
+    },
+    "sentiment": {
+      "fearGreed": {
+        "value": 23,
+        "label": "极度恐惧"
+      },
+      "vix": {
+        "value": 23.77,
+        "chgPct": -6.4
+      },
+      "sp500": {
+        "fwdPE": 16.6,
+        "fwdEPS": 424
+      }
+    }
   }
 ]
-// 最新快照 = 最后一个点（2026-12-16 收盘），收盘 cron 追加新点后自动更新。
+// 最新快照 = 最后一个点（2026-12-17 收盘），收盘 cron 追加新点后自动更新。
 export const GOLD_LATEST: GoldSeriesPoint = GOLD_SERIES[GOLD_SERIES.length - 1]
