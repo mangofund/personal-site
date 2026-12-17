@@ -53,20 +53,24 @@ onUnmounted(() => { if (hcStop) hcStop() })
 <!-- LATEST-START:以下由 scripts/gen-seo.mjs 构建时自动生成,勿手工改 -->
     <div class="home-head">
       <h1>最新文章</h1>
-      <nav class="home-topics" aria-label="文章栏目"><a class="home-topic" href="/archive?category=AI">AI<span>99</span></a><a class="home-topic" href="/indicators/institutional-indicators">指标<span>2</span></a><a class="home-topic" href="/investment/">投资<span>42</span></a><a class="home-topic" href="/thinking/">思考<span>8</span></a><a class="home-topic is-all" href="/archive">全部 151 篇 →</a></nav>
+      <nav class="home-topics" aria-label="文章栏目"><a class="home-topic" href="/archive?category=AI">AI<span>100</span></a><a class="home-topic" href="/indicators/institutional-indicators">指标<span>2</span></a><a class="home-topic" href="/investment/">投资<span>42</span></a><a class="home-topic" href="/thinking/">思考<span>8</span></a><a class="home-topic is-all" href="/archive">全部 152 篇 →</a></nav>
     </div>
     <div class="article-list latest-grid">
     <div class="home-carousel" data-carousel>
       <div class="hc-stage">
-        <a class="hc-slide is-active" href="/ai/trends/fei-fei-li-patent-the-sun-open-science"><img class="hc-img" src="/images/2026-12-16-feifei-open-science-cover-scrapbook.jpg" alt="李飞飞：你能给太阳申请专利吗？AI为什么必须保持开放科学" loading="eager" fetchpriority="high" decoding="async" /></a>
+        <a class="hc-slide is-active" href="/ai/trends/anthropic-jack-clark-10x-2027"><img class="hc-img" src="/images/2026-12-17-anthropic-10x-cover-photo.jpg" alt="Anthropic联合创始人：明年AI的冲击感将提高十倍" loading="eager" fetchpriority="high" decoding="async" /></a>
+        <a class="hc-slide" href="/ai/trends/fei-fei-li-patent-the-sun-open-science"><img class="hc-img" src="/images/2026-12-16-feifei-open-science-cover-scrapbook.jpg" alt="李飞飞：你能给太阳申请专利吗？AI为什么必须保持开放科学" loading="lazy" decoding="async" /></a>
         <a class="hc-slide" href="/ai/trends/openai-enterprise-ai-gap"><img class="hc-img" src="/images/2026-12-16-openai-enterprise-gap-cover-scrapbook.jpg" alt="头部企业AI用量是普通企业的8.1倍，半年前这个差距还是4.9倍" loading="lazy" decoding="async" /></a>
-        <a class="hc-slide" href="/ai/trends/dan-koe-lucrative-ai-business-2027"><img class="hc-img" src="/images/2026-12-15-dan-koe-lucrative-ai-business-cover-scrapbook.jpg" alt="Dan Koe：2027年最赚钱的AI生意" loading="lazy" decoding="async" /></a>
         <button class="hc-arrow hc-prev" type="button" aria-label="上一篇">‹</button>
         <button class="hc-arrow hc-next" type="button" aria-label="下一篇">›</button>
         <div class="hc-dots"><button class="hc-dot is-active" type="button" aria-label="第 1 篇"></button><button class="hc-dot" type="button" aria-label="第 2 篇"></button><button class="hc-dot" type="button" aria-label="第 3 篇"></button></div>
       </div>
       <div class="hc-panels">
-        <a class="hc-panel is-active" href="/ai/trends/fei-fei-li-patent-the-sun-open-science">
+        <a class="hc-panel is-active" href="/ai/trends/anthropic-jack-clark-10x-2027">
+          <span class="article-card-meta"><span class="article-card-cat">AI</span><time datetime="2026-12-17">2026.12.17</time></span>
+          <strong>Anthropic联合创始人：明年AI的冲击感将提高十倍</strong><small>Jack Clark 12月15日说2027年AI的冲击感将是今年十倍，这十倍是体感不是指标；能核实的证据是Anthropic能力指数年增速从约15点升到约33点，METR独立评估测得1.9倍。</small>
+        </a>
+        <a class="hc-panel" href="/ai/trends/fei-fei-li-patent-the-sun-open-science">
           <span class="article-card-meta"><span class="article-card-cat">AI</span><time datetime="2026-12-16">2026.12.16</time></span>
           <strong>李飞飞：你能给太阳申请专利吗？AI为什么必须保持开放科学</strong><small>李飞飞在 2026 年 12 月 15 日的长文中说，AI 对科学太重要，不能被少数公司拥有：斯坦福基础模型透明度指数显示，前沿实验室的平均披露分数一年内从 58 分跌到 40 分（满分 100）；她提出分层开放策略，并呼吁国会按需求规模资助国家人工智能研究资源。</small>
         </a>
@@ -74,19 +78,15 @@ onUnmounted(() => { if (hcStop) hcStop() })
           <span class="article-card-meta"><span class="article-card-cat">AI</span><time datetime="2026-12-16">2026.12.16</time></span>
           <strong>头部企业AI用量是普通企业的8.1倍，半年前这个差距还是4.9倍</strong><small>OpenAI 12 月 15 日的企业报告显示，2026 年 11 月前 10% 企业每名活跃用户的输出 Token 是普通企业的 8.1 倍，半年前还是 4.9 倍；智能体已占企业输出 Token 的 76%，企业竞争正从买模型转向改造工作流程。</small>
         </a>
-        <a class="hc-panel" href="/ai/trends/dan-koe-lucrative-ai-business-2027">
-          <span class="article-card-meta"><span class="article-card-cat">AI</span><time datetime="2026-12-15">2026.12.15</time></span>
-          <strong>Dan Koe：2027年最赚钱的AI生意</strong><small>Dan Koe 在 2026 年 11 月 3 日的 X 长文中说，2027 年一个人能做的最赚钱的 AI 生意，是成为自己或别人的「一人创意团队」：高盛预测创作者经济将从 2023 年的 2500 亿美元涨到 2027 年的 4800 亿美元，而抓住注意力、做内容，正在变成最值钱的技能。</small>
-        </a>
       </div>
     </div>
+      <a class="article-card" href="/ai/trends/dan-koe-lucrative-ai-business-2027">
+        <img class="article-card-thumb" src="/images/2026-12-15-dan-koe-lucrative-ai-business-cover-scrapbook.jpg" alt="Dan Koe：2027年最赚钱的AI生意" loading="lazy" decoding="async" />
+        <div class="article-card-body"><span class="article-card-meta"><span class="article-card-cat">AI</span><time datetime="2026-12-15">2026.12.15</time></span><strong>Dan Koe：2027年最赚钱的AI生意</strong></div>
+      </a>
       <a class="article-card" href="/ai/trends/gpt-6-3-persistent-mode-cost">
         <img class="article-card-thumb" src="/images/2026-12-15-gpt63-persistent-cover-photo.jpg" alt="GPT-6.3额度翻了三倍，持续推理跑一天的账却贵了三倍" loading="lazy" decoding="async" />
         <div class="article-card-body"><span class="article-card-meta"><span class="article-card-cat">AI</span><time datetime="2026-12-15">2026.12.15</time></span><strong>GPT-6.3额度翻了三倍，持续推理跑一天的账却贵了三倍</strong></div>
-      </a>
-      <a class="article-card" href="/investment/us-stocks/kobeissi-top1pct-investors">
-        <img class="article-card-thumb" src="/images/kobeissi-top1pct-investors/cover.jpg" alt="如何像前1%的投资者那样思考：10年经验，15分钟讲完" loading="lazy" decoding="async" />
-        <div class="article-card-body"><span class="article-card-meta"><span class="article-card-cat">投资</span><time datetime="2026-12-14">2026.12.14</time></span><strong>如何像前1%的投资者那样思考：10年经验，15分钟讲完</strong></div>
       </a>
       <a class="article-card" href="/ai/trends/claude-search-surge">
         <img class="article-card-thumb" src="/images/claude-search-surge/fig01_gt_compare.png" alt="Claude 搜索热度是 OpenAI 的 13 倍？开发者为什么都在用 Claude" loading="lazy" decoding="async" />
@@ -98,12 +98,12 @@ onUnmounted(() => { if (hcStop) hcStop() })
       </a>
     </div>
     <ul class="latest-rows">
+      <li><a href="/investment/us-stocks/kobeissi-top1pct-investors"><span class="latest-row-head"><span class="latest-row-title">如何像前1%的投资者那样思考：10年经验，15分钟讲完</span><span class="latest-row-date">· <time datetime="2026-12-14">2026.12.14</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/kobeissi-top1pct-investors/cover.jpg" alt="如何像前1%的投资者那样思考：10年经验，15分钟讲完" loading="lazy" decoding="async" /><span class="latest-row-desc">近90%的主动基金15年没跑赢标普500。Kobeissi Letter 用10年经验拆解前1%投资者的框架：交易预期、盯债券市场、用概率和风险收益比管理仓位。</span></span></a></li>
       <li><a href="/ai/trends/smart-driving-subscription"><span class="latest-row-head"><span class="latest-row-title">智能辅助驾驶收费为什么这么难？</span><span class="latest-row-date">· <time datetime="2026-12-14">2026.12.14</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/2026-12-14-zhijia-shoufei-cover-photo.jpg" alt="智能辅助驾驶收费为什么这么难？" loading="lazy" decoding="async" /><span class="latest-row-desc">小鹏宣布2027年二季度起图灵AI智驾向全球新购车用户收费订阅；蔚来约4万辆二手车中常态付费用户约8000人，渗透率接近20%。智驾收费难在价值未形成付费依赖、L2责任未随收费转移。</span></span></a></li>
       <li><a href="/investment/us-stocks/nvidia-vera-rubin-lease"><span class="latest-row-head"><span class="latest-row-title">黄仁勋改变英伟达卖芯片的方式：Vera Rubin 只租不卖，AI 算力生意要变天了</span><span class="latest-row-date">· <time datetime="2026-12-11">2026.12.11</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/2026-12-11-nvidia-vera-rubin-lease-cover-shitu.jpg" alt="黄仁勋改变英伟达卖芯片的方式：Vera Rubin 只租不卖，AI 算力生意要变天了" loading="lazy" decoding="async" /><span class="latest-row-desc">12月10日，黄仁勋向国会提交声明：从 Vera Rubin 开始，英伟达向区域云服务商只租不卖，保留设备所有权。过去卖的是芯片，现在要掌握芯片背后的使用权。</span></span></a></li>
       <li><a href="/ai/trends/qwen4-lookatmyquant"><span class="latest-row-head"><span class="latest-row-title">变天？350亿参数大模型，只需要3.5GB内存？本地AI大模型门槛正在极速降低！</span><span class="latest-row-date">· <time datetime="2026-12-11">2026.12.11</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/qwen4-lookatmyquant/cover.jpg" alt="变天？350亿参数大模型，只需要3.5GB内存？本地AI大模型门槛正在极速降低！" loading="lazy" decoding="async" /><span class="latest-row-desc">Qwen4-35B-A3B 经 LookAtMyQuant 压到 3.5GB 峰值内存，但速度数是插值估算、测试是开发者自述，真正值得记住的是内存与存储的分工变了。</span></span></a></li>
       <li><a href="/investment/ai-debt-crisis"><span class="latest-row-head"><span class="latest-row-title">马斯克警告：AI 行业将迎来第一场大型债务危机</span><span class="latest-row-date">· <time datetime="2026-12-10">2026.12.10</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/2026-12-10-ai-debt-crisis-cover-scrapbook.jpg" alt="马斯克警告：AI 行业将迎来第一场大型债务危机" loading="lazy" decoding="async" /><span class="latest-row-desc">美联储报告显示，与 AI 算力相关的债务发行额已超6800亿美元，占今年新发投资级债券的31%。马斯克警告，融资收紧时最先倒下的是借钱扩张的 AI 基建公司。</span></span></a></li>
       <li><a href="/ai/trends/open-weight-ai-blocked"><span class="latest-row-head"><span class="latest-row-title">如果开放权重 AI 被封锁：普通人还能拥有自己的 AI 吗？</span><span class="latest-row-date">· <time datetime="2026-12-10">2026.12.10</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/2026-12-10-open-weight-ai-cover-shitu.jpg" alt="如果开放权重 AI 被封锁：普通人还能拥有自己的 AI 吗？" loading="lazy" decoding="async" /><span class="latest-row-desc">传闻说政府和部分前沿实验室可能收紧开放权重模型。12 月 1 日 Amazon Ergo 发布，11 月 4 日 Kimi K3.1 Pro 权重公布，开放的势头是真的，窗口也可能正在收窄，保住普通人独立获得、运行和使用 AI 的选择权才是关键。</span></span></a></li>
-      <li><a href="/investment/us-stocks/how-to-master-the-game-of-money"><span class="latest-row-head"><span class="latest-row-title">如何精通金钱的游戏</span><span class="latest-row-date">· <time datetime="2026-12-10">2026.12.10</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/2026-12-10-antibearthesis-cover-shitu.jpg" alt="如何精通金钱的游戏" loading="lazy" decoding="async" /><span class="latest-row-desc">@antibearthesis 发表于 X 的长文《How to master the game of money》中文翻译：富有是拥有自己的时间；从自由月数算起，讲清为什么预测市场不是工作，以及一年一天的财富日怎么做</span></span></a></li>
     </ul>
     <!-- LATEST-END -->
   </section>

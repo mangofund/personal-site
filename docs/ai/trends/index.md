@@ -10,6 +10,7 @@ updated: 2026-12-03
 
 ## 文章列表
 
+- [Anthropic联合创始人：明年AI的冲击感将提高十倍](/ai/trends/anthropic-jack-clark-10x-2027) · 2026.12.17
 - [李飞飞：你能给太阳申请专利吗？AI为什么必须保持开放科学](/ai/trends/fei-fei-li-patent-the-sun-open-science) · 2026.12.16
 - [头部企业AI用量是普通企业的8.1倍，半年前这个差距还是4.9倍](/ai/trends/openai-enterprise-ai-gap) · 2026.12.16
 - [Dan Koe：2027年最赚钱的AI生意](/ai/trends/dan-koe-lucrative-ai-business-2027) · 2026.12.15
