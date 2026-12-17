@@ -1,7 +1,7 @@
 // 机构指标：35 个指标（S 级 21、A 级 14；核实于 2026-12-01，按机构指标空间 2026-12-02 精简结果同步；2026-12-03 新增聪明钱 4 项，与空间一致）
 // 数据来源：~/workspace/research_notes/institutional-indicators-buy-sell-20261201-0954/report.md
 // 逐项照搬报告；报告未给当前读数的项 reading 为 null，不编数。
-// 读数随每日 08:30 机构指标简报更新，最新刷新 2026-12-16，非实时。
+// 读数随每日 08:30 机构指标简报更新，最新刷新 2026-12-17，非实时。
 // 本文件只作静态数据，不联网。
 
 export type IndicatorGroupCode =
@@ -48,7 +48,7 @@ export const INSTITUTIONAL_INDICATOR_GROUPS: { code: IndicatorGroupCode; label: 
 
 export const REGIME_SUMMARY = '风险规避'
 export const REGIME_NOTE =
-  'VIX 25.40 站上 25（+3.21%）、高收益利差 3.85% 续走阔、标普 6,893.46 低于 200 日均线约 6.5%、恐贪指数 22（极度恐惧）；但 VIX/VIX3M 0.98 仍升水未倒挂。'
+  'VIX 回落至 23.77（-6.42%），但高收益利差续走阔至 3.91%、标普 6,974.08 仍低于 200 日均线约 5.4%、恐贪指数 23（极度恐惧）；VIX/VIX3M 0.97 仍升水未倒挂。'
 
 export interface SnapshotReading {
   label: string
@@ -57,39 +57,32 @@ export interface SnapshotReading {
 }
 
 export const SNAPSHOT_READINGS: SnapshotReading[] = [
-  { label: 'VIX', value: '25.40', note: '12月15日收盘' },
-  { label: '高收益利差', value: '约 3.85%', note: '12月14日' },
-  { label: '2s10s', value: '+17bp', note: '12月15日，正斜率' },
-  { label: '10 年实际利率', value: '2.77%', note: '12月15日' },
+  { label: 'VIX', value: '23.77', note: '12月16日收盘' },
+  { label: '高收益利差', value: '约 3.91%', note: '12月15日' },
+  { label: '2s10s', value: '+19bp', note: '12月16日，正斜率' },
+  { label: '10 年实际利率', value: '2.81%', note: '12月16日' },
   { label: '净流动性', value: '5.88 万亿美元', note: '12月9日' },
   { label: '美银调查现金', value: '3.6%', note: '11月，逆向卖出信号' },
   { label: '前瞻市盈率', value: '16.6 倍', note: '12月11日，FactSet' },
-  { label: '前瞻 EPS', value: '约 425 美元', note: '12月11日，FactSet' },
+  { label: '前瞻 EPS', value: '424.5 美元', note: '12月11日，FactSet' },
   { label: 'CAPE', value: '约 39.4', note: '11月' },
-  { label: 'NFCI', value: '−0.422', note: '截至12月4日当周' },
+  { label: 'NFCI', value: '−0.433', note: '截至12月11日当周' },
   { label: '初请 4 周均值', value: '19.2 万', note: '截至12月5日当周' },
-  { label: '美元指数', value: '约 105.74', note: '12月15日' }
+  { label: '美元指数', value: '约 106.56', note: '12月16日' }
 ]
 
-// 今日简报（2026-12-16 快照值，与机构指标空间一致）
-export const BRIEFING_DATE = '2026-12-16'
+// 今日简报（2026-12-17 快照值，与机构指标空间一致）
+export const BRIEFING_DATE = '2026-12-17'
 export const BRIEFING_SIGNALS: string[] = [
-  'VIX 25.40（12月15日收盘，+3.21%），站上 25 压力线，VIX/VIX3M 0.98 仍升水未倒挂。',
-  '高收益利差 3.85%（12月14日），续走阔 5bp，仍在 3–5% 正常区间。',
-  '恐贪指数 22（极度恐惧），AAII 看涨 41.5% 仍超看跌 35.8%，情绪仍冷。',
-  '净流动性 5.88 万亿美元（12月9日当周），背景偏顺；美元指数 105.74。',
+  'VIX 23.77（12月16日收盘，-6.42%），回落至 25 压力线下方，VIX/VIX3M 0.97 仍升水未倒挂。',
+  '高收益利差 3.91%（12月15日），续走阔 6bp，仍在 3–5% 正常区间。',
+  '恐贪指数 23（极度恐惧），AAII 看涨 41.5% 仍超看跌 35.8%，情绪仍冷。',
+  '净流动性 5.88 万亿美元（12月9日当周），背景偏顺；美元指数 106.56。',
   '前瞻市盈率 16.6 倍（12月11日，FactSet），偏低；CAPE 约 39.4。'
 ]
 export const BRIEFING_TRIGGER =
-  '标普低于 200 日线约 6.5%（12月15日收 6,893.46）；VIX 站上 25、HY 利差续走阔、恐贪极度恐惧，状态转风险规避，期限结构仍升水未倒挂。'
-export const BRIEFING_COPY = `机构指标简报 · 2026年12月16日
-状态：风险规避
-- VIX 25.40（12月15日收盘，+3.21%），站上 25 压力线，VIX/VIX3M 0.98 仍升水未倒挂。
-- 高收益利差 3.85%（12月14日），续走阔 5bp，仍在 3–5% 正常区间。
-- 恐贪指数 22（极度恐惧），AAII 看涨 41.5% 仍超看跌 35.8%，情绪仍冷。
-- 净流动性 5.88 万亿美元（12月9日当周），背景偏顺；美元指数 105.74。
-- 前瞻市盈率 16.6 倍（12月11日，FactSet），偏低；CAPE 约 39.4。
-标普低于 200 日线约 6.5%（12月15日收 6,893.46）；VIX 站上 25、HY 利差续走阔、恐贪极度恐惧，状态转风险规避，期限结构仍升水未倒挂。`
+  '标普低于 200 日线约 5.4%（12月16日收 6,974.08）；VIX 回落至 23.77，但 HY 利差续走阔、恐贪极度恐惧，状态维持风险规避，期限结构仍升水未倒挂。'
+export const BRIEFING_COPY = `机构指标简报 · 2026年12月17日\n状态：风险规避\n- VIX 23.77（12月16日收盘，-6.42%），回落至 25 压力线下方，VIX/VIX3M 0.97 仍升水未倒挂。\n- 高收益利差 3.91%（12月15日），续走阔 6bp，仍在 3–5% 正常区间。\n- 恐贪指数 23（极度恐惧），AAII 看涨 41.5% 仍超看跌 35.8%，情绪仍冷。\n- 净流动性 5.88 万亿美元（12月9日当周），背景偏顺；美元指数 106.56。\n- 前瞻市盈率 16.6 倍（12月11日，FactSet），偏低；CAPE 约 39.4。\n标普低于 200 日线约 5.4%（12月16日收 6,974.08）；VIX 回落至 23.77，但 HY 利差续走阔、恐贪极度恐惧，状态维持风险规避，期限结构仍升水未倒挂。`
 
 // 六张图表（柱条当前值随每日 08:30 简报更新，与快照读数同一批数）
 // 图内不显示单项日期；填充宽度一律用空间卡片 pos 值（pos 字段），不是原始数值直接换算。
@@ -104,15 +97,15 @@ export interface ChartBar {
   /** 警戒线位置（%），无则不画 */
   tick?: number
 }
-export const VIX_VALUE = 25.4
+export const VIX_VALUE = 23.77
 export const VIX_BANDS: { label: string; min: number; max: number; color: string }[] = [
   { label: '<15 平静', min: 0, max: 15, color: '#2e9e6b' },
   { label: '15–20 正常', min: 15, max: 20, color: '#7bc47a' },
   { label: '20–25 偏高', min: 20, max: 25, color: '#e6b93d' },
   { label: '>25 压力', min: 25, max: 40, color: '#c94a3a' }
 ]
-// 高收益利差：图卡均取空间值 ≈3.85%（12月14日 FRED 读数）
-export const CREDIT_SPREAD_VALUE = 3.85
+// 高收益利差：图卡均取空间值 ≈3.91%（12月15日 FRED 读数）
+export const CREDIT_SPREAD_VALUE = 3.91
 export const CREDIT_SPREAD_BANDS: { label: string; min: number; max: number; color: string }[] = [
   { label: '<3% 过紧', min: 0, max: 3, color: '#7bc47a' },
   { label: '3–5% 正常', min: 3, max: 5, color: '#2e9e6b' },
@@ -122,7 +115,7 @@ export const CREDIT_SPREAD_BANDS: { label: string; min: number; max: number; col
 export const VALUATION_BARS: ChartBar[] = [
   { label: 'CAPE 约 39.4', value: 39.4, display: '均值 17.4', pos: 84, fill: '#b3372c' },
   { label: '远期 PE 16.6×', value: 16.6, display: '5年均值 20.0', pos: 47, fill: '#0d7a4d' },
-  { label: 'ERP ≈1.2pp', value: 1.2, display: '历史 3–4pp', pos: 28, fill: '#b3372c' }
+  { label: 'ERP ≈1.1pp', value: 1.1, display: '历史 3–4pp', pos: 28, fill: '#b3372c' }
 ]
 export const BREADTH_SENTIMENT_BARS: ChartBar[] = [
   { label: '站上200日线', value: 35, display: '35%', pos: 35, fill: '#d9a83e', tick: 40 },
@@ -134,7 +127,7 @@ export const MACRO_TEMPERATURE_BARS: ChartBar[] = [
   { label: 'ISM 制造 55.4', value: 55.4, display: '线 50', pos: 55, fill: '#0d7a4d', tick: 50 },
   { label: '初请 4 周均值', value: 19.2, display: '19.2 万', pos: 38, fill: '#0d7a4d', tick: 60 },
   { label: 'CPI 同比 +3.7%', value: 3.7, display: '目标 2%*', pos: 74, fill: '#b3372c', tick: 40 },
-  { label: 'GDPNow 约 1.5%', value: 1.5, display: '趋势 ~1.9%', pos: 30, fill: '#0d7a4d', tick: 38 }
+  { label: 'GDPNow 约 1.7%', value: 1.7, display: '趋势 ~1.9%', pos: 34, fill: '#0d7a4d', tick: 38 }
 ]
 export const LIQUIDITY_WATERFALL: { label: string; value: number; display: string; total: boolean }[] = [
   { label: '美联储资产 WALCL', value: 6.73, display: '6.73 万亿美元', total: false },
@@ -156,7 +149,7 @@ export const CHART_DEGREE_INPUT: Record<
   { code: string; status: ChartDegreeStatus }[]
 > = {
   vix: [
-    { code: 'V1', status: 'warn' },
+    { code: 'V1', status: 'normal' },
     { code: 'V2', status: 'good' },
     { code: 'V4', status: 'normal' }
   ],
@@ -271,8 +264,8 @@ export const INSTITUTIONAL_INDICATOR_ENTRIES_CORE: InstitutionalIndicatorEntry[]
     name: 'VIX（恐慌指数）',
     signal: '标普 500 未来 30 天隐含波动率，由 SPX 期权算出，是前瞻性恐惧指标，本身不可直接投资。',
     trigger: '常用交易台分档：低于 15 低波动 / 风险偏好；15–20 正常；20–25 偏高（减半仓位 / 减动量）；高于 25–28 压力（停新动量、转防御）；高于 30–35 危机 / 去风险；高于 40 恐慌。低 VIX 本身不是卖出信号。',
-    reading: '25.40',
-    readingDate: '2026年12月15日收盘',
+    reading: '23.77',
+    readingDate: '2026年12月16日收盘',
     source: 'Cboe 官网（免费 CSV）、FRED VIXCLS、Yahoo ^VIX',
     sourceUrl: 'https://fred.stlouisfed.org/series/VIXCLS',
     sourceNote: null,
@@ -287,8 +280,8 @@ export const INSTITUTIONAL_INDICATOR_ENTRIES_CORE: InstitutionalIndicatorEntry[]
     name: 'VIX 期限结构（升水 / 贴水）',
     signal: '各期限隐含波动率的形态：VIX9D（9 天）、VIX（30 天）、VIX3M、VIX6M 或 VIX 期货 M1–M8，反映市场预期压力何时到来。',
     trigger: '升水（VIX 小于 VIX3M，比率 VIX/VIX3M 小于 1.0，约 80–85% 的交易日）为平静、风险偏好；走平为脆弱。贴水（VIX/VIX3M 大于 1.00，或 VIX9D 大于 VIX）为近期急性恐慌，去风险 / 对冲。',
-    reading: 'VIX/VIX3M 0.98（升水）',
-    readingDate: '2026年12月15日',
+    reading: 'VIX/VIX3M 0.97（升水）',
+    readingDate: '2026年12月16日',
     source: 'Cboe 免费（VIX9D / VIX / VIX3M / VIX6M）；CME VIX 期货结算价（免费延迟）',
     sourceUrl: null,
     sourceNote: 'Cboe 官网指数页',
@@ -304,8 +297,8 @@ export const INSTITUTIONAL_INDICATOR_ENTRIES_CORE: InstitutionalIndicatorEntry[]
     name: 'VVIX（VIX 的 VIX）',
     signal: 'VIX 自身的隐含波动率，“恐惧的恐惧”，反映对 VIX 看涨期权 / 尾部对冲的需求。',
     trigger: '低于 85 平静；85–105 正常；高于 110 为机构对冲挤压（减风险约 50%）；高于 120 为脆弱、不新开动量仓位；高于 140 为压力。低 VIX + 高 VVIX 是关键警告（现货平静、跳升风险已被定价）。',
-    reading: '105.8',
-    readingDate: '2026年12月15日',
+    reading: '99.9',
+    readingDate: '2026年12月16日',
     source: 'Cboe（免费）、FRED 相关序列、Yahoo ^VVIX',
     sourceUrl: null,
     sourceNote: 'Cboe 官网指数页',
@@ -323,8 +316,8 @@ export const INSTITUTIONAL_INDICATOR_ENTRIES_CREDIT: InstitutionalIndicatorEntry
     name: '高收益利差（HY OAS）',
     signal: '垃圾债相对国债的额外收益率（期权调整后），违约风险的定价；债券市场对股市的实时投票，通常领先股市。',
     trigger: '长期均值约 5.4%（1997 年以来）。低于 3% 为紧 / 自满（风险偏好但无缓冲）；3–5% 正常；5–8% 谨慎 / 压力，股票摇摆、去风险；高于 8% 为危机（2008 年约 20%，2020 年约 11%）。从周期低点走阔 150bp 而股市仍涨为经典警告；20 天内走阔 100bp 为压力升高。',
-    reading: '约 3.85%',
-    readingDate: '2026年12月14日',
+    reading: '约 3.91%',
+    readingDate: '2026年12月15日',
     source: 'FRED BAMLH0A0HYM2（免费，每日）',
     sourceUrl: 'https://fred.stlouisfed.org/series/BAMLH0A0HYM2',
     sourceNote: null,
@@ -339,8 +332,8 @@ export const INSTITUTIONAL_INDICATOR_ENTRIES_CREDIT: InstitutionalIndicatorEntry
     name: '投资级利差（IG OAS）',
     signal: 'BBB 及以上公司债的利差；BBB 级（约占投资级一半）是降级风险所在。',
     trigger: '均值约 1.3%。高于 2% 为压力；高于 3% 为危机。走势与高收益利差一致、幅度更小。关注 BBB–A 利差走阔带来的“堕落天使”风险。',
-    reading: '1.01%',
-    readingDate: '2026年12月14日',
+    reading: '1.03%',
+    readingDate: '2026年12月15日',
     source: 'FRED BAMLC0A0CM；仅 BBB 级 BAMLC0A4CBBB（免费，每日）',
     sourceUrl: 'https://fred.stlouisfed.org/series/BAMLC0A0CM',
     sourceNote: null,
@@ -355,8 +348,8 @@ export const INSTITUTIONAL_INDICATOR_ENTRIES_CREDIT: InstitutionalIndicatorEntry
     name: '2s10s 收益率曲线',
     signal: '10 年期减 2 年期国债收益率，反映增长与政策预期；倒挂意味着市场预期增长走弱、美联储将降息。',
     trigger: '低于 0（倒挂）为衰退风险，领先 6–24 个月，1955 年以来每次美国衰退前都倒挂过。真正的行动信号是倒挂后重新陡峭化——衰退通常在曲线解除倒挂、美联储降息后到来。2s10s 与 3m10y 同时倒挂为更强信号。',
-    reading: '+17bp',
-    readingDate: '2026年12月15日',
+    reading: '+19bp',
+    readingDate: '2026年12月16日',
     source: 'FRED T10Y2Y（免费，每日）；财政部每日收益率曲线',
     sourceUrl: 'https://fred.stlouisfed.org/series/T10Y2Y',
     sourceNote: null,
@@ -389,8 +382,8 @@ export const INSTITUTIONAL_INDICATOR_ENTRIES_CREDIT: InstitutionalIndicatorEntry
     name: '实际收益率（10 年期 TIPS）',
     signal: '经通胀调整的无风险回报；股票的贴现率，也是黄金的机会成本（黄金不付息）。',
     trigger: '实际收益率上升为股票（尤其长久期成长股）去估值、黄金承压；下降则支撑两者。没有单一阈值，看方向与水平，相对 ERP（见估值组）一起读。',
-    reading: '2.77%',
-    readingDate: '2026年12月15日',
+    reading: '2.81%',
+    readingDate: '2026年12月16日',
     source: 'FRED DFII10（免费，每日）；财政部每日实际收益率曲线',
     sourceUrl: 'https://fred.stlouisfed.org/series/DFII10',
     sourceNote: null,
@@ -427,8 +420,8 @@ export const INSTITUTIONAL_INDICATOR_ENTRIES_LIQUIDITY: InstitutionalIndicatorEn
     name: 'SOFR（有担保隔夜融资利率）',
     signal: 'LIBOR 之后的无风险隔夜利率；融资压力指标。',
     trigger: 'SOFR 冲破联邦基金目标区间上沿（尤其月末 / 季末），或 SOFR − IORB 利差走阔，为融资紧张，去风险 / 预期美联储出手疏通。',
-    reading: '4.14%',
-    readingDate: '2026年12月14日',
+    reading: '4.20%',
+    readingDate: '2026年12月15日',
     source: 'FRED SOFR（另有 SOFR30DAYAVG）；纽约联储（免费）',
     sourceUrl: 'https://fred.stlouisfed.org/series/SOFR',
     sourceNote: null,
@@ -443,8 +436,8 @@ export const INSTITUTIONAL_INDICATOR_ENTRIES_LIQUIDITY: InstitutionalIndicatorEn
     name: '美元指数（DXY）',
     signal: '美元对一篮子主要货币（欧元权重高）；美联储广义指数为贸易加权。',
     trigger: '美元上升为全球条件收紧、美国出口商盈利承压、大宗商品 / 黄金 / 新兴市场承压；与利差走阔叠加时为风险规避特征。美元下跌则相反。没有固定水平，看趋势与百分位。',
-    reading: '约 105.74',
-    readingDate: '2026年12月15日',
+    reading: '约 106.56',
+    readingDate: '2026年12月16日',
     source: 'ICE / 各行情站（DXY，免费延迟）；FRED DTWEXBGS（广义，免费每日，H.10 每周）',
     sourceUrl: null,
     sourceNote: '各行情站免费延迟报价',
@@ -542,8 +535,8 @@ export const INSTITUTIONAL_INDICATOR_ENTRIES_POSITIONING: InstitutionalIndicator
     name: 'ICI 每周基金流',
     signal: '美国长期共同基金与 ETF 的每周净流入 / 流出，散户与配置资金实际流向的官方估计。股票类流入 = 风险偏好确认，持续流出 = 资金撤退。',
     trigger: '以 4 周累计股票类净流读：>+$200 亿 = 资金加速入场；−$200 亿 至 +$200 亿 = 正常波动；<−$200 亿 = 资金持续流出。周度估计值会被修正，以最新修订版为准；集合投资信托（CIT）等口径事件致单周异常时在备注中注明、不单独作信号。',
-    reading: '股票类 4 周累计 +$940 亿（当周 +$96.0 亿）',
-    readingDate: '截至 2026-12-02 一周',
+    reading: '股票类 4 周累计 +$539.8 亿（当周 −$30.3 亿）',
+    readingDate: '截至 2026-12-09 一周',
     source: 'ICI 每周基金流（免费，覆盖 98% 以上行业资产）',
     sourceUrl: 'https://www.ici.org/research/stats/combined_flows',
     sourceNote: null,
@@ -630,8 +623,8 @@ export const INSTITUTIONAL_INDICATOR_ENTRIES_MACRO: InstitutionalIndicatorEntry[
     name: '亚特兰大联储 GDPNow',
     signal: '当季实际 GDP 增速的实时预测，每次重要数据发布后更新。',
     trigger: '没有固定触发线，与趋势增速（约 1.8–2.0%）和共识比较：远高于趋势 + 通胀火热为鹰派美联储风险；向 0 / 负值下滑为衰退风险，转防御。',
-    reading: '约 1.5%',
-    readingDate: '2026年12月9日',
+    reading: '约 1.7%',
+    readingDate: '2026年12月16日',
     source: '亚特兰大联储 GDPNow（免费）',
     sourceUrl: 'https://www.atlantafed.org/cqer/research/gdpnow',
     sourceNote: null,
@@ -665,7 +658,7 @@ export const INSTITUTIONAL_INDICATOR_ENTRIES_VALUATION: InstitutionalIndicatorEn
     name: '标普 500 前瞻 12 个月市盈率 + 前瞻 EPS',
     signal: '价格 ÷ 未来 12 个月共识 EPS，市场为明年盈利付的价格。',
     trigger: '与自身历史比，不看绝对值：5 年均值约 20.0 倍，10 年均值约 18.7–19.1 倍。高于 22 倍为拉伸（2025 年峰值）；低于 17–18 倍为低于 10 年均值、相对便宜。前瞻 EPS 上升而市盈率下降为去估值（风险溢价上升），本身不是买入机会。',
-    reading: '前瞻市盈率 16.6 倍（12月11日）；前瞻 EPS 约 425 美元',
+    reading: '前瞻市盈率 16.6 倍（12月11日）；前瞻 EPS 424.5 美元',
     readingDate: '2026年12月11日',
     source: 'FactSet Earnings Insight（免费每周 PDF：headline 市盈率、前瞻 EPS、增速）；标普道琼斯指数（免费摘要）；完整共识数据付费',
     sourceUrl: null,
@@ -697,8 +690,8 @@ export const INSTITUTIONAL_INDICATOR_ENTRIES_VALUATION: InstitutionalIndicatorEn
     name: '股权风险溢价（ERP）',
     signal: '前瞻盈利收益率（1 ÷ 前瞻市盈率）减 10 年期国债收益率，持有股票相对国债的额外回报。Damodaran 隐含 ERP 为更完整的版本。',
     trigger: 'ERP 小于等于 0% 为股票定价收益低于国债，历史上是重估警告（2025 年 10 月：前瞻市盈率 22.8 倍、10 年期 5.0% 时为 −0.6%）。ERP 上升（市盈率下降 / 收益率下降）为补偿改善，更值得买。',
-    reading: '约 1.2 个百分点',
-    readingDate: '2026年12月15日',
+    reading: '约 1.1 个百分点',
+    readingDate: '2026年12月16日',
     source: '由 FactSet 市盈率 + FRED DGS10 计算；Damodaran（NYU Stern，免费每月）',
     sourceUrl: null,
     sourceNote: '计算值；Damodaran 每月免费发布',
@@ -718,8 +711,8 @@ export const INSTITUTIONAL_INDICATOR_ENTRIES_CONDITIONS: InstitutionalIndicatorE
     name: '芝加哥联储 NFCI',
     signal: '105 个风险 / 信用 / 杠杆指标在货币、债务、股票、银行四个维度的加权平均；最全面的免费金融条件指标。',
     trigger: '0 为 1971 年以来均值；负为比均值宽松，正为比均值紧。高于 +1 为危机（2008、2020 年）。NFCI 向 0 上方收紧，历史上数季度内盈利 / 就业下滑。',
-    reading: '−0.422',
-    readingDate: '截至2026年12月4日当周',
+    reading: '−0.433',
+    readingDate: '截至2026年12月11日当周',
     source: '芝加哥联储（免费）；FRED NFCI、ANFCI（周期调整版）',
     sourceUrl: 'https://fred.stlouisfed.org/series/NFCI',
     sourceNote: null,
@@ -773,7 +766,7 @@ export const INSTITUTIONAL_INDICATOR_ENTRIES_GOLD: InstitutionalIndicatorEntry[]
     signal: '实物支持 ETF 的需求（约占投资需求三分之一）；每日持仓是最快的资金流读数。',
     trigger: 'GLD 持仓上升 + 流入为投资需求支撑价格；持仓下降 + 流出为清盘压力。',
     reading: 'GLD 持仓 1,028.74 吨',
-    readingDate: '2026年12月15日',
+    readingDate: '2026年12月16日',
     source: 'SPDR Gold Shares（ssga.com，免费每日持仓）；ETF.com / ETFIQ 资金流（免费）',
     sourceUrl: null,
     sourceNote: 'SPDR 官网每日持仓',
