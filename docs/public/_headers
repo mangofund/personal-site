@@ -689,6 +689,12 @@
 /ai/trends/spacex-starship-chopstick-catch/
   Cache-Control: public, max-age=0, must-revalidate
 
+/ai/trends/tech-credit
+  Cache-Control: public, max-age=0, must-revalidate
+
+/ai/trends/tech-credit/
+  Cache-Control: public, max-age=0, must-revalidate
+
 /ai/trends/tencent-ai-native-reorg
   Cache-Control: public, max-age=0, must-revalidate
 
