@@ -1,9 +1,24 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-17T15:59:36.841182Z",
+  "generatedAt": "2026-12-17T21:00:58.082135Z",
   "source": "mei-ri-tui-song",
   "count": 200,
   "items": [
+    {
+      "key": "alerts|MU|2026-12-18",
+      "id": 321,
+      "category": "alerts",
+      "slot": "MU",
+      "pushDate": "2026-12-18",
+      "title": "异动提醒 · 美光（MU）",
+      "summary": "MU +5.07%",
+      "body": "美光（MU）现价 842.41 美元，单日涨 5.07%，昨收 801.79 美元。\n\n今天盘后发财报，市场提前在押。昨天苹果 85 亿美元的美国内存采购单已经把股价推了近 8%，今天芯片股整体还在涨，富国银行盘中降级也没压住。",
+      "metrics": null,
+      "status": "ok",
+      "statusNote": null,
+      "fetchedAt": "2026-12-17T20:39:34.631Z",
+      "isPinned": false
+    },
     {
       "key": "alerts|AVGO|2026-12-17",
       "id": 320,
@@ -6685,21 +6700,6 @@
       "status": "ok",
       "statusNote": null,
       "fetchedAt": "2026-11-23T14:40:51.806Z",
-      "isPinned": false
-    },
-    {
-      "key": "alerts|NBIS|2026-11-23",
-      "id": 124,
-      "category": "alerts",
-      "slot": "NBIS",
-      "pushDate": "2026-11-23",
-      "title": "异动提醒 · Nebius（NBIS）",
-      "summary": "NBIS +29.00%",
-      "body": "Nebius 现价 104.89 美元，单日 +29.00%（上个收盘 81.31 美元）。没有公司自己的新消息，涨的是黄仁勋复职点燃的 AI 板块反弹，这类新云厂商弹性最大，盘前就涨了约 32%。上周五它收在 81.31 美元，今早直接跳空高开。",
-      "metrics": null,
-      "status": "ok",
-      "statusNote": null,
-      "fetchedAt": "2026-11-23T14:40:51.701Z",
       "isPinned": false
     }
   ]
