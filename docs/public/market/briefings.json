@@ -1,9 +1,81 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-17T23:59:49.621126Z",
+  "generatedAt": "2026-12-18T00:59:41.232507Z",
   "source": "mei-ri-tui-song",
   "count": 200,
   "items": [
+    {
+      "key": "alerts|institution|2026-12-18",
+      "id": 325,
+      "category": "alerts",
+      "slot": "institution",
+      "pushDate": "2026-12-18",
+      "title": "机构指标简报 · 2026年12月18日",
+      "summary": "中性：VIX 大跌至 20.38、高收益利差小幅收窄至 3.89%，但标普仍低于 200 日均线、恐贪指数 32 仍在恐惧区",
+      "body": "📊 机构指标简报 · 2026年12月18日\n- 状态：中性（VIX 大跌至 20.38、高收益利差小幅收窄至 3.89%，但标普仍低于 200 日均线、恐贪指数 32 仍在恐惧区）\n- 情绪：恐贪指数 32（恐惧）；AAII 看涨 39.2%、看跌 40.2%（12月16日当周）；看跌/看涨期权比 0.61（10日均）\n- 波动：VIX 20.38（-14.26%）；VIX/VIX3M 0.93（升水）；VVIX 93.0；MOVE 87.8（延迟值）\n- 信用：高收益利差 3.89%（-2bp）；投资级利差 1.03%（0bp）；2s10s +18bp；10年实际利率 2.81%\n- 流动性：净流动性 5.89万亿美元（12月16日当周）；美元指数 106.09（-0.49%）；SOFR 4.18%\n- 仓位：COT 标普杠杆基金净仓 -228,878张（3年百分位约88）；黄金管理资金净多 +98,851张；ETF 资金流 SPY -61亿、QQQ +17亿、HYG +6.2亿、GLD -0.7亿美元（12月11日当周）；13F 机构持仓合计 71.41万亿美元（2026年三季度季末，环比 -1.2%）；内部人买卖比 0.43（11月，买入 1,208笔 · 卖出 2,833笔）；做空占比（标普 500）2.04%（11月30日结算，环比 +0.08pp）；ICI 股票类 4 周累计 +539.8亿美元（当周 -30.3亿美元，截至 12月9日一周）\n- 宏观：初请四周均值 18.7万；ISM 制造业 55.4（11月）；GDPNow 1.5%；CPI 同比 +3.7%（11月）；非农新增 -0.6万（11月）\n- 估值：标普500 前瞻市盈率 16.6倍（偏低）、前瞻EPS 424.5美元；CAPE 约39.4（11月）；股债收益差 约1.1pp\n- 黄金：GLD 持仓 1,028.74吨；COMEX 净多 +98,851张（12月8日当周）；央行购金 321吨（2026年三季度）\n- 金融条件：NFCI -0.433（12月11日当周）\n只报数与状态判断，不构成投资建议。",
+      "metrics": {
+        "vix": {
+          "value": 20.38,
+          "chgPct": -14.26
+        },
+        "fearGreed": {
+          "value": 32,
+          "label": "恐惧"
+        },
+        "hyOas": {
+          "pct": 3.89,
+          "bpChg": -2
+        },
+        "spread2s10sBp": 18,
+        "realYield10y": {
+          "pct": 2.81
+        },
+        "dxy": {
+          "value": 106.09
+        },
+        "netLiquidityTn": 5.89,
+        "sp500": {
+          "fwdPE": 16.6,
+          "fwdEPS": 424.5
+        },
+        "cape": 39.4,
+        "nfci": -0.433
+      },
+      "status": "ok",
+      "statusNote": null,
+      "fetchedAt": "2026-12-18T00:34:50.963Z",
+      "isPinned": false
+    },
+    {
+      "key": "trends||2026-12-18",
+      "id": 324,
+      "category": "trends",
+      "slot": "",
+      "pushDate": "2026-12-18",
+      "title": "每日热搜简报 · 2026-12-18",
+      "summary": "官方通报南京博物院事件多平台居首\nepstein files国会推翻特朗普否决\n明年起育儿补贴每孩每年3600元\n我国成功发射一箭12星\ndoomsday过去7天搜索量200万+\nLutnick因芯片走私听证面临辞职呼声",
+      "body": "数据截止：2026-12-18 08:27（Asia/Shanghai），窗口为昨日全天到今日凌晨，以本次查询榜单为准。\n\n## 最该知道\n- 官方通报南京博物院事件同时登上微博、百度、知乎、头条榜首，跨平台共同话题，讨论热度最高。\n- epstein files 在谷歌趋势美国24小时榜与过去7天榜均靠前，BBC头条称新法案在国会推翻特朗普否决后成为法律。\n- 明年起育儿补贴每孩每年3600元上微博热搜，婚育与补贴政策再成国内焦点。\n- 我国成功发射一箭12星进入百度与头条前列，航天发射与社会新闻并行。\n- 男子在高速上倒车被扣12分、女子网购羽绒服发现是“纸”做的，在微博与抖音重复出现，短视频画面感内容传播快。\n- doomsday 为谷歌趋势美国过去7天榜第一，搜索量200万+，漫威新片相关搜索持续走热。\n- Lutnick 因英伟达芯片走私听证面临辞职呼声，BBC将其列入热读。\n\n## 国内热搜\n跨平台共同话题：南京博物院事件官方通报（微博/百度/知乎/头条）、一箭12星发射（百度/头条）、高速倒车扣12分与羽绒服是“纸”做的（微博/抖音）、老人坚持20年为环卫工送早餐（百度/头条）。以下为 REBANG 聚合站今早榜单，非各平台官网直取，未能取得昨日全天完整回溯榜。\n\n微博热搜（卡片标注30分钟前）\n- 官方通报南京博物院事件（爆）：文物事件官方通报引发集中讨论。\n- 男子在高速上倒车被扣12分（热）：危险驾驶处罚画面传播。\n- 明年起育儿补贴每孩每年3600元：补贴政策与家庭支出直接相关。\n- 男子被困电梯5小时获赔3万：民生维权结果受关注。\n- 女子网购羽绒服发现是“纸”做的：消费翻车引发共鸣。\n\n百度热搜（卡片标注10分钟前）\n- 官方通报南京博物院事件：与多平台同题居首。\n- 女子称在三亚被“宰客”：旅游消费纠纷受关注。\n- 我国成功发射一箭12星：航天发射进展。\n- 男子中彩票后辞职创业失败：财富与职业选择话题。\n- 老人坚持20年为环卫工送早餐：正能量故事传播。\n\n知乎热榜（卡片标注30分钟前）\n- 如何看待南京博物院事件官方通报？：热点事件的深度讨论入口。\n- 年轻人为什么越来越不爱走亲戚了？：代际生活方式议题。\n- 2026年最值得期待的国产电影有哪些？：年度片单盘点。\n- 普通人如何实现财务自由？：长期财务议题。\n- 为什么现在的年轻人都不愿意结婚了？：婚育观念讨论。\n\n今日头条（卡片标注10分钟前）\n- 官方通报南京博物院事件：时政通报居首。\n- 男子钓鱼钓到“巨物”：猎奇画面内容。\n- 女子坚持健身10年身材逆袭：励志前后对比。\n- 我国成功发射一箭12星：航天发射进展。\n- 老人坚持20年为环卫工送早餐：正能量故事。\n\n抖音热点（卡片标注10分钟前）\n- 男子在高速上倒车被扣12分：交通违法画面传播。\n- 女子网购羽绒服发现是“纸”做的：消费翻车视频。\n- 宝宝听到爸爸声音瞬间安静：萌娃治愈内容。\n- 男子钓鱼钓到“巨物”：猎奇画面内容。\n- 女子坚持健身10年身材逆袭：励志前后对比。\n\n小红书阅读榜（REBANG 聚合，卡片显示更新时间为1天前，明显滞后于今早，慎用；这是阅读榜，不是小红书搜索热榜）\n- 恭喜🎉我们结婚啦！婚礼那天的快乐瞬间：浏览1.2w / 点赞6.2w / 评论118 / 收藏1.1w。\n- 28岁裸辞后，我在洱海边开了一家小民宿：浏览2.3w / 点赞1.8w / 评论892 / 收藏3.4w。\n- 冬天一定要去一次哈尔滨！冰雪大世界太震撼了：浏览3.1w / 点赞2.5w / 评论1204 / 收藏2.8w。\n- 宝宝辅食添加顺序表，新手妈妈直接抄作业：浏览1.8w / 点赞3.2w / 评论567 / 收藏4.5w。\n- 租房改造|花500元把出租屋变成ins风小窝：浏览2.7w / 点赞1.9w / 评论743 / 收藏2.2w。\n\n## 国外热搜\n来源为 BBC News 热读/头条与谷歌趋势美国榜交叉，Reddit 帖子标题提取不完整，未纳入以免编造。\n- What to know about Epstein Files Transparency Act II and when files could be released：BBC热读第1，文件何时公开成焦点。\n- New Epstein files bill becomes law after US Congress overrides Trump veto：BBC头条，国会罕见推翻特朗普否决。\n- Analysis: Trump faces fresh Republican fury as Epstein backlash erupts again：BBC热读第3，共和党内部反弹再起。\n- Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing：商务部长因英伟达芯片走私听证被要求辞职。\n- Judge orders release of girl, 15, arrested after fatal New York subway attack：纽约地铁致命袭击案后续裁决。\n- US population grows at lowest rate since records began, as more people leave than enter：美国人口增速创纪录新低。\n- Sara Duterte ousted as Philippines vice-president and banned from politics：菲律宾副总统被罢免并禁从政。\n\n## 谷歌趋势\n地点选择器未见全球选项、默认美国，故以美国榜替代全球榜并明确标注；中国地区页面提示不支持/无数据，24小时与过去7天均拿不到。\n已筛掉体育比分/赛程等无信息量类别（24小时榜前12中占7条，过去7天榜前12中占3条），以下按页面顺序取筛后前5条。\n\n### 过去24小时（突发上升词，美国榜，页面更新2026/12/18 08:26）\n- epstein files\n  - 搜索量50万+，细分含 trump veto，推断与特朗普否决爱泼斯坦文件法案相关\n- tossi\n  - 搜索量5万+，细分含 tossi kalogeras sisters / tossi hair care，页面未说明具体事件\n- michael durrell\n  - 搜索量5万+，细分含 beverly hills 90210 / actor，页面未说明具体事件\n- fraudulent security clearances scheme charges\n  - 搜索量2万+，推断为安全许可欺诈指控新闻\n- is there a post credit scene in doomsday\n  - 搜索量2万+，推断为询问《Doomsday》是否有片尾彩蛋\n\n### 过去7天（持续热词，美国榜，页面更新2026/12/18 08:25–08:26）\n- doomsday\n  - 搜索量200万+，细分 avengers doomsday，推断漫威新片相关搜索持续走热\n- bucky irving\n  - 搜索量100万+，细分含 did bucky irving retire，页面未说明原因\n- lee majors\n  - 搜索量100万+，细分含 cause of death，页面未说明具体事件\n- punch the monkey\n  - 搜索量100万+，细分含 how did punch the monkey die，页面未说明具体事件\n- epstein files\n  - 搜索量50万+，细分含 epstein files transparency act 2 / trump veto，文件公开进程持续受关注",
+      "metrics": null,
+      "status": "ok",
+      "statusNote": null,
+      "fetchedAt": "2026-12-18T00:28:50.890Z",
+      "isPinned": false
+    },
+    {
+      "key": "site||2026-12-18",
+      "id": 323,
+      "category": "site",
+      "slot": "",
+      "pushDate": "2026-12-18",
+      "title": "网站日报 · 2026-12-18",
+      "summary": "昨日浏览 94",
+      "body": "网站日报 2026-12-17\n浏览量: 94\n收藏本站: 0（取消 0，净增 0）\n觉得有用: 0\n热门页面:\n1. 《如何用一天重启你的人生》 10次\n2. 《让人停不下来的视频，背后是五步心理套路》 7次\n3. 《如何像前1%的投资者那样思考：10年经验，15分钟讲完》 4次\n4. 《Dan Koe：2027年最赚钱的AI生意》 4次\n5. 《Anthropic联合创始人：明年AI的冲击感将提高十倍》 4次\n分渠道:\n直接访问: 访问 84 · 有效 14 · 激活 0 · 新访客 69 · 回访 7\n搜索: 访问 6 · 有效 3 · 激活 0 · 新访客 6 · 回访 0\nchatgptcom: 访问 4 · 有效 1 · 激活 0 · 新访客 2 · 回访 2\n7 日留存: 0%（2026-12-10 新访客 16 人，0 人有回访）",
+      "metrics": null,
+      "status": "ok",
+      "statusNote": null,
+      "fetchedAt": "2026-12-18T00:19:07.551Z",
+      "isPinned": false
+    },
     {
       "key": "wechat||2026-12-18",
       "id": 322,
@@ -6655,51 +6727,6 @@
       "status": "ok",
       "statusNote": null,
       "fetchedAt": "2026-11-24T01:34:37.614Z",
-      "isPinned": false
-    },
-    {
-      "key": "alerts|TSLA|2026-11-23",
-      "id": 128,
-      "category": "alerts",
-      "slot": "TSLA",
-      "pushDate": "2026-11-23",
-      "title": "异动提醒 · 特斯拉（TSLA）",
-      "summary": "TSLA +11.67%",
-      "body": "特斯拉现价 386.17 美元，单日 +11.67%（上个收盘 345.82 美元）。没有特斯拉自己的消息，涨的是大盘风险偏好回暖，纳指期货涨 7%。上周五它跌了 7.64%，今天开盘直接站上 374 美元。",
-      "metrics": null,
-      "status": "ok",
-      "statusNote": null,
-      "fetchedAt": "2026-11-23T14:40:51.932Z",
-      "isPinned": false
-    },
-    {
-      "key": "alerts|SPCX|2026-11-23",
-      "id": 127,
-      "category": "alerts",
-      "slot": "SPCX",
-      "pushDate": "2026-11-23",
-      "title": "异动提醒 · SpaceX（SPCX）",
-      "summary": "SPCX +9.05%",
-      "body": "SpaceX 现价 139.36 美元，单日 +9.05%（上个收盘 127.79 美元）。没有公司自己的消息，跟着 AI 板块和大盘一起反弹。上周五它跌了 7.69%，今天开盘直接跳到 140 美元上方。",
-      "metrics": null,
-      "status": "ok",
-      "statusNote": null,
-      "fetchedAt": "2026-11-23T14:40:51.892Z",
-      "isPinned": false
-    },
-    {
-      "key": "alerts|MU|2026-11-23",
-      "id": 126,
-      "category": "alerts",
-      "slot": "MU",
-      "pushDate": "2026-11-23",
-      "title": "异动提醒 · 美光（MU）",
-      "summary": "MU +14.91%",
-      "body": "美光现价 683.13 美元，单日 +14.91%（上个收盘 594.51 美元）。没有公司自己的新消息，涨的是黄仁勋复职带起的整个 AI 芯片板块，存储龙头跟着一起反弹。上周五它跌了 13.89%，今天开盘直接跳到 690 美元上方。",
-      "metrics": null,
-      "status": "ok",
-      "statusNote": null,
-      "fetchedAt": "2026-11-23T14:40:51.858Z",
       "isPinned": false
     }
   ]
