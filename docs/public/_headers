@@ -485,6 +485,12 @@
 /ai/trends/doubao-wechat-challenge/
   Cache-Control: public, max-age=0, must-revalidate
 
+/ai/trends/elad-gil-ai-10x-2027
+  Cache-Control: public, max-age=0, must-revalidate
+
+/ai/trends/elad-gil-ai-10x-2027/
+  Cache-Control: public, max-age=0, must-revalidate
+
 /ai/trends/f5-zenity-acquisition
   Cache-Control: public, max-age=0, must-revalidate
 
