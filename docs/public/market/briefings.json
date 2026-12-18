@@ -1,9 +1,24 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-18T08:00:14.507103Z",
+  "generatedAt": "2026-12-18T14:59:48.341730Z",
   "source": "mei-ri-tui-song",
   "count": 200,
   "items": [
+    {
+      "key": "alerts|MU|2026-12-18",
+      "id": 321,
+      "category": "alerts",
+      "slot": "MU",
+      "pushDate": "2026-12-18",
+      "title": "异动提醒 · 美光（MU）",
+      "summary": "MU -8.29%",
+      "body": "美光（MU）开盘跌 8.29%，现价 788.51 美元，昨收 859.81 美元。昨晚财报营收 636.1 亿美元、调整后 EPS 39.93 美元都超预期，但下季指引的环比增速从本季 17% 降到约 7%，毛利率指引 87% 与本季持平。市场担心内存周期见顶，盘后的跌幅直接延续到了开盘。",
+      "metrics": null,
+      "status": "ok",
+      "statusNote": null,
+      "fetchedAt": "2026-12-18T14:38:49.054Z",
+      "isPinned": false
+    },
     {
       "key": "gold|close|2026-12-18",
       "id": 327,
@@ -87,21 +102,6 @@
       "status": "ok",
       "statusNote": null,
       "fetchedAt": "2026-12-18T07:42:05.644Z",
-      "isPinned": false
-    },
-    {
-      "key": "alerts|MU|2026-12-18",
-      "id": 321,
-      "category": "alerts",
-      "slot": "MU",
-      "pushDate": "2026-12-18",
-      "title": "异动提醒 · 美光（MU）",
-      "summary": "MU +5.07%",
-      "body": "美光（MU）现价 842.41 美元，单日涨 5.07%，昨收 801.79 美元。\n\n今天盘后发财报，市场提前在押。昨天苹果 85 亿美元的美国内存采购单已经把股价推了近 8%，今天芯片股整体还在涨，富国银行盘中降级也没压住。",
-      "metrics": null,
-      "status": "ok",
-      "statusNote": null,
-      "fetchedAt": "2026-12-18T01:31:01.119Z",
       "isPinned": false
     },
     {
