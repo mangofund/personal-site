@@ -1,9 +1,24 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-17T21:00:58.082135Z",
+  "generatedAt": "2026-12-17T23:59:49.621126Z",
   "source": "mei-ri-tui-song",
   "count": 200,
   "items": [
+    {
+      "key": "wechat||2026-12-18",
+      "id": 322,
+      "category": "wechat",
+      "slot": "",
+      "pushDate": "2026-12-18",
+      "title": "公众号数据 12月18日",
+      "summary": "需扫码登录",
+      "body": "公众号数据 12月18日\n\n今天是 2026年12月18日。公众号后台停在扫码页，需扫码登录，未能读取后台数据。本期不报数字，不用旧数顶替。\n\n请在本卡片上扫码登录 PRO的茶里芒果，并在手机上确认；登录完成后将自动拉取数据。",
+      "metrics": null,
+      "status": "blocked",
+      "statusNote": "需扫码登录",
+      "fetchedAt": "2026-12-17T23:57:23.773Z",
+      "isPinned": false
+    },
     {
       "key": "alerts|MU|2026-12-18",
       "id": 321,
@@ -6685,21 +6700,6 @@
       "status": "ok",
       "statusNote": null,
       "fetchedAt": "2026-11-23T14:40:51.858Z",
-      "isPinned": false
-    },
-    {
-      "key": "alerts|NVDA|2026-11-23",
-      "id": 125,
-      "category": "alerts",
-      "slot": "NVDA",
-      "pushDate": "2026-11-23",
-      "title": "异动提醒 · 英伟达（NVDA）",
-      "summary": "NVDA +26.97%",
-      "body": "英伟达现价 159.38 美元，单日 +26.97%（上个收盘 125.53 美元）。董事会今早宣布恢复黄仁勋的 CEO 职务，立即生效；特朗普周日公开喊话要求复职。上周五刚跌 14.01%，今天直接反包，盘前一度冲到 167 美元。",
-      "metrics": null,
-      "status": "ok",
-      "statusNote": null,
-      "fetchedAt": "2026-11-23T14:40:51.806Z",
       "isPinned": false
     }
   ]
