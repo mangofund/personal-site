@@ -1952,6 +1952,12 @@
 /thinking/society/
   Cache-Control: public, max-age=0, must-revalidate
 
+/thinking/society/kaoyan-347
+  Cache-Control: public, max-age=0, must-revalidate
+
+/thinking/society/kaoyan-347/
+  Cache-Control: public, max-age=0, must-revalidate
+
 /thinking/society/liang-jiecai
   Cache-Control: public, max-age=0, must-revalidate
 

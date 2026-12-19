@@ -53,20 +53,24 @@ onUnmounted(() => { if (hcStop) hcStop() })
 <!-- LATEST-START:以下由 scripts/gen-seo.mjs 构建时自动生成,勿手工改 -->
     <div class="home-head">
       <h1>最新文章</h1>
-      <nav class="home-topics" aria-label="文章栏目"><a class="home-topic" href="/archive?category=AI">AI<span>102</span></a><a class="home-topic" href="/indicators/institutional-indicators">指标<span>2</span></a><a class="home-topic" href="/investment/">投资<span>42</span></a><a class="home-topic" href="/thinking/">思考<span>8</span></a><a class="home-topic is-all" href="/archive">全部 154 篇 →</a></nav>
+      <nav class="home-topics" aria-label="文章栏目"><a class="home-topic" href="/archive?category=AI">AI<span>102</span></a><a class="home-topic" href="/indicators/institutional-indicators">指标<span>2</span></a><a class="home-topic" href="/investment/">投资<span>42</span></a><a class="home-topic" href="/thinking/">思考<span>9</span></a><a class="home-topic is-all" href="/archive">全部 155 篇 →</a></nav>
     </div>
     <div class="article-list latest-grid">
     <div class="home-carousel" data-carousel>
       <div class="hc-stage">
-        <a class="hc-slide is-active" href="/ai/trends/elad-gil-ai-10x-2027"><img class="hc-img" src="/images/2026-12-18-elad-gil-ai-10x-2027-cover-scrapbook.jpg" alt="Elad Gil：2027年AI加速十倍" loading="eager" fetchpriority="high" decoding="async" /></a>
+        <a class="hc-slide is-active" href="/thinking/society/kaoyan-347"><img class="hc-img" src="/images/kaoyan-347/cover.jpg" alt="347万人今天考研，复旦研究生新生已是本科生的2.68倍" loading="eager" fetchpriority="high" decoding="async" /></a>
+        <a class="hc-slide" href="/ai/trends/elad-gil-ai-10x-2027"><img class="hc-img" src="/images/2026-12-18-elad-gil-ai-10x-2027-cover-scrapbook.jpg" alt="Elad Gil：2027年AI加速十倍" loading="lazy" decoding="async" /></a>
         <a class="hc-slide" href="/ai/trends/tech-credit"><img class="hc-img" src="/images/tech-credit/cover.jpg" alt="AI 时代的新技术债务：今天能做的事，留给两个月后的模型" loading="lazy" decoding="async" /></a>
-        <a class="hc-slide" href="/ai/trends/anthropic-jack-clark-10x-2027"><img class="hc-img" src="/images/2026-12-17-anthropic-10x-cover-photo.jpg" alt="Anthropic联合创始人：明年AI的冲击感将提高十倍" loading="lazy" decoding="async" /></a>
         <button class="hc-arrow hc-prev" type="button" aria-label="上一篇">‹</button>
         <button class="hc-arrow hc-next" type="button" aria-label="下一篇">›</button>
         <div class="hc-dots"><button class="hc-dot is-active" type="button" aria-label="第 1 篇"></button><button class="hc-dot" type="button" aria-label="第 2 篇"></button><button class="hc-dot" type="button" aria-label="第 3 篇"></button></div>
       </div>
       <div class="hc-panels">
-        <a class="hc-panel is-active" href="/ai/trends/elad-gil-ai-10x-2027">
+        <a class="hc-panel is-active" href="/thinking/society/kaoyan-347">
+          <span class="article-card-meta"><span class="article-card-cat">思考</span><time datetime="2026-12-19">2026.12.19</time></span>
+          <strong>347万人今天考研，复旦研究生新生已是本科生的2.68倍</strong><small>2027年考研报名347万人，比去年多4万，离2023年474万峰值还少127万。复旦2026级研究生新生13664人，是本科生的2.68倍。扩招成不成功，不看人数，看毕业生能不能解决更复杂的问题。</small>
+        </a>
+        <a class="hc-panel" href="/ai/trends/elad-gil-ai-10x-2027">
           <span class="article-card-meta"><span class="article-card-cat">AI</span><time datetime="2026-12-18">2026.12.18</time></span>
           <strong>Elad Gil：2027年AI加速十倍</strong><small>Elad Gil 12月17日发长文预测2027年AI加速十倍：能力指数增长、传播和部署线性增长，世界分成99%、1%和0.0001%三层，智能体群与弱RSI是主线。</small>
         </a>
@@ -74,19 +78,15 @@ onUnmounted(() => { if (hcStop) hcStop() })
           <span class="article-card-meta"><span class="article-card-cat">AI</span><time datetime="2026-12-17">2026.12.17</time></span>
           <strong>AI 时代的新技术债务：今天能做的事，留给两个月后的模型</strong><small>Claude Code 负责人 Boris Cherny 12月17日提出技术信贷：工程师把功能推迟一两个月，等更强的模型。等待省下的成本盖过丢掉的商业价值才是策略，盖不过是拖延借口。</small>
         </a>
-        <a class="hc-panel" href="/ai/trends/anthropic-jack-clark-10x-2027">
-          <span class="article-card-meta"><span class="article-card-cat">AI</span><time datetime="2026-12-17">2026.12.17</time></span>
-          <strong>Anthropic联合创始人：明年AI的冲击感将提高十倍</strong><small>Jack Clark 12月15日说2027年AI的冲击感将是今年十倍，这十倍是体感不是指标；能核实的证据是Anthropic能力指数年增速从约15点升到约33点，METR独立评估测得1.9倍。</small>
-        </a>
       </div>
     </div>
+      <a class="article-card" href="/ai/trends/anthropic-jack-clark-10x-2027">
+        <img class="article-card-thumb" src="/images/2026-12-17-anthropic-10x-cover-photo.jpg" alt="Anthropic联合创始人：明年AI的冲击感将提高十倍" loading="lazy" decoding="async" />
+        <div class="article-card-body"><span class="article-card-meta"><span class="article-card-cat">AI</span><time datetime="2026-12-17">2026.12.17</time></span><strong>Anthropic联合创始人：明年AI的冲击感将提高十倍</strong></div>
+      </a>
       <a class="article-card" href="/ai/trends/fei-fei-li-patent-the-sun-open-science">
         <img class="article-card-thumb" src="/images/2026-12-16-feifei-open-science-cover-scrapbook.jpg" alt="李飞飞：你能给太阳申请专利吗？AI为什么必须保持开放科学" loading="lazy" decoding="async" />
         <div class="article-card-body"><span class="article-card-meta"><span class="article-card-cat">AI</span><time datetime="2026-12-16">2026.12.16</time></span><strong>李飞飞：你能给太阳申请专利吗？AI为什么必须保持开放科学</strong></div>
-      </a>
-      <a class="article-card" href="/ai/trends/openai-enterprise-ai-gap">
-        <img class="article-card-thumb" src="/images/2026-12-16-openai-enterprise-gap-cover-scrapbook.jpg" alt="头部企业AI用量是普通企业的8.1倍，半年前这个差距还是4.9倍" loading="lazy" decoding="async" />
-        <div class="article-card-body"><span class="article-card-meta"><span class="article-card-cat">AI</span><time datetime="2026-12-16">2026.12.16</time></span><strong>头部企业AI用量是普通企业的8.1倍，半年前这个差距还是4.9倍</strong></div>
       </a>
       <a class="article-card" href="/ai/trends/claude-search-surge">
         <img class="article-card-thumb" src="/images/claude-search-surge/fig01_gt_compare.png" alt="Claude 搜索热度是 OpenAI 的 13 倍？开发者为什么都在用 Claude" loading="lazy" decoding="async" />
@@ -98,12 +98,12 @@ onUnmounted(() => { if (hcStop) hcStop() })
       </a>
     </div>
     <ul class="latest-rows">
+      <li><a href="/ai/trends/openai-enterprise-ai-gap"><span class="latest-row-head"><span class="latest-row-title">头部企业AI用量是普通企业的8.1倍，半年前这个差距还是4.9倍</span><span class="latest-row-date">· <time datetime="2026-12-16">2026.12.16</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/2026-12-16-openai-enterprise-gap-cover-scrapbook.jpg" alt="头部企业AI用量是普通企业的8.1倍，半年前这个差距还是4.9倍" loading="lazy" decoding="async" /><span class="latest-row-desc">OpenAI 12 月 15 日的企业报告显示，2026 年 11 月前 10% 企业每名活跃用户的输出 Token 是普通企业的 8.1 倍，半年前还是 4.9 倍；智能体已占企业输出 Token 的 76%，企业竞争正从买模型转向改造工作流程。</span></span></a></li>
       <li><a href="/ai/trends/dan-koe-lucrative-ai-business-2027"><span class="latest-row-head"><span class="latest-row-title">Dan Koe：2027年最赚钱的AI生意</span><span class="latest-row-date">· <time datetime="2026-12-15">2026.12.15</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/2026-12-15-dan-koe-lucrative-ai-business-cover-scrapbook.jpg" alt="Dan Koe：2027年最赚钱的AI生意" loading="lazy" decoding="async" /><span class="latest-row-desc">Dan Koe 在 2026 年 11 月 3 日的 X 长文中说，2027 年一个人能做的最赚钱的 AI 生意，是成为自己或别人的「一人创意团队」：高盛预测创作者经济将从 2023 年的 2500 亿美元涨到 2027 年的 4800 亿美元，而抓住注意力、做内容，正在变成最值钱的技能。</span></span></a></li>
       <li><a href="/ai/trends/gpt-6-3-persistent-mode-cost"><span class="latest-row-head"><span class="latest-row-title">GPT-6.3额度翻了三倍，持续推理跑一天的账却贵了三倍</span><span class="latest-row-date">· <time datetime="2026-12-15">2026.12.15</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/2026-12-15-gpt63-persistent-cover-photo.jpg" alt="GPT-6.3额度翻了三倍，持续推理跑一天的账却贵了三倍" loading="lazy" decoding="async" /><span class="latest-row-desc">OpenAI 在 2026 年 12 月 11 日把 GPT-6.3 Astra 的订阅额度翻了三倍，还让持续推理模式在 API 里最长跑满 24 小时；但独立评测中持续推理的单任务成本是 Max 模式的 3.02 倍，得分反而低了 1.07 分。持续推理值不值这个价，要看任务能不能给它有效反馈，而不是看它跑了多久。</span></span></a></li>
       <li><a href="/investment/us-stocks/kobeissi-top1pct-investors"><span class="latest-row-head"><span class="latest-row-title">如何像前1%的投资者那样思考：10年经验，15分钟讲完</span><span class="latest-row-date">· <time datetime="2026-12-14">2026.12.14</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/kobeissi-top1pct-investors/cover.jpg" alt="如何像前1%的投资者那样思考：10年经验，15分钟讲完" loading="lazy" decoding="async" /><span class="latest-row-desc">近90%的主动基金15年没跑赢标普500。Kobeissi Letter 用10年经验拆解前1%投资者的框架：交易预期、盯债券市场、用概率和风险收益比管理仓位。</span></span></a></li>
       <li><a href="/ai/trends/smart-driving-subscription"><span class="latest-row-head"><span class="latest-row-title">智能辅助驾驶收费为什么这么难？</span><span class="latest-row-date">· <time datetime="2026-12-14">2026.12.14</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/2026-12-14-zhijia-shoufei-cover-photo.jpg" alt="智能辅助驾驶收费为什么这么难？" loading="lazy" decoding="async" /><span class="latest-row-desc">小鹏宣布2027年二季度起图灵AI智驾向全球新购车用户收费订阅；蔚来约4万辆二手车中常态付费用户约8000人，渗透率接近20%。智驾收费难在价值未形成付费依赖、L2责任未随收费转移。</span></span></a></li>
       <li><a href="/investment/us-stocks/nvidia-vera-rubin-lease"><span class="latest-row-head"><span class="latest-row-title">黄仁勋改变英伟达卖芯片的方式：Vera Rubin 只租不卖，AI 算力生意要变天了</span><span class="latest-row-date">· <time datetime="2026-12-11">2026.12.11</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/2026-12-11-nvidia-vera-rubin-lease-cover-shitu.jpg" alt="黄仁勋改变英伟达卖芯片的方式：Vera Rubin 只租不卖，AI 算力生意要变天了" loading="lazy" decoding="async" /><span class="latest-row-desc">12月10日，黄仁勋向国会提交声明：从 Vera Rubin 开始，英伟达向区域云服务商只租不卖，保留设备所有权。过去卖的是芯片，现在要掌握芯片背后的使用权。</span></span></a></li>
-      <li><a href="/ai/trends/qwen4-lookatmyquant"><span class="latest-row-head"><span class="latest-row-title">变天？350亿参数大模型，只需要3.5GB内存？本地AI大模型门槛正在极速降低！</span><span class="latest-row-date">· <time datetime="2026-12-11">2026.12.11</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/qwen4-lookatmyquant/cover.jpg" alt="变天？350亿参数大模型，只需要3.5GB内存？本地AI大模型门槛正在极速降低！" loading="lazy" decoding="async" /><span class="latest-row-desc">Qwen4-35B-A3B 经 LookAtMyQuant 压到 3.5GB 峰值内存，但速度数是插值估算、测试是开发者自述，真正值得记住的是内存与存储的分工变了。</span></span></a></li>
     </ul>
     <!-- LATEST-END -->
   </section>
