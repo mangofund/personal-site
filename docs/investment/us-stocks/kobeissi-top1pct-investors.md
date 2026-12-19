@@ -4,6 +4,7 @@ title: "如何像前1%的投资者那样思考：10年经验，15分钟讲完"
 description: "近90%的主动基金15年没跑赢标普500。Kobeissi Letter 用10年经验拆解前1%投资者的框架：交易预期、盯债券市场、用概率和风险收益比管理仓位。"
 keywords: Kobeissi Letter, 投资, 标普500, 债券市场, 风险收益比
 date: 2026.12.14
+updated: 2026-12-19
 category: 投资
 tags: [投资, 美股, Kobeissi Letter, 概率思考]
 draft: false
@@ -242,6 +243,11 @@ Adobe（$ADBE）12 月 9 日的财报，是这个基本但重要概念的教科�
 如果你有兴趣接收我们的付费每日分析，可以在这里加入我们的服务。
 
 关注我们 @KobeissiLetter，获取更多内容。
+
+## 续读
+
+- [如何精通金钱的游戏](/investment/us-stocks/how-to-master-the-game-of-money)：顶尖投资者靠流程而不是预测，这篇把流程落成一年一天的财富日和一页操作手册。
+- [机构指标](/indicators/institutional-indicators)：文中说要盯债券市场和机构动向，这页每天更新机构与对冲基金在看的指标读数。
 
 ## 版权声明
 
