@@ -515,6 +515,12 @@
 /ai/trends/gpt6-quantum-gravity/
   Cache-Control: public, max-age=0, must-revalidate
 
+/ai/trends/greg-isenberg-one-person-ios-app
+  Cache-Control: public, max-age=0, must-revalidate
+
+/ai/trends/greg-isenberg-one-person-ios-app/
+  Cache-Control: public, max-age=0, must-revalidate
+
 /ai/trends/gta-6-first-day-sales
   Cache-Control: public, max-age=0, must-revalidate
 
