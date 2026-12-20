@@ -2380,7 +2380,7 @@ export const GOLD_SERIES: GoldSeriesPoint[] = [
       "chgPct": -0.45
     },
     "intl": {
-      "price": 3657.75,
+      "price": 3657.85,
       "chgPct": -1.0
     },
     "yields": {
@@ -2418,12 +2418,12 @@ export const GOLD_SERIES: GoldSeriesPoint[] = [
     },
     "crypto": {
       "btc": {
-        "price": 47325.2,
-        "chg24Pct": 5.47
+        "price": 46467,
+        "chg24Pct": -1.64
       },
       "eth": {
-        "price": 1573.13,
-        "chg24Pct": 9.97
+        "price": 1544,
+        "chg24Pct": -1.24
       }
     },
     "sentiment": {
@@ -2436,8 +2436,8 @@ export const GOLD_SERIES: GoldSeriesPoint[] = [
         "chgPct": -14.67
       },
       "sp500": {
-        "fwdPE": 16.6,
-        "fwdEPS": 424.49
+        "fwdPE": 16.9,
+        "fwdEPS": 425.8
       }
     }
   }
