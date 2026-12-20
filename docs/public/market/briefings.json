@@ -1,9 +1,24 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-19T07:59:39.813319Z",
+  "generatedAt": "2026-12-19T23:59:39.126385Z",
   "source": "mei-ri-tui-song",
   "count": 200,
   "items": [
+    {
+      "key": "wechat||2026-12-20",
+      "id": 334,
+      "category": "wechat",
+      "slot": "",
+      "pushDate": "2026-12-20",
+      "title": "公众号数据 12月20日",
+      "summary": "需扫码登录",
+      "body": "公众号数据 12月20日\n\n今天是 2026-12-20。公众号后台停在扫码登录页，需扫码登录，本期未读到后台数据，未编造数字、未用旧数顶替。\n\n请在本卡片上扫码登录并在手机上确认，登录完成后将自动拉取数据。",
+      "metrics": null,
+      "status": "blocked",
+      "statusNote": "需扫码登录",
+      "fetchedAt": "2026-12-19T23:56:30.060Z",
+      "isPinned": false
+    },
     {
       "key": "gold|close|2026-12-19",
       "id": 333,
@@ -6911,21 +6926,6 @@
       "status": "ok",
       "statusNote": null,
       "fetchedAt": "2026-11-25T01:37:24.311Z",
-      "isPinned": false
-    },
-    {
-      "key": "alerts|NBIS|2026-11-24",
-      "id": 137,
-      "category": "alerts",
-      "slot": "NBIS",
-      "pushDate": "2026-11-24",
-      "title": "异动提醒 · Nebius（NBIS）",
-      "summary": "NBIS -5.61%",
-      "body": "Nebius（NBIS）现价 $92.31，单日 -5.61%，上个收盘 $97.80。昨天 AI 云厂商跟着英伟达一起大涨，今天同批回落，CoreWeave、IREN 也都跌了 5% 上下。还是同一件事：昨天涨太快，今天获利了结。",
-      "metrics": null,
-      "status": "ok",
-      "statusNote": null,
-      "fetchedAt": "2026-11-24T14:39:19.584Z",
       "isPinned": false
     }
   ]
