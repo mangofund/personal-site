@@ -1,7 +1,7 @@
 // 机构指标：35 个指标（S 级 21、A 级 14；核实于 2026-12-01，按机构指标空间 2026-12-02 精简结果同步；2026-12-03 新增聪明钱 4 项，与空间一致）
 // 数据来源：~/workspace/research_notes/institutional-indicators-buy-sell-20261201-0954/report.md
 // 逐项照搬报告；报告未给当前读数的项 reading 为 null，不编数。
-// 读数随每日 08:30 机构指标简报更新，最新刷新 2026-12-19，非实时。
+// 读数随每日 08:30 机构指标简报更新，最新刷新 2026-12-20，非实时。
 // 本文件只作静态数据，不联网。
 
 export type IndicatorGroupCode =
@@ -59,20 +59,20 @@ export interface SnapshotReading {
 export const SNAPSHOT_READINGS: SnapshotReading[] = [
   { label: 'VIX', value: '17.39', note: '12月18日收盘' },
   { label: '高收益利差', value: '约 3.71%', note: '12月17日' },
-  { label: '2s10s', value: '+18bp', note: '12月17日，正斜率' },
-  { label: '10 年实际利率', value: '2.86%', note: '12月17日' },
+  { label: '2s10s', value: '+17bp', note: '12月18日，正斜率' },
+  { label: '10 年实际利率', value: '2.84%', note: '12月18日' },
   { label: '净流动性', value: '5.89 万亿美元', note: '12月16日' },
   { label: '美银调查现金', value: '3.6%', note: '11月，逆向卖出信号' },
   { label: '前瞻市盈率', value: '16.9 倍', note: '12月18日，FactSet' },
-  { label: '前瞻 EPS', value: '424.5 美元', note: '12月11日，FactSet' },
+  { label: '前瞻 EPS', value: '425.8 美元', note: '12月18日，FactSet' },
   { label: 'CAPE', value: '约 39.4', note: '11月' },
   { label: 'NFCI', value: '−0.433', note: '截至12月11日当周' },
   { label: '初请 4 周均值', value: '18.7 万', note: '截至12月12日当周' },
   { label: '美元指数', value: '约 106.44', note: '12月18日' }
 ]
 
-// 今日简报（2026-12-19 快照值，与机构指标空间一致）
-export const BRIEFING_DATE = '2026-12-19'
+// 今日简报（2026-12-20 快照值，与机构指标空间一致）
+export const BRIEFING_DATE = '2026-12-20'
 export const BRIEFING_SIGNALS: string[] = [
   'VIX 17.39（12月18日收盘，-14.67%），VIX/VIX3M 0.86 升水未倒挂。',
   '高收益利差 3.71%（12月17日），收窄 18bp，仍在 3–5% 正常区间。',
@@ -82,7 +82,7 @@ export const BRIEFING_SIGNALS: string[] = [
 ]
 export const BRIEFING_TRIGGER =
   '标普 12月18日收 7,301.33，仍低于 200 日线；VIX 两日大跌、HY 利差收窄 18bp，但恐贪仍在恐惧区，状态维持中性，期限结构升水未倒挂。'
-export const BRIEFING_COPY = `机构指标简报 · 2026年12月19日
+export const BRIEFING_COPY = `机构指标简报 · 2026年12月20日
 状态：中性
 - VIX 17.39（12月18日收盘，-14.67%），VIX/VIX3M 0.86 升水未倒挂。
 - 高收益利差 3.71%（12月17日），收窄 18bp，仍在 3–5% 正常区间。
@@ -355,8 +355,8 @@ export const INSTITUTIONAL_INDICATOR_ENTRIES_CREDIT: InstitutionalIndicatorEntry
     name: '2s10s 收益率曲线',
     signal: '10 年期减 2 年期国债收益率，反映增长与政策预期；倒挂意味着市场预期增长走弱、美联储将降息。',
     trigger: '低于 0（倒挂）为衰退风险，领先 6–24 个月，1955 年以来每次美国衰退前都倒挂过。真正的行动信号是倒挂后重新陡峭化——衰退通常在曲线解除倒挂、美联储降息后到来。2s10s 与 3m10y 同时倒挂为更强信号。',
-    reading: '+18bp',
-    readingDate: '2026年12月17日',
+    reading: '+17bp',
+    readingDate: '2026年12月18日',
     source: 'FRED T10Y2Y（免费，每日）；财政部每日收益率曲线',
     sourceUrl: 'https://fred.stlouisfed.org/series/T10Y2Y',
     sourceNote: null,
@@ -389,8 +389,8 @@ export const INSTITUTIONAL_INDICATOR_ENTRIES_CREDIT: InstitutionalIndicatorEntry
     name: '实际收益率（10 年期 TIPS）',
     signal: '经通胀调整的无风险回报；股票的贴现率，也是黄金的机会成本（黄金不付息）。',
     trigger: '实际收益率上升为股票（尤其长久期成长股）去估值、黄金承压；下降则支撑两者。没有单一阈值，看方向与水平，相对 ERP（见估值组）一起读。',
-    reading: '2.86%',
-    readingDate: '2026年12月17日',
+    reading: '2.84%',
+    readingDate: '2026年12月18日',
     source: 'FRED DFII10（免费，每日）；财政部每日实际收益率曲线',
     sourceUrl: 'https://fred.stlouisfed.org/series/DFII10',
     sourceNote: null,
@@ -665,7 +665,7 @@ export const INSTITUTIONAL_INDICATOR_ENTRIES_VALUATION: InstitutionalIndicatorEn
     name: '标普 500 前瞻 12 个月市盈率 + 前瞻 EPS',
     signal: '价格 ÷ 未来 12 个月共识 EPS，市场为明年盈利付的价格。',
     trigger: '与自身历史比，不看绝对值：5 年均值约 20.0 倍，10 年均值约 18.7–19.1 倍。高于 22 倍为拉伸（2025 年峰值）；低于 17–18 倍为低于 10 年均值、相对便宜。前瞻 EPS 上升而市盈率下降为去估值（风险溢价上升），本身不是买入机会。',
-    reading: '前瞻市盈率 16.9 倍（12月18日）；前瞻 EPS 424.5 美元（12月11日）',
+    reading: '前瞻市盈率 16.9 倍（12月18日）；前瞻 EPS 425.8 美元（12月18日）',
     readingDate: '2026年12月18日',
     source: 'FactSet Earnings Insight（免费每周 PDF：headline 市盈率、前瞻 EPS、增速）；标普道琼斯指数（免费摘要）；完整共识数据付费',
     sourceUrl: null,
