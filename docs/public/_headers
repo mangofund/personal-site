@@ -689,6 +689,12 @@
 /ai/trends/riemann-second-proof/
   Cache-Control: public, max-age=0, must-revalidate
 
+/ai/trends/satya-nadella-fire-extinguisher-cyber
+  Cache-Control: public, max-age=0, must-revalidate
+
+/ai/trends/satya-nadella-fire-extinguisher-cyber/
+  Cache-Control: public, max-age=0, must-revalidate
+
 /ai/trends/sergey-brin-return-google-ai
   Cache-Control: public, max-age=0, must-revalidate
 
