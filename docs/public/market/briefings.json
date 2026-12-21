@@ -1,9 +1,94 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-21T01:59:30.996660Z",
+  "generatedAt": "2026-12-21T07:59:35.926709Z",
   "source": "mei-ri-tui-song",
   "count": 200,
   "items": [
+    {
+      "key": "gold|close|2026-12-21",
+      "id": 345,
+      "category": "gold",
+      "slot": "close",
+      "pushDate": "2026-12-21",
+      "title": "收盘金价 · 12月21日",
+      "summary": "国内金价 790.87 元/克、国际 3,667 美元/盎司（盘中价）",
+      "body": "📉 收盘金价 · 12月21日\n- 国内金价：790.87 元/克（+0.0%）\n- 黄金9999：792.00 元/克（-0.1%）\n- 国际黄金：3,667 美元/盎司（+0.3%，盘中价）\n- 美债利率：短期 3个月 4.42%（+2bp）、2年期 4.81%（0bp）；中期 5年期 4.82%（0bp）、10年期 4.98%（-1bp）；长期 30年期 5.37%（-1bp）；2s10s 利差 17bp\n- 防御性股票：BRKB 576.17 美元（+1.7%）、COST 1,041.02 美元（+2.1%）\n- 加密货币：BTC 46,064 美元（24小时 -0.8%）、ETH 1,522 美元（24小时 -1.5%）\n- 市场情绪：恐贪指数 40（恐惧）、VIX 17.39（-14.7%）；标普500 前瞻市盈率 16.9倍（偏低）、前瞻EPS 425.8美元\n基准价仅供参考，不等于悦黄金、粤鹏金条的产品买卖价。",
+      "metrics": {
+        "domestic": {
+          "price": 790.87,
+          "chgPct": 0.01
+        },
+        "au9999": {
+          "price": 792.0,
+          "chgPct": -0.06
+        },
+        "intl": {
+          "price": 3667.05,
+          "chgPct": 0.27
+        },
+        "yields": {
+          "m3": {
+            "pct": 4.42,
+            "bp": 2
+          },
+          "y2": {
+            "pct": 4.81,
+            "bp": 0
+          },
+          "y5": {
+            "pct": 4.82,
+            "bp": 0
+          },
+          "y10": {
+            "pct": 4.98,
+            "bp": -1
+          },
+          "y30": {
+            "pct": 5.37,
+            "bp": -1
+          },
+          "spread2s10sBp": 17
+        },
+        "stocks": {
+          "brkb": {
+            "price": 576.17,
+            "chgPct": 1.69
+          },
+          "cost": {
+            "price": 1041.02,
+            "chgPct": 2.09
+          }
+        },
+        "crypto": {
+          "btc": {
+            "price": 46064,
+            "chg24Pct": -0.84
+          },
+          "eth": {
+            "price": 1522,
+            "chg24Pct": -1.46
+          }
+        },
+        "sentiment": {
+          "fearGreed": {
+            "value": 40,
+            "label": "恐惧"
+          },
+          "vix": {
+            "value": 17.39,
+            "chgPct": -14.67
+          },
+          "sp500": {
+            "fwdPE": 16.9,
+            "fwdEPS": 425.8
+          }
+        }
+      },
+      "status": "ok",
+      "statusNote": null,
+      "fetchedAt": "2026-12-21T07:41:11.352Z",
+      "isPinned": false
+    },
     {
       "key": "wechat||2026-12-21",
       "id": 340,
@@ -7063,21 +7148,6 @@
       "status": "ok",
       "statusNote": null,
       "fetchedAt": "2026-11-25T15:41:21.190Z",
-      "isPinned": false
-    },
-    {
-      "key": "alerts|NVDA|2026-11-25",
-      "id": 150,
-      "category": "alerts",
-      "slot": "NVDA",
-      "pushDate": "2026-11-25",
-      "title": "异动提醒 · 英伟达（NVDA）",
-      "summary": "NVDA -8.5%",
-      "body": "英伟达（NVDA）现报 $142.19，单日 -8.5%，上收 $155.38。周一黄仁勋复职拉了 31%，周二回吐 6%，今天继续跌。AI 抛售还在加码，通胀数据偏热，市场基本认定美联储 12 月要加息。",
-      "metrics": null,
-      "status": "ok",
-      "statusNote": null,
-      "fetchedAt": "2026-11-25T15:41:21.151Z",
       "isPinned": false
     }
   ]
