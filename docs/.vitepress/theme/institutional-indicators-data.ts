@@ -1,7 +1,7 @@
 // 机构指标：35 个指标（S 级 21、A 级 14；核实于 2026-12-01，按机构指标空间 2026-12-02 精简结果同步；2026-12-03 新增聪明钱 4 项，与空间一致）
 // 数据来源：~/workspace/research_notes/institutional-indicators-buy-sell-20261201-0954/report.md
 // 逐项照搬报告；报告未给当前读数的项 reading 为 null，不编数。
-// 读数随每日 08:30 机构指标简报更新，最新刷新 2026-12-20，非实时。
+// 读数随每日 08:30 机构指标简报更新，最新刷新 2026-12-21，非实时。
 // 本文件只作静态数据，不联网。
 
 export type IndicatorGroupCode =
@@ -71,8 +71,8 @@ export const SNAPSHOT_READINGS: SnapshotReading[] = [
   { label: '美元指数', value: '约 106.44', note: '12月18日' }
 ]
 
-// 今日简报（2026-12-20 快照值，与机构指标空间一致）
-export const BRIEFING_DATE = '2026-12-20'
+// 今日简报（2026-12-21 快照值，与机构指标空间一致）
+export const BRIEFING_DATE = '2026-12-21'
 export const BRIEFING_SIGNALS: string[] = [
   'VIX 17.39（12月18日收盘，-14.67%），VIX/VIX3M 0.86 升水未倒挂。',
   '高收益利差 3.71%（12月17日），收窄 18bp，仍在 3–5% 正常区间。',
@@ -82,7 +82,7 @@ export const BRIEFING_SIGNALS: string[] = [
 ]
 export const BRIEFING_TRIGGER =
   '标普 12月18日收 7,301.33，仍低于 200 日线；VIX 两日大跌、HY 利差收窄 18bp，但恐贪仍在恐惧区，状态维持中性，期限结构升水未倒挂。'
-export const BRIEFING_COPY = `机构指标简报 · 2026年12月20日
+export const BRIEFING_COPY = `机构指标简报 · 2026年12月21日
 状态：中性
 - VIX 17.39（12月18日收盘，-14.67%），VIX/VIX3M 0.86 升水未倒挂。
 - 高收益利差 3.71%（12月17日），收窄 18bp，仍在 3–5% 正常区间。
@@ -478,8 +478,8 @@ export const INSTITUTIONAL_INDICATOR_ENTRIES_POSITIONING: InstitutionalIndicator
     name: 'ETF 资金流（SPY、QQQ、HYG、GLD）',
     signal: '钱实际去了哪里：申购 / 赎回即需求。HYG 流出为信用风险规避；GLD 流向为黄金需求。',
     trigger: 'SPY / QQQ 持续流入为风险偏好确认；抛售中 SPY / QQQ 大额赎回为投降或去杠杆；HYG 单日 / 单周赎回超过约 2% 资产规模且 OAS 走阔为信用压力；GLD 赎回而金价下跌为动量清盘。看 4 周趋势相对资产规模占比，单日是噪音。',
-    reading: 'SPY −61 亿、QQQ +17 亿、HYG +6.2 亿、GLD −0.7 亿美元',
-    readingDate: '截至2026年12月11日当周',
+    reading: 'SPY +266 亿、QQQ +37 亿、HYG +2.5 亿、GLD +6.7 亿美元',
+    readingDate: '截至2026年12月18日当周',
     source: 'ETF.com 每周资金流（免费）；ETFIQ 每日（免费）；发行人每日份额数据（免费）；详细 EPFR / Lipper 数据付费',
     sourceUrl: null,
     sourceNote: 'ETF.com 每周资金流',
@@ -772,7 +772,7 @@ export const INSTITUTIONAL_INDICATOR_ENTRIES_GOLD: InstitutionalIndicatorEntry[]
     name: 'GLD ETF 持仓 / 资金流',
     signal: '实物支持 ETF 的需求（约占投资需求三分之一）；每日持仓是最快的资金流读数。',
     trigger: 'GLD 持仓上升 + 流入为投资需求支撑价格；持仓下降 + 流出为清盘压力。',
-    reading: 'GLD 持仓 1,024.96 吨',
+    reading: 'GLD 持仓 1,039.21 吨',
     readingDate: '2026年12月18日',
     source: 'SPDR Gold Shares（ssga.com，免费每日持仓）；ETF.com / ETFIQ 资金流（免费）',
     sourceUrl: null,
