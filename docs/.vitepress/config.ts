@@ -796,9 +796,6 @@ export default defineConfig({
   },
 
   head: [
-    // 会话内关掉顶栏滚动条后，首屏绘制前就藏起来，避免闪一下。
-    ['script', {}, `try{if(sessionStorage.getItem('mangofund:ticker-dismissed')==='1')document.documentElement.dataset.tickerDismissed='1'}catch(e){}`],
-
     // 字体使用 macOS 原生 SF Pro / PingFang SC / SF Mono 栈，零外链延迟。
 
     // RSS 订阅入口

@@ -11,7 +11,6 @@ import UsefulButton from './components/UsefulButton.vue'
 import RelatedArticles from './components/RelatedArticles.vue'
 import FollowButton from './components/FollowButton.vue'
 import UpdateBanner from './components/UpdateBanner.vue'
-import SiteTicker from './components/SiteTicker.vue'
 import LangSwitch from './components/LangSwitch.vue'
 import WechatNav from './components/WechatNav.vue'
 import sidebarArticles from '../../public/articles.json'
@@ -449,7 +448,7 @@ function setupSidebarThumbs(router: Router): void {
 export default {
   extends: DefaultTheme,
   Layout: () => h(DefaultTheme.Layout, null, {
-    'layout-top': () => [h(SiteTicker), h(UpdateBanner), h(ShareRail)],
+    'layout-top': () => [h(UpdateBanner), h(ShareRail)],
     'doc-footer-before': () => [h(ArticleFaq), h(RelatedArticles), h(UsefulButton), h(ShareBar), h(Twikoo)],
     'nav-bar-content-after': () => h(WechatNav)
   }),
