@@ -1,9 +1,24 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-21T07:59:35.926709Z",
+  "generatedAt": "2026-12-21T15:59:43.524224Z",
   "source": "mei-ri-tui-song",
   "count": 200,
   "items": [
+    {
+      "key": "alerts|NBIS|2026-12-21",
+      "id": 346,
+      "category": "alerts",
+      "slot": "NBIS",
+      "pushDate": "2026-12-21",
+      "title": "异动提醒 · Nebius Group（NBIS）",
+      "summary": "NBIS -5.42%",
+      "body": "Nebius Group（NBIS）现价 100.42 美元，单日跌 5.42%，过了 ±5% 这条线。\n\nCantor Fitzgerald 今天把它从增持降到中性，目标价从 182 美元砍到 125 美元。理由是数据中心容量上线拖延，Vineland 和宾夕法尼亚站点都卡着，四季度营收可能低于公司指引下限，2027 年 120 亿到 130 亿美元的营收目标也悬了。",
+      "metrics": null,
+      "status": "ok",
+      "statusNote": null,
+      "fetchedAt": "2026-12-21T15:39:00.776Z",
+      "isPinned": false
+    },
     {
       "key": "gold|close|2026-12-21",
       "id": 345,
@@ -7133,21 +7148,6 @@
       "status": "ok",
       "statusNote": null,
       "fetchedAt": "2026-11-26T01:36:25.020Z",
-      "isPinned": false
-    },
-    {
-      "key": "alerts|MU|2026-11-25",
-      "id": 146,
-      "category": "alerts",
-      "slot": "MU",
-      "pushDate": "2026-11-25",
-      "title": "异动提醒 · 美光（MU）",
-      "summary": "MU -10%",
-      "body": "美光（MU）现报 $562.54，单日 -10%，上收约 $630。今天标普 500 里跌得最狠的一只。周二刚跌了 11%，存储股今天继续被砸，AI 抛售里它处在风口上。",
-      "metrics": null,
-      "status": "ok",
-      "statusNote": null,
-      "fetchedAt": "2026-11-25T15:41:21.190Z",
       "isPinned": false
     }
   ]
