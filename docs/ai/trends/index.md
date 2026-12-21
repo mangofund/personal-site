@@ -11,6 +11,7 @@ updated: 2026-12-03
 ## 文章列表
 
 - [纳德拉：向纵火者买灭火器，AI攻防的新物理学](/ai/trends/satya-nadella-fire-extinguisher-cyber) · 2026.12.21
+- [2027年，人们将如何用AI赚钱](/ai/trends/draven-make-money-ai-2027) · 2026.12.21
 - [谢尔盖布林回到谷歌抢救AI，2019年退休后想在咖啡店研究物理学](/ai/trends/sergey-brin-return-google-ai) · 2026.12.21
 - [Greg Isenberg：一个人用AI智能体做到8000万美元](/ai/trends/greg-isenberg-one-person-ios-app) · 2026.12.20
 - [OpenAI周活12亿九成免费，3亿人每周问健康问题](/ai/trends/openai-pbc-impact-report-2026) · 2026.12.19
