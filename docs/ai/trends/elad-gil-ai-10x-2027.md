@@ -2,7 +2,7 @@
 image: /images/2026-12-18-elad-gil-ai-10x-2027-cover-scrapbook.jpg
 title: Elad Gil：2027年AI加速十倍
 date: 2026.12.18
-updated: 2026-12-20
+updated: 2026-12-22
 category: AI
 tags: [Elad Gil, AI预测, 智能体, RSI, 2027]
 description: Elad Gil 12月17日发长文预测2027年AI加速十倍：能力指数增长、传播和部署线性增长，世界分成99%、1%和0.0001%三层，智能体群与弱RSI是主线。
@@ -358,8 +358,9 @@ Gitlab 的 Sid Sijbrandij 有一个鼓舞人心的故事：他用 AI 以及定�
 
 ## 续读
 
-- [Anthropic联合创始人：明年AI的冲击感将提高十倍](/ai/trends/anthropic-jack-clark-10x-2027)：Elad Gil 说 2027 年加速十倍，Anthropic 联合创始人 Jack Clark 前两天也说冲击感提高十倍，两篇对照看。
-- [Dan Koe：2027年最赚钱的AI生意](/ai/trends/dan-koe-lucrative-ai-business-2027)：同样押注 2027，这篇从生意角度讲普通人能抓住什么机会。
+- [谢尔盖布林回到谷歌抢救AI，2019年退休后想在咖啡店研究物理学](/ai/trends/sergey-brin-return-google-ai)：退休后想研究物理学的布林回到谷歌，亲自下场抢救 AI。
+- [纳德拉：向纵火者买灭火器，AI攻防的新物理学](/ai/trends/satya-nadella-fire-extinguisher-cyber)：微软 CEO 纳德拉谈 AI 攻防的新物理学。
+- [2027年，人们将如何用AI赚钱](/ai/trends/draven-make-money-ai-2027)：同样押注 2027，这篇讲普通人怎么用 AI 赚钱。
 
 这类海外 AI 一手观点，PRO的茶里芒果 每周翻译更新。收藏本站，或在微信搜「PRO的茶里芒果」关注公众号，不错过下一篇。
 
