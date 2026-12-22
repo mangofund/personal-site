@@ -10,6 +10,7 @@ updated: 2026-12-03
 
 ## 文章列表
 
+- [我们正处在AI文艺复兴中间，普通人怎么从中赚钱](/ai/trends/codard-ai-renaissance-make-money) · 2026.12.22
 - [DeepSeek首次向普通用户收费，一句问答只要一到三分钱](/ai/trends/deepseek-pay-per-use) · 2026.12.22
 - [Jack Clark说奇点今年夏天已经开始，2027年会像把今年过十遍](/ai/trends/jack-clark-singularity-summer-2026) · 2026.12.22
 - [纳德拉：向纵火者买灭火器，AI攻防的新物理学](/ai/trends/satya-nadella-fire-extinguisher-cyber) · 2026.12.21

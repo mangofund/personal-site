@@ -449,6 +449,12 @@
 /ai/trends/cloudflare-search-for-agents/
   Cache-Control: public, max-age=0, must-revalidate
 
+/ai/trends/codard-ai-renaissance-make-money
+  Cache-Control: public, max-age=0, must-revalidate
+
+/ai/trends/codard-ai-renaissance-make-money/
+  Cache-Control: public, max-age=0, must-revalidate
+
 /ai/trends/congress-hearings-musk
   Cache-Control: public, max-age=0, must-revalidate
 
