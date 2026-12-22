@@ -1676,6 +1676,12 @@
 /investment/us-stocks/micron-buyback/
   Cache-Control: public, max-age=0, must-revalidate
 
+/investment/us-stocks/musk-spacex-trump-accounts-children
+  Cache-Control: public, max-age=0, must-revalidate
+
+/investment/us-stocks/musk-spacex-trump-accounts-children/
+  Cache-Control: public, max-age=0, must-revalidate
+
 /investment/us-stocks/nvidia-vera-rubin-lease
   Cache-Control: public, max-age=0, must-revalidate
 
