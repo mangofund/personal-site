@@ -10,6 +10,7 @@ updated: 2026-12-03
 
 ## 文章列表
 
+- [Jack Clark说奇点今年夏天已经开始，2027年会像把今年过十遍](/ai/trends/jack-clark-singularity-summer-2026) · 2026.12.22
 - [纳德拉：向纵火者买灭火器，AI攻防的新物理学](/ai/trends/satya-nadella-fire-extinguisher-cyber) · 2026.12.21
 - [2027年，人们将如何用AI赚钱](/ai/trends/draven-make-money-ai-2027) · 2026.12.21
 - [谢尔盖布林回到谷歌抢救AI，2019年退休后想在咖啡店研究物理学](/ai/trends/sergey-brin-return-google-ai) · 2026.12.21

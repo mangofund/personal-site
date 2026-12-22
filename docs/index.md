@@ -53,20 +53,24 @@ onUnmounted(() => { if (hcStop) hcStop() })
 <!-- LATEST-START:以下由 scripts/gen-seo.mjs 构建时自动生成,勿手工改 -->
     <div class="home-head">
       <h1>最新文章</h1>
-      <nav class="home-topics" aria-label="文章栏目"><a class="home-topic" href="/archive?category=AI">AI<span>107</span></a><a class="home-topic" href="/indicators/institutional-indicators">指标<span>2</span></a><a class="home-topic" href="/investment/">投资<span>42</span></a><a class="home-topic" href="/thinking/">思考<span>9</span></a><a class="home-topic is-all" href="/archive">全部 160 篇 →</a></nav>
+      <nav class="home-topics" aria-label="文章栏目"><a class="home-topic" href="/archive?category=AI">AI<span>108</span></a><a class="home-topic" href="/indicators/institutional-indicators">指标<span>2</span></a><a class="home-topic" href="/investment/">投资<span>42</span></a><a class="home-topic" href="/thinking/">思考<span>9</span></a><a class="home-topic is-all" href="/archive">全部 161 篇 →</a></nav>
     </div>
     <div class="article-list latest-grid">
     <div class="home-carousel" data-carousel>
       <div class="hc-stage">
-        <a class="hc-slide is-active" href="/ai/trends/draven-make-money-ai-2027"><img class="hc-img" src="/images/2026-12-21-draven-make-money-ai-2027-cover-scrapbook.jpg" alt="2027年，人们将如何用AI赚钱" loading="eager" fetchpriority="high" decoding="async" /></a>
+        <a class="hc-slide is-active" href="/ai/trends/jack-clark-singularity-summer-2026"><img class="hc-img" src="/images/2026-12-22-jack-clark-singularity-summer-2026-cover-scrapbook.jpg" alt="Jack Clark说奇点今年夏天已经开始，2027年会像把今年过十遍" loading="eager" fetchpriority="high" decoding="async" /></a>
+        <a class="hc-slide" href="/ai/trends/draven-make-money-ai-2027"><img class="hc-img" src="/images/2026-12-21-draven-make-money-ai-2027-cover-scrapbook.jpg" alt="2027年，人们将如何用AI赚钱" loading="lazy" decoding="async" /></a>
         <a class="hc-slide" href="/ai/trends/satya-nadella-fire-extinguisher-cyber"><img class="hc-img" src="/images/satya-nadella-fire-extinguisher-cyber/cover.jpg" alt="纳德拉：向纵火者买灭火器，AI攻防的新物理学" loading="lazy" decoding="async" /></a>
-        <a class="hc-slide" href="/ai/trends/sergey-brin-return-google-ai"><img class="hc-img" src="/images/2026-12-21-sergey-brin-return-google-ai-cover-scrapbook.jpg" alt="谢尔盖布林回到谷歌抢救AI，2019年退休后想在咖啡店研究物理学" loading="lazy" decoding="async" /></a>
         <button class="hc-arrow hc-prev" type="button" aria-label="上一篇">‹</button>
         <button class="hc-arrow hc-next" type="button" aria-label="下一篇">›</button>
         <div class="hc-dots"><button class="hc-dot is-active" type="button" aria-label="第 1 篇"></button><button class="hc-dot" type="button" aria-label="第 2 篇"></button><button class="hc-dot" type="button" aria-label="第 3 篇"></button></div>
       </div>
       <div class="hc-panels">
-        <a class="hc-panel is-active" href="/ai/trends/draven-make-money-ai-2027">
+        <a class="hc-panel is-active" href="/ai/trends/jack-clark-singularity-summer-2026">
+          <span class="article-card-meta"><span class="article-card-cat">AI</span><time datetime="2026-12-22">2026.12.22</time></span>
+          <strong>Jack Clark说奇点今年夏天已经开始，2027年会像把今年过十遍</strong><small>Anthropic联合创始人Jack Clark 2026年12月15日在伦敦说奇点基本上今年夏天已经开始；同日访谈称2027年体感像把今年过十遍，递归自我改进更可能在2027年变得可行，但人不该放手去做。</small>
+        </a>
+        <a class="hc-panel" href="/ai/trends/draven-make-money-ai-2027">
           <span class="article-card-meta"><span class="article-card-cat">AI</span><time datetime="2026-12-21">2026.12.21</time></span>
           <strong>2027年，人们将如何用AI赚钱</strong><small>draven认为2027年普通人用AI赚钱的机会在中间地带：高盛调查76%的小企业在用AI，只有14%用进核心业务。帮小商家解决回评价、写报价这类无聊问题，8个客户约6个月业余时间凑出第一个1万美元。</small>
         </a>
@@ -74,19 +78,15 @@ onUnmounted(() => { if (hcStop) hcStop() })
           <span class="article-card-meta"><span class="article-card-cat">AI</span><time datetime="2026-12-21">2026.12.21</time></span>
           <strong>纳德拉：向纵火者买灭火器，AI攻防的新物理学</strong><small>杰米·戴蒙把向头部AI实验室买网络防御比作「向纵火者买灭火器」，纳德拉接过话头：攻击者只需一个漏洞，防御方要堵全部漏洞及变体，补丁窗口从一周压到几分钟。他提三条主张：给防御方先手、降低防御税、为数字资产重设运行点。</small>
         </a>
-        <a class="hc-panel" href="/ai/trends/sergey-brin-return-google-ai">
-          <span class="article-card-meta"><span class="article-card-cat">AI</span><time datetime="2026-12-21">2026.12.21</time></span>
-          <strong>谢尔盖布林回到谷歌抢救AI，2019年退休后想在咖啡店研究物理学</strong><small>谢尔盖·布林2019年12月卸任，原想在咖啡店研究物理学，2023年却回到Gemini研发一线。布林占Alphabet总投票权25.3%，据金融时报报道已直接介入TPU芯片分配，皮查伊的权力边界被重新划定。</small>
-        </a>
       </div>
     </div>
+      <a class="article-card" href="/ai/trends/sergey-brin-return-google-ai">
+        <img class="article-card-thumb" src="/images/2026-12-21-sergey-brin-return-google-ai-cover-scrapbook.jpg" alt="谢尔盖布林回到谷歌抢救AI，2019年退休后想在咖啡店研究物理学" loading="lazy" decoding="async" />
+        <div class="article-card-body"><span class="article-card-meta"><span class="article-card-cat">AI</span><time datetime="2026-12-21">2026.12.21</time></span><strong>谢尔盖布林回到谷歌抢救AI，2019年退休后想在咖啡店研究物理学</strong></div>
+      </a>
       <a class="article-card" href="/ai/trends/greg-isenberg-one-person-ios-app">
         <img class="article-card-thumb" src="/images/greg-isenberg-one-person-ios-app/cover.jpg" alt="Greg Isenberg：一个人用AI智能体做到8000万美元" loading="lazy" decoding="async" />
         <div class="article-card-body"><span class="article-card-meta"><span class="article-card-cat">AI</span><time datetime="2026-12-20">2026.12.20</time></span><strong>Greg Isenberg：一个人用AI智能体做到8000万美元</strong></div>
-      </a>
-      <a class="article-card" href="/ai/trends/openai-pbc-impact-report-2026">
-        <img class="article-card-thumb" src="/images/2026-12-19-openai-pbc-impact-report-2026-cover-scrapbook.jpg" alt="OpenAI周活12亿九成免费，3亿人每周问健康问题" loading="lazy" decoding="async" />
-        <div class="article-card-body"><span class="article-card-meta"><span class="article-card-cat">AI</span><time datetime="2026-12-19">2026.12.19</time></span><strong>OpenAI周活12亿九成免费，3亿人每周问健康问题</strong></div>
       </a>
       <a class="article-card" href="/ai/trends/claude-search-surge">
         <img class="article-card-thumb" src="/images/claude-search-surge/fig01_gt_compare.png" alt="Claude 搜索热度是 OpenAI 的 13 倍？开发者为什么都在用 Claude" loading="lazy" decoding="async" />
@@ -98,12 +98,12 @@ onUnmounted(() => { if (hcStop) hcStop() })
       </a>
     </div>
     <ul class="latest-rows">
+      <li><a href="/ai/trends/openai-pbc-impact-report-2026"><span class="latest-row-head"><span class="latest-row-title">OpenAI周活12亿九成免费，3亿人每周问健康问题</span><span class="latest-row-date">· <time datetime="2026-12-19">2026.12.19</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/2026-12-19-openai-pbc-impact-report-2026-cover-scrapbook.jpg" alt="OpenAI周活12亿九成免费，3亿人每周问健康问题" loading="lazy" decoding="async" /><span class="latest-row-desc">OpenAI 12月17日发布首份公益影响报告：周活12亿、九成以上免费、3亿人每周问健康问题，2026年两次暂停前沿训练。报告证明了规模，却没披露收入、利润和付费人数。</span></span></a></li>
       <li><a href="/thinking/society/kaoyan-347"><span class="latest-row-head"><span class="latest-row-title">347万人今天考研，复旦研究生新生已是本科生的2.68倍</span><span class="latest-row-date">· <time datetime="2026-12-19">2026.12.19</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/kaoyan-347/cover.jpg" alt="347万人今天考研，复旦研究生新生已是本科生的2.68倍" loading="lazy" decoding="async" /><span class="latest-row-desc">2027年考研报名347万人，比去年多4万，离2023年474万峰值还少127万。复旦2026级研究生新生13664人，是本科生的2.68倍。扩招成不成功，不看人数，看毕业生能不能解决更复杂的问题。</span></span></a></li>
       <li><a href="/ai/trends/elad-gil-ai-10x-2027"><span class="latest-row-head"><span class="latest-row-title">Elad Gil：2027年AI加速十倍</span><span class="latest-row-date">· <time datetime="2026-12-18">2026.12.18</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/2026-12-18-elad-gil-ai-10x-2027-cover-scrapbook.jpg" alt="Elad Gil：2027年AI加速十倍" loading="lazy" decoding="async" /><span class="latest-row-desc">Elad Gil 12月17日发长文预测2027年AI加速十倍：能力指数增长、传播和部署线性增长，世界分成99%、1%和0.0001%三层，智能体群与弱RSI是主线。</span></span></a></li>
       <li><a href="/ai/trends/tech-credit"><span class="latest-row-head"><span class="latest-row-title">AI 时代的新技术债务：今天能做的事，留给两个月后的模型</span><span class="latest-row-date">· <time datetime="2026-12-17">2026.12.17</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/tech-credit/cover.jpg" alt="AI 时代的新技术债务：今天能做的事，留给两个月后的模型" loading="lazy" decoding="async" /><span class="latest-row-desc">Claude Code 负责人 Boris Cherny 12月17日提出技术信贷：工程师把功能推迟一两个月，等更强的模型。等待省下的成本盖过丢掉的商业价值才是策略，盖不过是拖延借口。</span></span></a></li>
       <li><a href="/ai/trends/anthropic-jack-clark-10x-2027"><span class="latest-row-head"><span class="latest-row-title">Anthropic联合创始人：明年AI的冲击感将提高十倍</span><span class="latest-row-date">· <time datetime="2026-12-17">2026.12.17</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/2026-12-17-anthropic-10x-cover-photo.jpg" alt="Anthropic联合创始人：明年AI的冲击感将提高十倍" loading="lazy" decoding="async" /><span class="latest-row-desc">Jack Clark 12月15日说2027年AI的冲击感将是今年十倍，这十倍是体感不是指标；能核实的证据是Anthropic能力指数年增速从约15点升到约33点，METR独立评估测得1.9倍。</span></span></a></li>
       <li><a href="/ai/trends/fei-fei-li-patent-the-sun-open-science"><span class="latest-row-head"><span class="latest-row-title">李飞飞：你能给太阳申请专利吗？AI为什么必须保持开放科学</span><span class="latest-row-date">· <time datetime="2026-12-16">2026.12.16</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/2026-12-16-feifei-open-science-cover-scrapbook.jpg" alt="李飞飞：你能给太阳申请专利吗？AI为什么必须保持开放科学" loading="lazy" decoding="async" /><span class="latest-row-desc">李飞飞在 2026 年 12 月 15 日的长文中说，AI 对科学太重要，不能被少数公司拥有：斯坦福基础模型透明度指数显示，前沿实验室的平均披露分数一年内从 58 分跌到 40 分（满分 100）；她提出分层开放策略，并呼吁国会按需求规模资助国家人工智能研究资源。</span></span></a></li>
-      <li><a href="/ai/trends/openai-enterprise-ai-gap"><span class="latest-row-head"><span class="latest-row-title">头部企业AI用量是普通企业的8.1倍，半年前这个差距还是4.9倍</span><span class="latest-row-date">· <time datetime="2026-12-16">2026.12.16</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/2026-12-16-openai-enterprise-gap-cover-scrapbook.jpg" alt="头部企业AI用量是普通企业的8.1倍，半年前这个差距还是4.9倍" loading="lazy" decoding="async" /><span class="latest-row-desc">OpenAI 12 月 15 日的企业报告显示，2026 年 11 月前 10% 企业每名活跃用户的输出 Token 是普通企业的 8.1 倍，半年前还是 4.9 倍；智能体已占企业输出 Token 的 76%，企业竞争正从买模型转向改造工作流程。</span></span></a></li>
     </ul>
     <!-- LATEST-END -->
   </section>
