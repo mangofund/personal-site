@@ -545,6 +545,12 @@
 /ai/trends/gta-6-first-day-sales/
   Cache-Control: public, max-age=0, must-revalidate
 
+/ai/trends/heypcb-oura-ring-open-source
+  Cache-Control: public, max-age=0, must-revalidate
+
+/ai/trends/heypcb-oura-ring-open-source/
+  Cache-Control: public, max-age=0, must-revalidate
+
 /ai/trends/hongguo-ai-attention
   Cache-Control: public, max-age=0, must-revalidate
 

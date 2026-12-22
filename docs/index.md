@@ -53,20 +53,24 @@ onUnmounted(() => { if (hcStop) hcStop() })
 <!-- LATEST-START:以下由 scripts/gen-seo.mjs 构建时自动生成,勿手工改 -->
     <div class="home-head">
       <h1>最新文章</h1>
-      <nav class="home-topics" aria-label="文章栏目"><a class="home-topic" href="/archive?category=AI">AI<span>111</span></a><a class="home-topic" href="/indicators/institutional-indicators">指标<span>2</span></a><a class="home-topic" href="/investment/">投资<span>43</span></a><a class="home-topic" href="/thinking/">思考<span>9</span></a><a class="home-topic is-all" href="/archive">全部 165 篇 →</a></nav>
+      <nav class="home-topics" aria-label="文章栏目"><a class="home-topic" href="/archive?category=AI">AI<span>112</span></a><a class="home-topic" href="/indicators/institutional-indicators">指标<span>2</span></a><a class="home-topic" href="/investment/">投资<span>43</span></a><a class="home-topic" href="/thinking/">思考<span>9</span></a><a class="home-topic is-all" href="/archive">全部 166 篇 →</a></nav>
     </div>
     <div class="article-list latest-grid">
     <div class="home-carousel" data-carousel>
       <div class="hc-stage">
-        <a class="hc-slide is-active" href="/ai/trends/jacob-eiting-stop-selling-software"><img class="hc-img" src="/images/2026-12-22-jacob-eiting-stop-selling-software-cover-scrapbook.jpg" alt="Jacob Eiting：别再卖软件了，2027年规则全变了" loading="eager" fetchpriority="high" decoding="async" /></a>
+        <a class="hc-slide is-active" href="/ai/trends/heypcb-oura-ring-open-source"><img class="hc-img" src="/images/heypcb-oura-ring-open-source/cover.jpg" alt="HeyPCB把Oura戒指开源了，处理器传感器都能自己选" loading="eager" fetchpriority="high" decoding="async" /></a>
+        <a class="hc-slide" href="/ai/trends/jacob-eiting-stop-selling-software"><img class="hc-img" src="/images/2026-12-22-jacob-eiting-stop-selling-software-cover-scrapbook.jpg" alt="Jacob Eiting：别再卖软件了，2027年规则全变了" loading="lazy" decoding="async" /></a>
         <a class="hc-slide" href="/ai/trends/codard-ai-renaissance-make-money"><img class="hc-img" src="/images/2026-12-22-codard-ai-renaissance-cover-scrapbook.jpg" alt="我们正处在AI文艺复兴中间，普通人怎么从中赚钱" loading="lazy" decoding="async" /></a>
-        <a class="hc-slide" href="/investment/us-stocks/musk-spacex-trump-accounts-children"><img class="hc-img" src="/images/2026-12-22-musk-spacex-trump-accounts-children-cover-poster.jpg" alt="马斯克送出28亿美元股票，7000万美国儿童却只有13%领到了" loading="lazy" decoding="async" /></a>
         <button class="hc-arrow hc-prev" type="button" aria-label="上一篇">‹</button>
         <button class="hc-arrow hc-next" type="button" aria-label="下一篇">›</button>
         <div class="hc-dots"><button class="hc-dot is-active" type="button" aria-label="第 1 篇"></button><button class="hc-dot" type="button" aria-label="第 2 篇"></button><button class="hc-dot" type="button" aria-label="第 3 篇"></button></div>
       </div>
       <div class="hc-panels">
-        <a class="hc-panel is-active" href="/ai/trends/jacob-eiting-stop-selling-software">
+        <a class="hc-panel is-active" href="/ai/trends/heypcb-oura-ring-open-source">
+          <span class="article-card-meta"><span class="article-card-cat">AI</span><time datetime="2026-12-22">2026.12.22</time></span>
+          <strong>HeyPCB把Oura戒指开源了，处理器传感器都能自己选</strong><small>HeyPCB照着Oura Ring 4重构了一枚智能戒指Aura，连同无线充电盒一起从电子元件到机械装配全部开源。买戒指通常只能选尺寸和颜色，这次处理器、传感器、电池都能自己选，设计可以直接在浏览器里fork、编辑。</small>
+        </a>
+        <a class="hc-panel" href="/ai/trends/jacob-eiting-stop-selling-software">
           <span class="article-card-meta"><span class="article-card-cat">AI</span><time datetime="2026-12-22">2026.12.22</time></span>
           <strong>Jacob Eiting：别再卖软件了，2027年规则全变了</strong><small>RevenueCat CEO Jacob Eiting说，写代码的价格跌掉几个数量级后，软件本身不再带来定价权，纯软件的利润将趋近于零。他用RevenueCat的数据讲供给暴涨、每个应用分到的钱被摊薄，再借Helmer的《7 Powers》列出网络、品牌、锁定等还能守住利润的来源，最后劝大家别再卖软件。</small>
         </a>
@@ -74,19 +78,15 @@ onUnmounted(() => { if (hcStop) hcStop() })
           <span class="article-card-meta"><span class="article-card-cat">AI</span><time datetime="2026-12-22">2026.12.22</time></span>
           <strong>我们正处在AI文艺复兴中间，普通人怎么从中赚钱</strong><small>Codard把AI比作古腾堡的印刷机：发财的不是发明机器的人，而是用它做出人们想要的东西的人。作者给出七条没有粉丝也能做的赚钱路径，从给本地商家做AI前台、召回老客户，到给小团队做AI部署培训，每条带例子、起步步骤和可复制提示词。</small>
         </a>
-        <a class="hc-panel" href="/investment/us-stocks/musk-spacex-trump-accounts-children">
-          <span class="article-card-meta"><span class="article-card-cat">投资</span><time datetime="2026-12-22">2026.12.22</time></span>
-          <strong>马斯克送出28亿美元股票，7000万美国儿童却只有13%领到了</strong><small>2026年12月21日，马斯克和SpaceX把约28亿美元股票放进920万个儿童账户，每户2股值308美元；但7000多万个Trump Accounts里，家长完成认领的约占13%，账户建好了、钱进去了，大多数家庭还没进来。</small>
-        </a>
       </div>
     </div>
+      <a class="article-card" href="/investment/us-stocks/musk-spacex-trump-accounts-children">
+        <img class="article-card-thumb" src="/images/2026-12-22-musk-spacex-trump-accounts-children-cover-poster.jpg" alt="马斯克送出28亿美元股票，7000万美国儿童却只有13%领到了" loading="lazy" decoding="async" />
+        <div class="article-card-body"><span class="article-card-meta"><span class="article-card-cat">投资</span><time datetime="2026-12-22">2026.12.22</time></span><strong>马斯克送出28亿美元股票，7000万美国儿童却只有13%领到了</strong></div>
+      </a>
       <a class="article-card" href="/ai/trends/deepseek-pay-per-use">
         <img class="article-card-thumb" src="/images/deepseek-pay-per-use/cover.jpg" alt="DeepSeek首次向普通用户收费，一句问答只要一到三分钱" loading="lazy" decoding="async" />
         <div class="article-card-body"><span class="article-card-meta"><span class="article-card-cat">AI</span><time datetime="2026-12-22">2026.12.22</time></span><strong>DeepSeek首次向普通用户收费，一句问答只要一到三分钱</strong></div>
-      </a>
-      <a class="article-card" href="/ai/trends/jack-clark-singularity-summer-2026">
-        <img class="article-card-thumb" src="/images/2026-12-22-jack-clark-singularity-summer-2026-cover-scrapbook.jpg" alt="Jack Clark说奇点今年夏天已经开始，2027年会像把今年过十遍" loading="lazy" decoding="async" />
-        <div class="article-card-body"><span class="article-card-meta"><span class="article-card-cat">AI</span><time datetime="2026-12-22">2026.12.22</time></span><strong>Jack Clark说奇点今年夏天已经开始，2027年会像把今年过十遍</strong></div>
       </a>
       <a class="article-card" href="/ai/trends/claude-search-surge">
         <img class="article-card-thumb" src="/images/claude-search-surge/fig01_gt_compare.png" alt="Claude 搜索热度是 OpenAI 的 13 倍？开发者为什么都在用 Claude" loading="lazy" decoding="async" />
@@ -98,12 +98,12 @@ onUnmounted(() => { if (hcStop) hcStop() })
       </a>
     </div>
     <ul class="latest-rows">
+      <li><a href="/ai/trends/jack-clark-singularity-summer-2026"><span class="latest-row-head"><span class="latest-row-title">Jack Clark说奇点今年夏天已经开始，2027年会像把今年过十遍</span><span class="latest-row-date">· <time datetime="2026-12-22">2026.12.22</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/2026-12-22-jack-clark-singularity-summer-2026-cover-scrapbook.jpg" alt="Jack Clark说奇点今年夏天已经开始，2027年会像把今年过十遍" loading="lazy" decoding="async" /><span class="latest-row-desc">Anthropic联合创始人Jack Clark 2026年12月15日在伦敦说奇点基本上今年夏天已经开始；同日访谈称2027年体感像把今年过十遍，递归自我改进更可能在2027年变得可行，但人不该放手去做。</span></span></a></li>
       <li><a href="/ai/trends/draven-make-money-ai-2027"><span class="latest-row-head"><span class="latest-row-title">2027年，人们将如何用AI赚钱</span><span class="latest-row-date">· <time datetime="2026-12-21">2026.12.21</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/2026-12-21-draven-make-money-ai-2027-cover-scrapbook.jpg" alt="2027年，人们将如何用AI赚钱" loading="lazy" decoding="async" /><span class="latest-row-desc">draven认为2027年普通人用AI赚钱的机会在中间地带：高盛调查76%的小企业在用AI，只有14%用进核心业务。帮小商家解决回评价、写报价这类无聊问题，8个客户约6个月业余时间凑出第一个1万美元。</span></span></a></li>
       <li><a href="/ai/trends/satya-nadella-fire-extinguisher-cyber"><span class="latest-row-head"><span class="latest-row-title">纳德拉：向纵火者买灭火器，AI攻防的新物理学</span><span class="latest-row-date">· <time datetime="2026-12-21">2026.12.21</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/satya-nadella-fire-extinguisher-cyber/cover.jpg" alt="纳德拉：向纵火者买灭火器，AI攻防的新物理学" loading="lazy" decoding="async" /><span class="latest-row-desc">杰米·戴蒙把向头部AI实验室买网络防御比作「向纵火者买灭火器」，纳德拉接过话头：攻击者只需一个漏洞，防御方要堵全部漏洞及变体，补丁窗口从一周压到几分钟。他提三条主张：给防御方先手、降低防御税、为数字资产重设运行点。</span></span></a></li>
       <li><a href="/ai/trends/sergey-brin-return-google-ai"><span class="latest-row-head"><span class="latest-row-title">谢尔盖布林回到谷歌抢救AI，2019年退休后想在咖啡店研究物理学</span><span class="latest-row-date">· <time datetime="2026-12-21">2026.12.21</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/2026-12-21-sergey-brin-return-google-ai-cover-scrapbook.jpg" alt="谢尔盖布林回到谷歌抢救AI，2019年退休后想在咖啡店研究物理学" loading="lazy" decoding="async" /><span class="latest-row-desc">谢尔盖·布林2019年12月卸任，原想在咖啡店研究物理学，2023年却回到Gemini研发一线。布林占Alphabet总投票权25.3%，据金融时报报道已直接介入TPU芯片分配，皮查伊的权力边界被重新划定。</span></span></a></li>
       <li><a href="/ai/trends/greg-isenberg-one-person-ios-app"><span class="latest-row-head"><span class="latest-row-title">Greg Isenberg：一个人用AI智能体做到8000万美元</span><span class="latest-row-date">· <time datetime="2026-12-20">2026.12.20</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/greg-isenberg-one-person-ios-app/cover.jpg" alt="Greg Isenberg：一个人用AI智能体做到8000万美元" loading="lazy" decoding="async" /><span class="latest-row-desc">Greg Isenberg 12月18日发长文讲一人公司打法：6个AI智能体共用1个文件夹，靠complaints.md统领选品、开发、测试、定价和增长，案例heyyyy只有3个人、年入8000万美元。2020年前上线的应用仍占订阅收入69%，硬付费墙转化约10.7%，免费增值只有2.1%。</span></span></a></li>
       <li><a href="/ai/trends/openai-pbc-impact-report-2026"><span class="latest-row-head"><span class="latest-row-title">OpenAI周活12亿九成免费，3亿人每周问健康问题</span><span class="latest-row-date">· <time datetime="2026-12-19">2026.12.19</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/2026-12-19-openai-pbc-impact-report-2026-cover-scrapbook.jpg" alt="OpenAI周活12亿九成免费，3亿人每周问健康问题" loading="lazy" decoding="async" /><span class="latest-row-desc">OpenAI 12月17日发布首份公益影响报告：周活12亿、九成以上免费、3亿人每周问健康问题，2026年两次暂停前沿训练。报告证明了规模，却没披露收入、利润和付费人数。</span></span></a></li>
-      <li><a href="/thinking/society/kaoyan-347"><span class="latest-row-head"><span class="latest-row-title">347万人今天考研，复旦研究生新生已是本科生的2.68倍</span><span class="latest-row-date">· <time datetime="2026-12-19">2026.12.19</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/kaoyan-347/cover.jpg" alt="347万人今天考研，复旦研究生新生已是本科生的2.68倍" loading="lazy" decoding="async" /><span class="latest-row-desc">2027年考研报名347万人，比去年多4万，离2023年474万峰值还少127万。复旦2026级研究生新生13664人，是本科生的2.68倍。扩招成不成功，不看人数，看毕业生能不能解决更复杂的问题。</span></span></a></li>
     </ul>
     <!-- LATEST-END -->
   </section>
