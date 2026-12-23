@@ -10,6 +10,7 @@ updated: 2026-12-03
 
 ## 文章列表
 
+- [Valag：中国人已经赢了](/ai/trends/va1ag-chinese-already-won) · 2026.12.23
 - [HeyPCB把Oura戒指开源了，处理器传感器都能自己选](/ai/trends/heypcb-oura-ring-open-source) · 2026.12.22
 - [Jacob Eiting：别再卖软件了，2027年规则全变了](/ai/trends/jacob-eiting-stop-selling-software) · 2026.12.22
 - [我们正处在AI文艺复兴中间，普通人怎么从中赚钱](/ai/trends/codard-ai-renaissance-make-money) · 2026.12.22
