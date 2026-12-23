@@ -10,6 +10,7 @@ updated: 2026-12-03
 
 ## 文章列表
 
+- [Sky Zhang：AI产品半年100万真用户，靠Agent选你](/ai/trends/sky-zhang-1m-users-agent) · 2026.12.24
 - [Valag：中国人已经赢了](/ai/trends/va1ag-chinese-already-won) · 2026.12.23
 - [HeyPCB把Oura戒指开源了，处理器传感器都能自己选](/ai/trends/heypcb-oura-ring-open-source) · 2026.12.22
 - [Jacob Eiting：别再卖软件了，2027年规则全变了](/ai/trends/jacob-eiting-stop-selling-software) · 2026.12.22
