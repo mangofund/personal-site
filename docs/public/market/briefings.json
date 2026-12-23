@@ -1,9 +1,24 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-23T07:59:38.536063Z",
+  "generatedAt": "2026-12-23T15:59:43.027073Z",
   "source": "mei-ri-tui-song",
   "count": 200,
   "items": [
+    {
+      "key": "alerts|SPCX|2026-12-23",
+      "id": 360,
+      "category": "alerts",
+      "slot": "SPCX",
+      "pushDate": "2026-12-23",
+      "title": "异动提醒 · SpaceX（SPCX）",
+      "summary": "SPCX +5.75%",
+      "body": "SpaceX（SPCX）现价 158.99 美元，涨 5.75%，前收 150.35 美元，触发 ±5% 阈值。\n\nStarship 第 16 次飞行首次把助推器和上面级都完整回收回来，几家券商跟着上调：Dan Ives 把目标价从 225 美元提到 250 美元，Stifel 从 190 美元提到 225 美元，Morgan Stanley 维持增持、目标价 300 美元。",
+      "metrics": null,
+      "status": "ok",
+      "statusNote": null,
+      "fetchedAt": "2026-12-23T15:38:53.532Z",
+      "isPinned": false
+    },
     {
       "key": "gold|close|2026-12-23",
       "id": 359,
@@ -7230,21 +7245,6 @@
       "status": "ok",
       "statusNote": null,
       "fetchedAt": "2026-11-27T16:40:08.285Z",
-      "isPinned": false
-    },
-    {
-      "key": "alerts|TSLA|2026-11-27",
-      "id": 161,
-      "category": "alerts",
-      "slot": "TSLA",
-      "pushDate": "2026-11-27",
-      "title": "异动提醒 · 特斯拉（TSLA）",
-      "summary": "TSLA +5.08%",
-      "body": "特斯拉（TSLA）今天涨了 5.08%，美东时间 10:36 现价 399.46 美元。\n上一交易日收盘 380.14 美元，盘中最高 399.50 美元，离 400 美元只差半步。\n可能的原因是 Robotaxi 在扩张，休斯顿的运营区扩到接近奥斯汀的规模，感恩节当天新增了 285 辆 Cybercab，巴克莱把目标价上调到了 450 美元。\n大盘今天也在反弹，这波也终结了前两天的连跌。",
-      "metrics": null,
-      "status": "ok",
-      "statusNote": null,
-      "fetchedAt": "2026-11-27T15:42:15.242Z",
       "isPinned": false
     }
   ]
