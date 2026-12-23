@@ -2,7 +2,7 @@
 image: /images/2026-12-18-elad-gil-ai-10x-2027-cover-scrapbook.jpg
 title: Elad Gil：2027年AI加速十倍
 date: 2026.12.18
-updated: 2026-12-22
+updated: 2026-12-23
 category: AI
 tags: [Elad Gil, AI预测, 智能体, RSI, 2027]
 description: Elad Gil 12月17日发长文预测2027年AI加速十倍：能力指数增长、传播和部署线性增长，世界分成99%、1%和0.0001%三层，智能体群与弱RSI是主线。
@@ -12,7 +12,7 @@ keywords: Elad Gil, AI加速, 2027, 智能体群, RSI, 指数型公司, AI预测
 
 # Elad Gil：2027年AI加速十倍
 
-<div class="meta-line">2026.12.18 · AI 趋势 · 阅读约 16 分钟</div>
+<div class="meta-line">2026.12.18 · AI 趋势 · 阅读约 17 分钟</div>
 
 > **摘要**：Elad Gil 判断 2027 年 AI 将加速十倍。能力按指数增长，传播和部署只是线性增长，实验室领先湾区其他 AI 公司 6 个月、领先世界其他地方一年以上。世界分成三层：99% 用聊天机器人，1% 全面 AI 原生，0.0001% 是前沿实验室内部人。指数型公司配得上指数级估值，给线性公司付指数价格会出坏事。
 
@@ -358,9 +358,18 @@ Gitlab 的 Sid Sijbrandij 有一个鼓舞人心的故事：他用 AI 以及定�
 
 ## 续读
 
+- [2027年，人们将如何用AI赚钱](/ai/trends/draven-make-money-ai-2027)：同样押注 2027，这篇讲普通人怎么用 AI 赚钱。
 - [谢尔盖布林回到谷歌抢救AI，2019年退休后想在咖啡店研究物理学](/ai/trends/sergey-brin-return-google-ai)：退休后想研究物理学的布林回到谷歌，亲自下场抢救 AI。
 - [纳德拉：向纵火者买灭火器，AI攻防的新物理学](/ai/trends/satya-nadella-fire-extinguisher-cyber)：微软 CEO 纳德拉谈 AI 攻防的新物理学。
-- [2027年，人们将如何用AI赚钱](/ai/trends/draven-make-money-ai-2027)：同样押注 2027，这篇讲普通人怎么用 AI 赚钱。
+
+## 本周大 V 译文
+
+- [Jack Clark说奇点今年夏天已经开始，2027年会像把今年过十遍](/ai/trends/jack-clark-singularity-summer-2026)：Anthropic 联合创始人说奇点今年夏天已经开始，明年像把今年过十遍。
+- [DeepSeek首次向普通用户收费，一句问答只要一到三分钱](/ai/trends/deepseek-pay-per-use)：按量付费上线，普通用户一句问答只要一到三分钱。
+- [马斯克送出28亿美元股票，7000万美国儿童却只有13%领到了](/investment/us-stocks/musk-spacex-trump-accounts-children)：920 万个儿童账户各收到两股 SpaceX，7000 多万账户认领率约 13%。
+- [我们正处在AI文艺复兴中间，普通人怎么从中赚钱](/ai/trends/codard-ai-renaissance-make-money)：七条没有粉丝也能做的 AI 赚钱路径，收入数字是目标不是承诺。
+- [Jacob Eiting：别再卖软件了，2027年规则全变了](/ai/trends/jacob-eiting-stop-selling-software)：RevenueCat CEO 说纯软件利润将趋近于零，别再卖软件。
+- [HeyPCB把Oura戒指开源了，处理器传感器都能自己选](/ai/trends/heypcb-oura-ring-open-source)：把 Oura 戒指开源，处理器和传感器都能自己选。
 
 这类海外 AI 一手观点，PRO的茶里芒果 每周翻译更新。收藏本站，或在微信搜「PRO的茶里芒果」关注公众号，不错过下一篇。
 

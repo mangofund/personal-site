@@ -2,6 +2,7 @@
 image: /images/2026-12-21-draven-make-money-ai-2027-cover-scrapbook.jpg
 title: 2027年，人们将如何用AI赚钱
 date: 2026.12.21
+updated: 2026-12-23
 category: AI
 tags: [AI赚钱, 小企业, 智能体, 一人公司, draven]
 description: draven认为2027年普通人用AI赚钱的机会在中间地带：高盛调查76%的小企业在用AI，只有14%用进核心业务。帮小商家解决回评价、写报价这类无聊问题，8个客户约6个月业余时间凑出第一个1万美元。
@@ -11,7 +12,7 @@ keywords: AI赚钱, 2027年, 小企业AI, 一人公司, 智能体创业, draven
 
 # 2027年，人们将如何用AI赚钱
 
-<div class="meta-line">2026.12.21 · AI 趋势 · 阅读约 9 分钟</div>
+<div class="meta-line">2026.12.21 · AI 趋势 · 阅读约 10 分钟</div>
 
 > **摘要**：作者 draven 认为，2027 年普通人用 AI 赚钱的机会不在造出万亿公司，也不在卖课，而在站在中间：帮已经在用 AI、却没把它用进日常经营的小商家，解决回评价、写报价、追客户这类无聊又反复出现的问题。Andon Labs 让 15 家 AI 自主创业全部亏钱，高盛调查里 76% 的小企业在用 AI、只有 14% 真正用进核心业务，这两组数字中间就是生意。作者算了一笔账：8 个客户、约 6 个月业余时间，就能凑出第一个 1 万美元。
 
@@ -231,6 +232,19 @@ Elad 把世界分成用一点 AI 的 99% 和真正拿它干活的 1%。
 2027 年对做这件事的人，会是很好的一年。
 
 你从里面懂的无聊生意是什么？在下面告诉我。
+
+## 续读
+
+- [Elad Gil：2027年AI加速十倍](/ai/trends/elad-gil-ai-10x-2027)：能力指数增长、部署线性增长，世界分成 99%、1% 和 0.0001% 三层。
+
+## 本周大 V 译文
+
+- [Jack Clark说奇点今年夏天已经开始，2027年会像把今年过十遍](/ai/trends/jack-clark-singularity-summer-2026)：Anthropic 联合创始人说奇点今年夏天已经开始，明年像把今年过十遍。
+- [DeepSeek首次向普通用户收费，一句问答只要一到三分钱](/ai/trends/deepseek-pay-per-use)：按量付费上线，普通用户一句问答只要一到三分钱。
+- [马斯克送出28亿美元股票，7000万美国儿童却只有13%领到了](/investment/us-stocks/musk-spacex-trump-accounts-children)：920 万个儿童账户各收到两股 SpaceX，7000 多万账户认领率约 13%。
+- [我们正处在AI文艺复兴中间，普通人怎么从中赚钱](/ai/trends/codard-ai-renaissance-make-money)：七条没有粉丝也能做的 AI 赚钱路径，收入数字是目标不是承诺。
+- [Jacob Eiting：别再卖软件了，2027年规则全变了](/ai/trends/jacob-eiting-stop-selling-software)：RevenueCat CEO 说纯软件利润将趋近于零，别再卖软件。
+- [HeyPCB把Oura戒指开源了，处理器传感器都能自己选](/ai/trends/heypcb-oura-ring-open-source)：把 Oura 戒指开源，处理器和传感器都能自己选。
 
 ---
 
