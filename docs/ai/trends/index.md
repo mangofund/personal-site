@@ -10,6 +10,7 @@ updated: 2026-12-03
 
 ## 文章列表
 
+- [Google官方：2026年最实用的70条技巧和提示词](/ai/trends/google-70-tips-2026) · 2026.12.24
 - [奥特曼要求政府给AI智力设上限，人类要留控制权](/ai/trends/altman-federal-ai-regulator) · 2026.12.24
 - [字节阿里腾讯承诺购买200多万颗英特尔芯片](/ai/trends/intel-crescent-island-china-commitments) · 2026.12.24
 - [Lenny访谈Suno产品官：AI不必只选一个窄人群](/ai/trends/lenny-suno-jack-brody) · 2026.12.24

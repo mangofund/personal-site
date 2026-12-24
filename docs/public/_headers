@@ -527,6 +527,12 @@
 /ai/trends/fei-fei-li-patent-the-sun-open-science/
   Cache-Control: public, max-age=0, must-revalidate
 
+/ai/trends/google-70-tips-2026
+  Cache-Control: public, max-age=0, must-revalidate
+
+/ai/trends/google-70-tips-2026/
+  Cache-Control: public, max-age=0, must-revalidate
+
 /ai/trends/gpt-6-3-persistent-mode-cost
   Cache-Control: public, max-age=0, must-revalidate
 
