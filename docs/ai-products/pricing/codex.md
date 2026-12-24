@@ -1,8 +1,8 @@
 ---
 title: "ChatGPT Plus / Pro 与 Codex 各国比价（2026）"
 titleTemplate: false
-description: "对比 ChatGPT Plus、Pro 100 与 Pro 200 在美、英、加、菲四区 App Store 的月费与人民币折算，附 Codex 公开额度重置记录。"
-keywords: "ChatGPT Plus 价格, ChatGPT Pro 比价, Codex 订阅价格, ChatGPT 哪个区便宜, OpenAI 订阅"
+description: "对比 ChatGPT Plus、Pro 100 与 Pro 200 在美、英、加、菲四区 App Store 的月度费用、价格与人民币折算，附 Codex 公开额度重置记录。"
+keywords: "ChatGPT Plus 价格, ChatGPT Pro 比价, Codex 订阅价格, Codex 费用, ChatGPT 哪个区便宜, OpenAI 订阅"
 layout: page
 sidebar: false
 updated: 2026-12-06

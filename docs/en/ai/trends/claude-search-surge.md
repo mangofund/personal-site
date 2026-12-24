@@ -1,6 +1,6 @@
 ---
 image: /images/claude-search-surge/fig01_gt_compare.png
-title: "Claude vs OpenAI on Google Trends: Why Claude Search Interest Looks 13× Higher"
+title: "Claude vs OpenAI on Google Trends: 13× Surge Explained"
 description: "Google Trends shows Claude at 94–100 versus OpenAI at 7–8. Why that is not a Claude vs ChatGPT user count, and what Opus 5.5 changed for developers."
 keywords: "Claude vs OpenAI, Claude vs ChatGPT, Google Trends Claude, Claude search interest, Claude Opus 5.5, Claude Fable 5.1, Anthropic"
 date: 2026-10-16

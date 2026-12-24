@@ -40,4 +40,15 @@ npm run seo:audit -- --dir ./gsc-export --out SEO-OPPORTUNITIES.md
 GSC_ACCESS_TOKEN=<token> GSC_SITE_URL=sc-domain:promangofund.com npm run seo:audit -- --api
 ```
 
+## 12 月 19 日流量暴涨复盘与可复用操作法（2026-12-24 实证）
+
+GSC 数据显示：12 月 15 日修复 151 个隐藏 i18n 404 死链与屏蔽 `/charts` 碎片索引后，全站平均排名从 12 月 13–15 日的 **24.6–43.9** 跃升至 12 月 16 日起的 **6.9–7.7**；随后 12 月 18–22 日迎来爆发（单日曝光 246 → **437** → 369 → 471 → **545**，5 天共 2,068 曝光 / 17 点击）。
+
+- **为什么拿到这波流量**：
+  1. **技术债清零打底**：先消掉 404、重定向链和薄页面，全站平均排名才能进首页区间（第 7 名左右）。
+  2. **承接 X 爆款长文的“原文链接 / Status ID / 英文原题”检索**：GSC 查询词中直接出现了 `"2133665154470683001"`（Elad Gil）、`https://x.com/dravenip/status/2134307388383453326`、`"ai 10x acceleration in 2027" elad gil`。读者在 X 刷到爆款长文后，会复制推文 ID、URL 或原英文标题去 Google 找中文完整解读；24 小时内发布结构化长文并保留原链接与原文标题，就能直接卡位 Top 2–8。
+- **从数据中发现的两个 CTR 损失点（持续优化方向）**：
+  1. **有曝光无点击的海外流量**：12 月 19 日美国曝光 239 次却 0 点击（0% CTR），原因在于纯中文标题/摘要无法吸引搜英文标题或推文 ID 的海外用户；译文应在 `title` / `description` / `keywords` 明确标出原作者 `@handle`、英文原题、Status ID 与「完整译文/核心要点」，重点爆文视情况配 `/en/` 精简双语版。
+  2. **高引用页面的 FAQ 缺口**：`fu-peng-market-crash`（GSC「生成式 AI」近 3 个月全站第 1：34 曝光 / 4 点击）、`elad-gil-ai-10x-2027`、`draven-make-money-ai-2027`、`kaoyan-347` 等近期文章缺少 `faq`，导致无法进入 `FAQPage` 与 `llms-full.txt` 问答索引。新发布长文与热点译文应默认补 3 条基于正文事实的 `faq`。
+
 参考：https://developers.google.com/search/docs/appearance/ai-features

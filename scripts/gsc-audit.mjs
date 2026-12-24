@@ -305,6 +305,7 @@ function buildReport({ pages, queries, range, site }) {
   const enLongTitles = site.all.filter((p) => p.isEn && p.title.length > 60)
   const zhLongTitles = site.all.filter((p) => !p.isEn && p.title.length > 35)
   const missingFaqEn = site.all.filter((p) => p.isEn && p.date && !p.hasFaq)
+  const missingFaqZhRecent = site.all.filter((p) => !p.isEn && p.date.replace(/\./g, '-') >= '2026-12-01' && !p.hasFaq)
 
   lines.push(
     '## 本地元数据体检待办',
@@ -312,6 +313,7 @@ function buildReport({ pages, queries, range, site }) {
     `- 英文过长标题（>60 字符）：**${enLongTitles.length}** 篇`,
     `- 中文过长标题（>35 字）：**${zhLongTitles.length}** 篇`,
     `- 缺少 FAQ 的英文文章：**${missingFaqEn.length}** 篇`,
+    `- 近期（2026-12 起）缺少 FAQ 的中文文章：**${missingFaqZhRecent.length}** 篇`,
     ''
   )
   if (enLongTitles.length) {
@@ -322,6 +324,11 @@ function buildReport({ pages, queries, range, site }) {
   if (missingFaqEn.length) {
     lines.push('### 缺 FAQ 的英文文章', '')
     for (const p of missingFaqEn.slice(0, 10)) lines.push(`- \`${p.rel}\`: ${p.title}`)
+    lines.push('')
+  }
+  if (missingFaqZhRecent.length) {
+    lines.push('### 近期缺 FAQ 的中文文章（2026-12 起）', '')
+    for (const p of missingFaqZhRecent.slice(0, 15)) lines.push(`- \`${p.rel}\`: ${p.title}`)
     lines.push('')
   }
   return lines.join('\n')

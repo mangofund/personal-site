@@ -1097,13 +1097,46 @@ if (!existsSync(llmsTxt)) {
   errors.push('缺少 llms.txt')
 } else {
   const llmsContent = readFileSync(llmsTxt, 'utf8')
-  if (!llmsContent.includes('## 工作流指南') || !llmsContent.includes('## 技能商店')) {
-    errors.push('llms.txt 中文区缺少工作流指南或技能商店')
+  if (!llmsContent.includes('## 工作流指南') || !llmsContent.includes('## 技能商店') || !llmsContent.includes('## 宏观与市场指标')) {
+    errors.push('llms.txt 中文区缺少工作流指南、技能商店或宏观与市场指标')
   }
 }
 const llmsFullTxt = join(DIST, 'llms-full.txt')
 if (!existsSync(llmsFullTxt) || statSync(llmsFullTxt).size < 5000) {
   errors.push('缺少或过小的 llms-full.txt')
+} else {
+  const fullContent = readFileSync(llmsFullTxt, 'utf8')
+  const qCount = (fullContent.match(/^ {2}- Q:/gm) || []).length
+  if (qCount < 80) {
+    errors.push(`llms-full.txt 提取到的 FAQ 问答只有 ${qCount} 条（疑似 frontmatter faq 解析截断）`)
+  }
+  if (!fullContent.includes('## 宏观与市场指标') || !fullContent.includes('## 核心专题与项目')) {
+    errors.push('llms-full.txt 缺少核心专题与项目或宏观与市场指标章节')
+  }
+}
+const zhProjectsPage = join(DIST, 'projects', 'index.html')
+if (existsSync(zhProjectsPage)) {
+  const nodes = readJsonLd(readFileSync(zhProjectsPage, 'utf8'), zhProjectsPage)
+  const itemList = nodes.find((n) => n['@type'] === 'ItemList')
+  if (!itemList || !Array.isArray(itemList.itemListElement) || itemList.itemListElement.length < 4) {
+    errors.push('项目页缺少包含 SoftwareApplication 的 ItemList JSON-LD')
+  }
+}
+const zhIndicatorsPage = join(DIST, 'indicators', 'institutional-indicators.html')
+if (existsSync(zhIndicatorsPage)) {
+  const nodes = readJsonLd(readFileSync(zhIndicatorsPage, 'utf8'), zhIndicatorsPage)
+  const pageNode = nodes.find((n) => n['@type'] === 'WebPage')
+  if (!pageNode || !pageNode.dateModified) {
+    errors.push('机构指标页 WebPage JSON-LD 缺少 dateModified')
+  }
+}
+const zhGoldPage = join(DIST, 'indicators', 'gold-price.html')
+if (existsSync(zhGoldPage)) {
+  const nodes = readJsonLd(readFileSync(zhGoldPage, 'utf8'), zhGoldPage)
+  const crumbs = nodes.find((n) => n['@type'] === 'BreadcrumbList')
+  if (!crumbs || !Array.isArray(crumbs.itemListElement) || !crumbs.itemListElement.some((c) => c.name === '指标')) {
+    errors.push('金价指标页缺少含「指标」层级的 BreadcrumbList')
+  }
 }
 const enFeedFile = join(DIST, 'en', 'feed.xml')
 if (!existsSync(enFeedFile)) {
@@ -1188,7 +1221,18 @@ if (imgNoAlt > 0) warnings.push(`${imgNoAlt} 张图片缺 alt 或 alt 为空（$
     if (allDistFiles.has(`${noSlash}/index.html`) || allDistFiles.has(`${noSlash}.html`)) return true
     return false
   }
+  const isRedirectHref = (href) => {
+    let clean = href.split('#')[0].split('?')[0]
+    if (SITE_BASE && clean.startsWith(SITE_BASE)) clean = clean.slice(SITE_BASE.length) || '/'
+    if (!clean || clean === '/') return false
+    if (clean.endsWith('/')) {
+      const noSlash = clean.slice(0, -1)
+      return allDistFiles.has(`${noSlash}.html`) && !allDistFiles.has(`${noSlash}/index.html`)
+    }
+    return allDistFiles.has(`${clean}/index.html`) && !allDistFiles.has(`${clean}.html`)
+  }
   const brokenLinks = new Map()
+  const redirectLinks = new Map()
   for (const p of pages) {
     if (isCmsAdmin(p) || p.endsWith('/404.html')) continue
     const html = readFileSync(p, 'utf8')
@@ -1201,12 +1245,19 @@ if (imgNoAlt > 0) warnings.push(`${imgNoAlt} 张图片缺 alt 或 alt 为空（$
       if (!existsRoute(href)) {
         if (!brokenLinks.has(href)) brokenLinks.set(href, [])
         if (brokenLinks.get(href).length < 3) brokenLinks.get(href).push(relPage)
+      } else if (isRedirectHref(href)) {
+        if (!redirectLinks.has(href)) redirectLinks.set(href, [])
+        if (redirectLinks.get(href).length < 3) redirectLinks.get(href).push(relPage)
       }
     }
   }
   if (brokenLinks.size > 0) {
     const sample = [...brokenLinks.entries()].slice(0, 5).map(([h, src]) => `${h} (见 ${src[0]})`).join('; ')
     errors.push(`发现 ${brokenLinks.size} 个站内死链（会导致 GSC 404）：${sample}${brokenLinks.size > 5 ? '…' : ''}`)
+  }
+  if (redirectLinks.size > 0) {
+    const sample = [...redirectLinks.entries()].slice(0, 5).map(([h, src]) => `${h} (见 ${src[0]})`).join('; ')
+    errors.push(`发现 ${redirectLinks.size} 个站内尾斜杠重定向链接（会导致 GSC 网页会自动重定向）：${sample}${redirectLinks.size > 5 ? '…' : ''}`)
   }
 }
 

@@ -7,6 +7,13 @@ category: AI
 tags: [AI, video, music, workflow]
 draft: false
 aside: false
+faq:
+  - q: What is the difference between an AI rap generator and an AI rap video generator?
+    a: An AI rap generator creates audio (lyrics, beat, and rapped vocal), while an AI rap video generator adds the visual layer such as motion lyric text or a lip-synced character clip.
+  - q: Which workflow should I pick if I only have lyrics or already have a finished track?
+    a: Use a track-to-video tool if you already have a finished audio file, a lyrics-to-video workflow if you are starting from lyrics or an idea, or a character-clip workflow if you want an animated face or avatar to perform.
+  - q: What copyright and platform labeling traps should creators watch out for?
+    a: Free plans often restrict commercial rights, prompting a living artist's voice or style by name creates legal and platform risks, and major video platforms require disclosing realistic AI-generated or altered content.
 ---
 
 # How to Make an AI Rap Video: Tools, Workflow, and Pitfalls

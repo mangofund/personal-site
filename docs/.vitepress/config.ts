@@ -154,6 +154,8 @@ function pageVideos(relativePath: string, isEn: boolean, title: string, desc: st
 // 面包屑里的栏目名(按路径第一段)
 const SECTION_NAMES: Record<string, { zh: string; en: string }> = {
   ai: { zh: 'AI', en: 'AI' },
+  'ai-products': { zh: 'AI 产品', en: 'AI Products' },
+  indicators: { zh: '指标', en: 'Indicators' },
   investment: { zh: '投资', en: 'Investing' },
   thinking: { zh: '思考', en: 'Thinking' },
   skills: { zh: '技能', en: 'Skills' },
@@ -599,7 +601,14 @@ export default defineConfig({
         url: canonical,
         description: desc,
         inLanguage: localeLang,
-        author
+        copyrightYear: 2026,
+        author,
+        publisher: {
+          '@type': 'Organization',
+          name: siteTitle,
+          url: canonical,
+          logo: { '@type': 'ImageObject', url: `${CANONICAL_URL}/images/site-icon.png` }
+        }
       })
       schemas.push({ '@context': 'https://schema.org', ...author })
       // 中英文首页文章流：给搜索引擎和 AI 问答引擎一份带日期、栏目和摘要的最新文章清单
@@ -681,8 +690,9 @@ export default defineConfig({
           ...(isArticle || isGuide ? { headline: title } : { name: title }),
           description: desc,
           url: canonical,
-          mainEntityOfPage: canonical,
+          mainEntityOfPage: { '@type': 'WebPage', '@id': canonical },
           inLanguage: localeLang,
+          isAccessibleForFree: true,
           author,
           publisher,
           image: imgUrl
@@ -694,16 +704,85 @@ export default defineConfig({
             article.dateModified = (updatedDate && !Number.isNaN(updatedDate.getTime()) && updatedDate >= d ? updatedDate : d).toISOString()
           }
           if (pageSource) article.wordCount = estimateWordCount(pageSource)
+          article.speakable = {
+            '@type': 'SpeakableSpecification',
+            cssSelector: ['.vp-doc h1', '.vp-doc p:first-of-type', '#article-faq-heading']
+          }
         } else if (isGuide) {
           if (updatedDate && !Number.isNaN(updatedDate.getTime())) {
             article.dateModified = updatedDate.toISOString()
           }
           if (pageSource) article.wordCount = estimateWordCount(pageSource)
+          article.speakable = {
+            '@type': 'SpeakableSpecification',
+            cssSelector: ['.vp-doc h1', '.vp-doc p:first-of-type', '#article-faq-heading']
+          }
+        } else if (updatedDate && !Number.isNaN(updatedDate.getTime())) {
+          article.dateModified = updatedDate.toISOString()
         }
         if (typeof fm.category === 'string' && fm.category) article.articleSection = fm.category
         if (tags.length > 0) article.keywords = tags.join(', ')
         article.isPartOf = { '@type': 'WebSite', name: siteTitle, url: `${CANONICAL_URL}${isEn ? '/en/' : '/'}` }
         schemas.push(article)
+        if (pageData.relativePath === 'projects/index.md' || pageData.relativePath === 'en/projects/index.md') {
+          schemas.push({
+            '@context': 'https://schema.org',
+            '@type': 'ItemList',
+            name: title,
+            url: canonical,
+            inLanguage: localeLang,
+            itemListElement: [
+              {
+                '@type': 'ListItem',
+                position: 1,
+                item: {
+                  '@type': 'SoftwareApplication',
+                  name: isEn ? 'XShare for Chrome' : 'XShare（Chrome 扩展）',
+                  applicationCategory: 'BrowserApplication',
+                  operatingSystem: 'Chrome',
+                  url: 'https://chromewebstore.google.com/detail/bgopfpaklpnjmjbngflljdnjnblhnbjm',
+                  offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' }
+                }
+              },
+              {
+                '@type': 'ListItem',
+                position: 2,
+                item: {
+                  '@type': 'SoftwareApplication',
+                  name: 'StreamLyric',
+                  applicationCategory: 'BrowserApplication',
+                  operatingSystem: 'Chrome',
+                  url: 'https://chromewebstore.google.com/detail/streamlyric-youtube-music/faagghkdpemmnbidgnooigolgkmbkkna',
+                  offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' }
+                }
+              },
+              {
+                '@type': 'ListItem',
+                position: 3,
+                item: {
+                  '@type': 'SoftwareApplication',
+                  name: isEn ? 'XShare for iOS' : 'XShare（iOS 应用）',
+                  applicationCategory: 'UtilitiesApplication',
+                  operatingSystem: 'iOS',
+                  url: 'https://apps.apple.com/us/app/id6840067168',
+                  offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' }
+                }
+              },
+              {
+                '@type': 'ListItem',
+                position: 4,
+                item: {
+                  '@type': 'SoftwareApplication',
+                  name: isEn ? 'Bing Wallpaper for Mac' : '必应每日壁纸 for Mac',
+                  applicationCategory: 'DesktopEnhancementApplication',
+                  operatingSystem: 'macOS 14+',
+                  url: 'https://fairzy.github.io/bingwallpaper-for-mac/',
+                  offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' }
+                }
+              }
+            ]
+          })
+        }
       }
 
       // 面包屑：首页 → 栏目 → 文章
@@ -717,6 +796,10 @@ export default defineConfig({
         const sectionFile = markdownPath(`${section}/index`, isEn)
         if (existsSync(join(DOCS_DIR, sectionFile))) {
           crumbs.push({ name: isEn ? sectionName.en : sectionName.zh, item: `${CANONICAL_URL}${pagePath(sectionFile)}` })
+        } else if (section === 'indicators' && !isEn && slug !== 'indicators/institutional-indicators') {
+          crumbs.push({ name: sectionName.zh, item: `${CANONICAL_URL}/indicators/institutional-indicators` })
+        } else if (section === 'ai-products' && !isEn) {
+          crumbs.push({ name: 'AI', item: `${CANONICAL_URL}/ai/` })
         }
       }
       crumbs.push({ name: title, item: canonical })
@@ -798,8 +881,10 @@ export default defineConfig({
   head: [
     // 字体使用 macOS 原生 SF Pro / PingFang SC / SF Mono 栈，零外链延迟。
 
-    // RSS 订阅入口
+    // RSS 订阅与 AI 知识索引入口
     ['link', { rel: 'alternate', type: 'application/rss+xml', title: `${SITE_TITLE} RSS`, href: `${baseNoSlash}/feed.xml` }],
+    ['link', { rel: 'alternate', type: 'text/plain', title: 'llms.txt', href: `${CANONICAL_URL}/llms.txt` }],
+    ['link', { rel: 'alternate', type: 'text/plain', title: 'llms-full.txt', href: `${CANONICAL_URL}/llms-full.txt` }],
 
     // 站点图标
     ['link', { rel: 'icon', type: 'image/x-icon', href: `${baseNoSlash}/favicon.ico` }],

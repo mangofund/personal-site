@@ -14,7 +14,9 @@ function normalizeRoute(path: string): { english: boolean; slug: string } {
   const english = trimmed === '/en' || trimmed.startsWith('/en/')
   const bare = english ? (trimmed === '/en' ? '/' : trimmed.slice('/en'.length)) : trimmed
   if (bare === '/') return { english, slug: '' }
-  return { english, slug: bare.replace(/^\//, '') }
+  const clean = bare.replace(/^\//, '')
+  if (pairs.has(`${clean}/`)) return { english, slug: `${clean}/` }
+  return { english, slug: clean }
 }
 
 function hrefFor(english: boolean): string {

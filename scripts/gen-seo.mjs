@@ -82,12 +82,12 @@ function isEnglishDoc(file) {
   return rel === 'en.md' || rel.startsWith('en/')
 }
 
-// 中英都存在的 slug（首页用空字符串）。给导航语言切换用。
+// 中英都存在的 slug（首页用空字符串，目录首页保留尾斜杠如 "ai/"，与 Cloudflare Pages 规范 URL 一致）。给导航语言切换用。
 function localeSlug(relNoExt) {
   const english = relNoExt === 'en' || relNoExt.startsWith('en/')
   let slug = english ? (relNoExt === 'en' ? 'index' : relNoExt.slice('en/'.length)) : relNoExt
   if (slug === 'index') slug = ''
-  else if (slug.endsWith('/index')) slug = slug.slice(0, -'/index'.length)
+  else if (slug.endsWith('/index')) slug = slug.slice(0, -'/index'.length) + '/'
   return { english, slug }
 }
 
@@ -283,6 +283,15 @@ ${sitemapUrls}
 </urlset>
 `
 
+const parseTags = (raw) => {
+  if (!raw) return []
+  const t = String(raw).trim()
+  if (t.startsWith('[') && t.endsWith(']')) {
+    return t.slice(1, -1).split(',').map((s) => s.trim().replace(/^['"]|['"]$/g, '')).filter(Boolean)
+  }
+  return []
+}
+
 // ---- feed.xml:只收录文章页(带 title+date,非草稿) ----
 const items = []
 for (const file of files) {
@@ -293,13 +302,16 @@ for (const file of files) {
   if (fm.noindex === 'true') continue  // noindex 页面不进 RSS
   const d = new Date(fm.date)
   if (Number.isNaN(d.getTime())) continue
+  const updatedDay = fm.updated ? String(fm.updated).trim().slice(0, 10) : ''
   items.push({
     title: fm.title,
     description: fm.description || '',
     category: fm.category || '',
+    tags: parseTags(fm.tags),
     image: fm.image || (readFileSync(file, 'utf8').match(/!\[[^\]]*\]\(([^)]+)\)/)?.[1] || ''),
     date: d,
     dateStr: fm.date.replace(/-/g, '.'),
+    updatedStr: /^\d{4}-\d{2}-\d{2}$/.test(updatedDay) && updatedDay > fm.date.slice(0, 10) ? updatedDay.replace(/-/g, '.') : '',
     order: articleOrder(fm),
     publishedAt: publishedAtOf(file, fm.date),
     link: CANONICAL_URL + toUrlPath(file),
@@ -494,40 +506,46 @@ const llmsSections = [...llmsByCat.entries()]
   .map(([cat, list]) => `## ${cat}\n\n${list.map((it) => `- [${it.title}](${it.link})：${it.description}（${it.dateStr}）`).join('\n')}`)
   .join('\n\n')
 
-// 中文非定时文章页（工作流指南 + 技能详情页 + AI 产品比价与重置页），避免中文 llms.txt 漏掉核心资产
+// 中文非定时文章页（工作流指南 + 技能详情页 + AI 产品比价与重置页 + 指标/核心专题页），避免中文 llms.txt 漏掉核心资产
 const zhGuideItems = []
 const zhSkillItems = []
 const zhProductItems = []
-const parseTags = (raw) => {
-  if (!raw) return []
-  const t = String(raw).trim()
-  if (t.startsWith('[') && t.endsWith(']')) {
-    return t.slice(1, -1).split(',').map((s) => s.trim().replace(/^['"]|['"]$/g, '')).filter(Boolean)
-  }
-  return []
-}
+const zhIndicatorItems = []
+const zhHubItems = []
+const CORE_HUB_RELS = new Set(['projects/index.md', 'enterprise-mcp/index.md', 'radar/index.md', 'about/index.md'])
 for (const file of files) {
   if (isEnglishDoc(file)) continue
   const rel = relative(DOCS_DIR, file).split(sep).join('/')
   const fm = parseFrontmatter(file)
   if (!fm || !fm.title || !fm.description) continue
   if (fm.draft === 'true' || fm.noindex === 'true') continue
+  const updatedDay = fm.updated ? String(fm.updated).trim().slice(0, 10) : ''
+  const updatedStr = /^\d{4}-\d{2}-\d{2}$/.test(updatedDay) ? updatedDay.replace(/-/g, '.') : ''
   if (rel.startsWith('ai/workflows/') && !fm.date) {
-    zhGuideItems.push({ title: fm.title, description: fm.description, link: CANONICAL_URL + toUrlPath(file), file })
+    zhGuideItems.push({ title: fm.title, description: fm.description, link: CANONICAL_URL + toUrlPath(file), updatedStr, tags: parseTags(fm.tags), file })
   } else if (rel.startsWith('skills/') && rel !== 'skills/index.md') {
-    zhSkillItems.push({ title: fm.title, description: fm.description, link: CANONICAL_URL + toUrlPath(file), file })
+    zhSkillItems.push({ title: fm.title, description: fm.description, link: CANONICAL_URL + toUrlPath(file), updatedStr, file })
   } else if (rel.startsWith('ai-products/')) {
-    zhProductItems.push({ title: fm.title, description: fm.description, link: CANONICAL_URL + toUrlPath(file), file })
+    zhProductItems.push({ title: fm.title, description: fm.description, link: CANONICAL_URL + toUrlPath(file), updatedStr, file })
+  } else if (rel.startsWith('indicators/') && rel !== 'indicators/index.md') {
+    zhIndicatorItems.push({ title: fm.title, description: fm.description, link: CANONICAL_URL + toUrlPath(file), updatedStr, tags: parseTags(fm.tags), file })
+  } else if (CORE_HUB_RELS.has(rel)) {
+    zhHubItems.push({ title: fm.title, description: fm.description, link: CANONICAL_URL + toUrlPath(file), updatedStr, file })
   }
 }
 zhGuideItems.sort((a, b) => a.title.localeCompare(b.title, 'zh-CN'))
 zhSkillItems.sort((a, b) => a.title.localeCompare(b.title, 'zh-CN'))
 zhProductItems.sort((a, b) => a.title.localeCompare(b.title, 'zh-CN'))
+zhIndicatorItems.sort((a, b) => a.title.localeCompare(b.title, 'zh-CN'))
+zhHubItems.sort((a, b) => a.title.localeCompare(b.title, 'zh-CN'))
 const zhGuidesSection = zhGuideItems.length
   ? `\n## 工作流指南\n\n${zhGuideItems.map((it) => `- [${it.title}](${it.link})：${it.description}`).join('\n')}\n`
   : ''
 const zhProductsSection = zhProductItems.length
   ? `\n## AI 产品比价与额度重置\n\n${zhProductItems.map((it) => `- [${it.title}](${it.link})：${it.description}`).join('\n')}\n`
+  : ''
+const zhIndicatorsSection = zhIndicatorItems.length
+  ? `\n## 宏观与市场指标\n\n${zhIndicatorItems.map((it) => `- [${it.title}](${it.link})：${it.description}`).join('\n')}\n`
   : ''
 const zhSkillsSection = zhSkillItems.length
   ? `\n## 技能商店\n\n${zhSkillItems.map((it) => `- [${it.title}](${it.link})：${it.description}`).join('\n')}\n`
@@ -613,9 +631,11 @@ const llms = `# ${SITE_TITLE}
 
 ## 栏目
 
+- [机构与市场指标](${CANONICAL_URL}/indicators/institutional-indicators)：35 个机构投资者核心指标与每日金价参考
 - [AI 产品工具](${CANONICAL_URL}/ai/)：订阅比价、额度重置记录与邀请码共享
 - [投资](${CANONICAL_URL}/investment/)：美股与长期主义
 - [思考](${CANONICAL_URL}/thinking/)：财富、技术与社会
+- [企业 MCP 目录](${CANONICAL_URL}/enterprise-mcp/)：国内可用企业 MCP 服务汇总
 - [技能商店](${CANONICAL_URL}/skills/)：可直接用于 Codex / Claude Code 的 Agent Skills
 - [项目](${CANONICAL_URL}/projects/)：自研产品与朋友的开源项目
 - [工具](${CANONICAL_URL}/unnoticed/)：网友提交的独立作品，确认简介后即公开展示
@@ -624,7 +644,7 @@ const llms = `# ${SITE_TITLE}
 - [关于](${CANONICAL_URL}/about/)
 
 ${llmsSections}
-${zhGuidesSection}${zhProductsSection}${zhSkillsSection}${enLlmsSection}
+${zhGuidesSection}${zhProductsSection}${zhIndicatorsSection}${zhSkillsSection}${enLlmsSection}
 ## 订阅与完整索引
 
 - RSS (中文): ${CANONICAL_URL}/feed.xml
@@ -635,6 +655,14 @@ ${zhGuidesSection}${zhProductsSection}${zhSkillsSection}${enLlmsSection}
 writeFileSync(join(PUBLIC_DIR, 'llms.txt'), llms)
 
 // ---- llms-full.txt:面向 AI 检索与 RAG 的全站结构化摘要（含 H2 提纲与 FAQ 问答）----
+function unquoteYaml(raw) {
+  const s = raw.trim()
+  if ((s.startsWith('"') && s.endsWith('"')) || (s.startsWith("'") && s.endsWith("'"))) {
+    return s.slice(1, -1).replace(/''/g, "'").replace(/\\"/g, '"')
+  }
+  return s
+}
+
 function extractOutlineAndFaq(filePath) {
   let raw = ''
   try { raw = readFileSync(filePath, 'utf8') } catch { return { headings: [], faqs: [] } }
@@ -647,19 +675,32 @@ function extractOutlineAndFaq(filePath) {
   const cleanBody = body.replace(/```[\s\S]*?```/g, '')
   const headings = [...cleanBody.matchAll(/^##\s+(.+)$/gm)].map((m) => m[1].trim()).slice(0, 8)
   const faqs = []
-  const faqMatch = fmPart.match(/^faq:\s*\n([\s\S]*?)(?=^[A-Za-z_]+:|\Z)/m)
+  // 注意：JS 正则没有 \Z（\Z 会匹配字面量 Z），必须用 (?![\s\S]) 匹配 frontmatter 末尾
+  const faqMatch = fmPart.match(/^faq:\s*\n([\s\S]*?)(?=^[A-Za-z_]+:|(?![\s\S]))/m)
   if (faqMatch) {
     const lines = faqMatch[1].split('\n')
     let curQ = null
+    let curA = null
+    const flush = () => {
+      if (curQ && curA) faqs.push({ q: curQ, a: curA })
+      curQ = null
+      curA = null
+    }
     for (const line of lines) {
       const qm = line.match(/^\s*-\s*q:\s*(.+)$/)
       const am = line.match(/^\s*a:\s*(.+)$/)
-      if (qm) curQ = qm[1].trim().replace(/^['"]|['"]$/g, '')
-      else if (am && curQ) {
-        faqs.push({ q: curQ, a: am[1].trim().replace(/^['"]|['"]$/g, '') })
-        curQ = null
+      if (qm) {
+        flush()
+        curQ = unquoteYaml(qm[1])
+      } else if (am && curQ) {
+        curA = unquoteYaml(am[1])
+      } else if (curA && /^\s{6,}\S/.test(line)) {
+        curA += ' ' + unquoteYaml(line)
+      } else if (curQ && !curA && /^\s{6,}\S/.test(line)) {
+        curQ += ' ' + unquoteYaml(line)
       }
     }
+    flush()
   }
   return { headings, faqs }
 }
@@ -670,7 +711,9 @@ function formatFullEntry(it, filePath) {
     `### ${it.title}`,
     `- URL: ${it.link}`,
     ...(it.dateStr ? [`- Date: ${it.dateStr}`] : []),
+    ...(it.updatedStr ? [`- Updated: ${it.updatedStr}`] : []),
     ...(it.category ? [`- Category: ${it.category}`] : []),
+    ...(Array.isArray(it.tags) && it.tags.length ? [`- Tags: ${it.tags.join(', ')}`] : []),
     `- Summary: ${it.description}`
   ]
   if (headings.length) lines.push(`- Sections: ${headings.join(' / ')}`)
@@ -682,6 +725,7 @@ function formatFullEntry(it, filePath) {
 }
 
 const zhFileByLink = new Map(files.filter((f) => !isEnglishDoc(f)).map((f) => [CANONICAL_URL + toUrlPath(f), f]))
+const enHubPages = enPageItems.filter((it) => !it.link.includes('/ai/workflows/'))
 const llmsFullParts = [
   `# ${SITE_TITLE} — Full Knowledge Digest`,
   '',
@@ -691,6 +735,14 @@ const llmsFullParts = [
   `- Author: pro (PRO的茶里芒果 / Pro's MangoFund)`,
   `- GitHub: https://github.com/mangofund`,
   `- X: https://x.com/PRO_AI_99T`,
+  '',
+  '## 核心专题与项目（Hubs & Products）',
+  '',
+  ...zhHubItems.map((it) => formatFullEntry(it, it.file)),
+  '',
+  '## 宏观与市场指标',
+  '',
+  ...zhIndicatorItems.map((it) => formatFullEntry(it, it.file)),
   '',
   '## 中文原创文章',
   '',
@@ -714,7 +766,8 @@ const llmsFullParts = [
   '',
   '## English Workflow Guides',
   '',
-  ...enWorkflowItems.map((it) => formatFullEntry(it, it.file))
+  ...enWorkflowItems.map((it) => formatFullEntry(it, it.file)),
+  ...(enHubPages.length ? ['', '## English Hubs & Projects', '', ...enHubPages.map((it) => formatFullEntry(it, it.file))] : [])
 ]
 writeFileSync(join(PUBLIC_DIR, 'llms-full.txt'), llmsFullParts.join('\n') + '\n')
 

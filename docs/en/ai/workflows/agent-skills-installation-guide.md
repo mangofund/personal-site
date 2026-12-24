@@ -1,9 +1,16 @@
 ---
-title: "How to Install Claude Skills: SKILL.md Setup Guide for Claude Code, Codex & More"
+title: "How to Install Claude Skills: SKILL.md Guide for Codex"
 date: 2026-10-19
 description: "How to install Claude Skills step by step: where to put SKILL.md, how to verify Claude Code discovers it, and fixes for common install problems — also works for Codex and other agents."
 keywords: Agent Skills installation, SKILL.md, Codex Skills, Claude Code Skills, AI agent workflows
 aside: false
+faq:
+  - q: Should I copy SKILL.md alone or download the complete skill ZIP?
+    a: If the skill includes references/, scripts/, or assets/, download the complete ZIP and preserve its directory structure. Copying only SKILL.md can break relative links to templates or scripts.
+  - q: Why did an installed skill fail to activate automatically in Claude Code or Codex?
+    a: Common causes are placing the folder outside the directory your tool scans, a vague description in frontmatter that does not specify when to trigger, or a prompt that does not match its trigger conditions.
+  - q: How can I keep token and context costs low when using Agent Skills?
+    a: Keep trigger rules, core workflow, and acceptance criteria in SKILL.md, move long reference docs into references/ to load only when needed, and delegate deterministic checks to bundled scripts.
 ---
 
 # How to Install Claude Skills: SKILL.md Setup Guide for Claude Code, Codex & More

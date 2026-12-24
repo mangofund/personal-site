@@ -1,13 +1,20 @@
 ---
 image: /images/2026-12-18-elad-gil-ai-10x-2027-cover-scrapbook.jpg
-title: Elad Gil：2027年AI加速十倍
+title: Elad Gil：2027年AI加速十倍（长文完整译文）
 date: 2026.12.18
 updated: 2026-12-23
 category: AI
 tags: [Elad Gil, AI预测, 智能体, RSI, 2027]
-description: Elad Gil 12月17日发长文预测2027年AI加速十倍：能力指数增长、传播和部署线性增长，世界分成99%、1%和0.0001%三层，智能体群与弱RSI是主线。
+description: 译自 Elad Gil(@eladgil) X 长文《AI 10X acceleration in 2027》：2027 年 AI 能力指数增长，传播与部署线性增长，世界分成 99%、1% 和 0.0001% 三层，智能体群与弱 RSI 是主线。
 draft: false
-keywords: Elad Gil, AI加速, 2027, 智能体群, RSI, 指数型公司, AI预测
+keywords: Elad Gil, AI 10X acceleration in 2027, 2133665154470683001, AI加速, 2027, 智能体群, RSI, 指数型公司, AI预测
+faq:
+  - q: Elad Gil 在《AI 10X acceleration in 2027》中说的“两道鸿沟”是什么？
+    a: 第一道是理解鸿沟：AI 能力按指数复利增长，但传播是线性的，实验室领先湾区其他 AI 公司约 6 个月、领先世界其他地方一年以上；第二道是部署鸿沟，实际落地比传播更慢。
+  - q: 文中把 AI 时代的参与者分成的 99%、1% 和 0.0001% 分别指谁？
+    a: 99% 是普通聊天机器人用户（如用 ChatGPT、Claude）；1% 是全面 AI 原生、大量运行智能体群的公司与个人；0.0001% 是前沿实验室内部真正触摸到下一代能力的人。
+  - q: 为什么 Elad Gil 认为“给线性公司付指数价格会出坏事”？
+    a: 只有增速由技术跃迁驱动的指数型公司才配得上指数级估值；当只是疫情或短期需求拉高的线性公司拿到指数估值时，增长回落就会引发估值双杀。
 ---
 
 # Elad Gil：2027年AI加速十倍

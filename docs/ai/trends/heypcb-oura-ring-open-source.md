@@ -6,7 +6,14 @@ category: AI
 tags: [HeyPCB, Oura Ring, 智能戒指, 开源硬件, Aura]
 description: HeyPCB照着Oura Ring 4重构了一枚智能戒指Aura，连同无线充电盒一起从电子元件到机械装配全部开源。买戒指通常只能选尺寸和颜色，这次处理器、传感器、电池都能自己选，设计可以直接在浏览器里fork、编辑。
 draft: false
-keywords: HeyPCB, Oura Ring, 智能戒指, 开源硬件, Aura, PCB, 柔性电路板
+keywords: HeyPCB, Oura Ring, Design Your Own Oura Ring, heypcbai, 2134759771001761927, 智能戒指, 开源硬件, Aura, PCB, 柔性电路板
+faq:
+  - q: HeyPCB 开源的智能戒指 Aura 包含哪些硬件文件？
+    a: 包含完整的原理图、可编辑柔性 PCB（nRF54L15 主控、ADPD4101 光学传感、BMA530 加速度计、TMP117 温度传感器）、3D 机械装配 CAD，以及带 STM32 与无线充电发射线圈的充电盒设计。
+  - q: 普通用户或开发者怎么修改并定制这枚开源戒指？
+    a: 直接访问 heypcb.ai/ring 在浏览器内 fork 和编辑设计，查看元件走线与外壳余量，并可通过 Inky 1.0 改出静音振动闹钟、手势控制器或更大电池版本。
+  - q: 它是 Oura 官方发布的吗？
+    a: 不是。这是 HeyPCB（@heypcbai）受 Oura Ring 4 启发在自家工具里重构并完全开源的硬件项目 Aura，方便开发者自由定制。
 ---
 
 # HeyPCB把Oura戒指开源了，处理器传感器都能自己选

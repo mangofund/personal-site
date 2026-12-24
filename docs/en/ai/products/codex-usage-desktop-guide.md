@@ -8,6 +8,13 @@ category: AI
 tags: [AI, Codex, tools, open source]
 draft: false
 image: /images/codex-usage/cover.jpg
+faq:
+  - q: Does Codex Usage Desktop require an API key or upload my logs?
+    a: No. It reads the local Codex JSONL session logs already stored on your computer and turns them into a local dashboard without an API key, account, or log uploads.
+  - q: What quotas and metrics does Codex Usage Desktop track?
+    a: It tracks live 5-hour quota, weekly or monthly quota with reset countdowns, total tokens, uncached vs cached input, output tokens, cache hit rate, and estimated cost by project, model, day, or session.
+  - q: Which operating systems are supported, including Windows WSL?
+    a: Native macOS and Windows apps are supported. On Windows 10/11 x64, it prefers native sessions in %USERPROFILE%\.codex and falls back to the default WSL distribution without merging the two.
 ---
 
 # Codex Usage Desktop Guide: See Where Your Codex Tokens and Quota Go

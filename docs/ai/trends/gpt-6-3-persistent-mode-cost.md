@@ -7,6 +7,13 @@ tags: [OpenAI, GPT-6.3, 持续推理, AI Agent, API定价]
 description: OpenAI 在 2026 年 12 月 11 日把 GPT-6.3 Astra 的订阅额度翻了三倍，还让持续推理模式在 API 里最长跑满 24 小时；但独立评测中持续推理的单任务成本是 Max 模式的 3.02 倍，得分反而低了 1.07 分。持续推理值不值这个价，要看任务能不能给它有效反馈，而不是看它跑了多久。
 draft: false
 keywords: GPT-6.3 Astra, OpenAI, Persistent Mode, 持续推理, Artificial Analysis, API价格, Codex, AI Agent
+faq:
+  - q: GPT-6.3 Astra 的 Persistent Mode（持续推理模式）在独立评测里划算吗？
+    a: 在 Artificial Analysis Intelligence Index v5.0.2 中，Max 模式得分 64.03、单任务成本约 6.13 美元；开启持续推理后单任务成本升至 18.53 美元（3.02 倍），综合得分反而为 62.96（低 1.07 分）。
+  - q: 为什么持续推理在 OpenAI 内部评测赢了 Max，在综合评测却输了？
+    a: 数学开放题和 KernelGen 每次尝试都能获得明确的对错反馈，持续探索能不断纠错；缺乏客观反馈的普通任务跑再久也很难产生有效新信息，只会成倍增加算力账单。
+  - q: 本次 GPT-6.3 Astra 的订阅额度具体有哪些调整？
+    a: ChatGPT Plus、Pro 与 Business 用户的使用额度相比 GPT-6.2 Astra 提高了 3 倍；同时 Codex 与 Responses API（单次请求最长 24 小时）新增持续推理模式。
 ---
 
 # GPT-6.3额度翻了三倍，持续推理跑一天的账却贵了三倍
