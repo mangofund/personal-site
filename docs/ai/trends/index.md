@@ -10,6 +10,7 @@ updated: 2026-12-03
 
 ## 文章列表
 
+- [字节阿里腾讯承诺购买200多万颗英特尔芯片](/ai/trends/intel-crescent-island-china-commitments) · 2026.12.24
 - [Lenny访谈Suno产品官：AI不必只选一个窄人群](/ai/trends/lenny-suno-jack-brody) · 2026.12.24
 - [Sky Zhang：AI产品半年100万真用户，靠Agent选你](/ai/trends/sky-zhang-1m-users-agent) · 2026.12.24
 - [Valag：中国人已经赢了](/ai/trends/va1ag-chinese-already-won) · 2026.12.23

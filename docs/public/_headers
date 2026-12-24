@@ -575,6 +575,12 @@
 /ai/trends/
   Cache-Control: public, max-age=0, must-revalidate
 
+/ai/trends/intel-crescent-island-china-commitments
+  Cache-Control: public, max-age=0, must-revalidate
+
+/ai/trends/intel-crescent-island-china-commitments/
+  Cache-Control: public, max-age=0, must-revalidate
+
 /ai/trends/iphone-duo-screen-crack
   Cache-Control: public, max-age=0, must-revalidate
 
