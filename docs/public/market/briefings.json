@@ -1,9 +1,24 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-23T15:59:43.027073Z",
+  "generatedAt": "2026-12-23T23:59:44.739593Z",
   "source": "mei-ri-tui-song",
   "count": 200,
   "items": [
+    {
+      "key": "wechat||2026-12-24",
+      "id": 361,
+      "category": "wechat",
+      "slot": "",
+      "pushDate": "2026-12-24",
+      "title": "公众号数据 12月24日",
+      "summary": "需扫码登录，今日数据未出",
+      "body": "公众号数据 12月24日\n\n今天是2026年12月24日。打开 mp.weixin.qq.com 后停在扫码登录页，未复用到「PRO的茶里芒果」已登录会话，需扫码登录。本期昨日、近7天与最近5篇群发文数据均无法读取，未编造数字、未用旧数顶替。请在本卡片二维码上用微信扫码并选择「PRO的茶里芒果」账号登录，确认后将自动拉取数据。",
+      "metrics": null,
+      "status": "blocked",
+      "statusNote": "需扫码登录",
+      "fetchedAt": "2026-12-23T23:56:16.923Z",
+      "isPinned": false
+    },
     {
       "key": "alerts|SPCX|2026-12-23",
       "id": 360,
@@ -7230,21 +7245,6 @@
       "status": "blocked",
       "statusNote": "需扫码登录",
       "fetchedAt": "2026-11-27T23:56:25.249Z",
-      "isPinned": false
-    },
-    {
-      "key": "alerts|MU|2026-11-28",
-      "id": 162,
-      "category": "alerts",
-      "slot": "MU",
-      "pushDate": "2026-11-28",
-      "title": "异动提醒 · 美光（MU）",
-      "summary": "MU +6.32%",
-      "body": "美光（MU）今天涨了 6.32%，报 639.25 美元，前收 601.25 美元。\n\n这波不是美光自己的消息。整个芯片板块都在反弹，亚洲存储股隔夜先涨，SK 海力士涨 5.4%、三星涨 4.6%。\n\n美光过去一个月跌了将近 40%，今天这一下更像是超跌后的回补。\n\n提醒一句：TrendForce 今天也发了报告，DRAM 涨价可能到 2028 年就见顶。反弹归反弹，远期的供需没那么乐观。",
-      "metrics": null,
-      "status": "ok",
-      "statusNote": null,
-      "fetchedAt": "2026-11-27T16:40:08.285Z",
       "isPinned": false
     }
   ]
