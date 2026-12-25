@@ -1784,6 +1784,12 @@
 /projects/
   Cache-Control: public, max-age=0, must-revalidate
 
+/radar/agent-reach
+  Cache-Control: public, max-age=0, must-revalidate
+
+/radar/agent-reach/
+  Cache-Control: public, max-age=0, must-revalidate
+
 /radar
   Cache-Control: public, max-age=0, must-revalidate
 

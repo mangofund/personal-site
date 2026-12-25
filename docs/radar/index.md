@@ -7,4 +7,6 @@ pageClass: radar-page
 updated: '2026-12-01'
 ---
 
+<p class="meta-line">雷达分类 · 需求雷达 / <a href="/radar/agent-reach">Agent Reach</a></p>
+
 <RadarBoard />
