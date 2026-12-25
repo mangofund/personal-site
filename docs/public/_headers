@@ -329,6 +329,12 @@
 /ai/trends/altman-federal-ai-regulator/
   Cache-Control: public, max-age=0, must-revalidate
 
+/ai/trends/anthropic-851t-books
+  Cache-Control: public, max-age=0, must-revalidate
+
+/ai/trends/anthropic-851t-books/
+  Cache-Control: public, max-age=0, must-revalidate
+
 /ai/trends/anthropic-amd-cuda-moat
   Cache-Control: public, max-age=0, must-revalidate
 
