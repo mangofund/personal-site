@@ -10,6 +10,7 @@ updated: 2026-12-03
 
 ## 文章列表
 
+- [美国不是没钱采稀土，是采一座山要先杀死一座山](/ai/trends/nuradu-rare-earth) · 2026.12.25
 - [Google官方：2026年最实用的70条技巧和提示词](/ai/trends/google-70-tips-2026) · 2026.12.24
 - [奥特曼要求政府给AI智力设上限，人类要留控制权](/ai/trends/altman-federal-ai-regulator) · 2026.12.24
 - [字节阿里腾讯承诺购买200多万颗英特尔芯片](/ai/trends/intel-crescent-island-china-commitments) · 2026.12.24
