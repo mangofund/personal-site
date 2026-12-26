@@ -2737,16 +2737,16 @@ export const GOLD_SERIES: GoldSeriesPoint[] = [
     "date": "2026-12-25",
     "slot": "close",
     "domestic": {
-      "price": 780.0,
-      "chgPct": -0.7
+      "price": 780.85,
+      "chgPct": -0.59
     },
     "au9999": {
-      "price": 781.71,
-      "chgPct": -0.48
+      "price": 782.02,
+      "chgPct": -0.45
     },
     "intl": {
-      "price": 3637,
-      "chgPct": 0.31
+      "price": 3636.76,
+      "chgPct": 0.35
     },
     "yields": {
       "m3": {
@@ -2783,12 +2783,12 @@ export const GOLD_SERIES: GoldSeriesPoint[] = [
     },
     "crypto": {
       "btc": {
-        "price": 49464,
-        "chg24Pct": 3.51
+        "price": 48916,
+        "chg24Pct": -1.7
       },
       "eth": {
-        "price": 1567,
-        "chg24Pct": 1.21
+        "price": 1558,
+        "chg24Pct": -1.1
       }
     },
     "sentiment": {
@@ -2802,7 +2802,7 @@ export const GOLD_SERIES: GoldSeriesPoint[] = [
       },
       "sp500": {
         "fwdPE": 16.9,
-        "fwdEPS": 425.8
+        "fwdEPS": 425.83
       }
     }
   }
