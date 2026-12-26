@@ -53,20 +53,24 @@ onUnmounted(() => { if (hcStop) hcStop() })
 <!-- LATEST-START:以下由 scripts/gen-seo.mjs 构建时自动生成,勿手工改 -->
     <div class="home-head">
       <h1>最新文章</h1>
-      <nav class="home-topics" aria-label="文章栏目"><a class="home-topic" href="/archive?category=AI">AI<span>120</span></a><a class="home-topic" href="/indicators/institutional-indicators">指标<span>2</span></a><a class="home-topic" href="/investment/">投资<span>43</span></a><a class="home-topic" href="/thinking/">思考<span>9</span></a><a class="home-topic is-all" href="/archive">全部 174 篇 →</a></nav>
+      <nav class="home-topics" aria-label="文章栏目"><a class="home-topic" href="/archive?category=AI">AI<span>121</span></a><a class="home-topic" href="/indicators/institutional-indicators">指标<span>2</span></a><a class="home-topic" href="/investment/">投资<span>43</span></a><a class="home-topic" href="/thinking/">思考<span>9</span></a><a class="home-topic is-all" href="/archive">全部 175 篇 →</a></nav>
     </div>
     <div class="article-list latest-grid">
     <div class="home-carousel" data-carousel>
       <div class="hc-stage">
-        <a class="hc-slide is-active" href="/ai/trends/anthropic-851t-books"><img class="hc-img" src="/images/2026-12-25-anthropic-851t-books-cover-scrapbook.jpg" alt="Anthropic从亚洲买走了851吨纸质书，汲取精华后全部销毁" loading="eager" fetchpriority="high" decoding="async" /></a>
+        <a class="hc-slide is-active" href="/ai/trends/google-10-prompts"><img class="hc-img" src="/images/2026-12-26-google-10-prompts-cover-scrapbook.jpg" alt="Google70条里挑10条，普通人今天就能抄的提示词" loading="eager" fetchpriority="high" decoding="async" /></a>
+        <a class="hc-slide" href="/ai/trends/anthropic-851t-books"><img class="hc-img" src="/images/2026-12-25-anthropic-851t-books-cover-scrapbook.jpg" alt="Anthropic从亚洲买走了851吨纸质书，汲取精华后全部销毁" loading="lazy" decoding="async" /></a>
         <a class="hc-slide" href="/ai/trends/nuradu-rare-earth"><img class="hc-img" src="/images/2026-12-25-nuradu-rare-earth-cover-shitu.jpg" alt="美国不是没钱采稀土，是采一座山要先杀死一座山" loading="lazy" decoding="async" /></a>
-        <a class="hc-slide" href="/ai/trends/google-70-tips-2026"><img class="hc-img" src="/images/2026-12-24-google-70-tips-2026-cover-scrapbook.jpg" alt="Google官方：2026年最实用的70条技巧和提示词" loading="lazy" decoding="async" /></a>
         <button class="hc-arrow hc-prev" type="button" aria-label="上一篇">‹</button>
         <button class="hc-arrow hc-next" type="button" aria-label="下一篇">›</button>
         <div class="hc-dots"><button class="hc-dot is-active" type="button" aria-label="第 1 篇"></button><button class="hc-dot" type="button" aria-label="第 2 篇"></button><button class="hc-dot" type="button" aria-label="第 3 篇"></button></div>
       </div>
       <div class="hc-panels">
-        <a class="hc-panel is-active" href="/ai/trends/anthropic-851t-books">
+        <a class="hc-panel is-active" href="/ai/trends/google-10-prompts">
+          <span class="article-card-meta"><span class="article-card-cat">AI</span><time datetime="2026-12-26">2026.12.26</time></span>
+          <strong>Google70条里挑10条，普通人今天就能抄的提示词</strong><small>从 Google 官方 70 条技巧里挑出 10 条普通人今天就能抄的提示词：找忘了的订阅、改简历、备考出题、预算内送礼、剩菜菜谱、便宜机票、追踪机票价格、行程比较、开口改照片、查诈骗短信，提示词保留英文原文，复制就能用。</small>
+        </a>
+        <a class="hc-panel" href="/ai/trends/anthropic-851t-books">
           <span class="article-card-meta"><span class="article-card-cat">AI</span><time datetime="2026-12-25">2026.12.25</time></span>
           <strong>Anthropic从亚洲买走了851吨纸质书，汲取精华后全部销毁</strong><small>Anthropic 一边支持美国限制中国获取先进 AI 技术，一边通过亚洲供应链买走约 851 吨纸质书，切书脊扫描后丢弃原书。合法购买训练已被法院认定构成合理使用，真正的问题是知识定价：一本书卖几十元，转化成模型能力后价值由谁定义。</small>
         </a>
@@ -74,19 +78,15 @@ onUnmounted(() => { if (hcStop) hcStop() })
           <span class="article-card-meta"><span class="article-card-cat">AI</span><time datetime="2026-12-25">2026.12.25</time></span>
           <strong>美国不是没钱采稀土，是采一座山要先杀死一座山</strong><small>稀土一点都不稀有，美国、澳大利亚、越南地下都有。真正卡住全世界的是开采方式：一座山先剃光，再灌强酸把整座山溶掉，1 吨稀土换来 1,000 到 2,000 吨毒性废料。中国能占住 80% 到 90% 的精炼和中重稀土市场，靠的不是外星技术，是几十年把最脏最毒的活全扛了下来。</small>
         </a>
-        <a class="hc-panel" href="/ai/trends/google-70-tips-2026">
-          <span class="article-card-meta"><span class="article-card-cat">AI</span><time datetime="2026-12-24">2026.12.24</time></span>
-          <strong>Google官方：2026年最实用的70条技巧和提示词</strong><small>Google 把 2026 年分享过的技巧全收进一篇，一共 70 条，覆盖 Gemini、搜索 AI 模式、Ask Maps、Chrome 里的 Gemini 等产品。从做简历、订机票、理研究，到改照片、防诈骗，都给了具体做法，带提示词的条目保留英文原文，可以直接复制去用。</small>
-        </a>
       </div>
     </div>
+      <a class="article-card" href="/ai/trends/google-70-tips-2026">
+        <img class="article-card-thumb" src="/images/2026-12-24-google-70-tips-2026-cover-scrapbook.jpg" alt="Google官方：2026年最实用的70条技巧和提示词" loading="lazy" decoding="async" />
+        <div class="article-card-body"><span class="article-card-meta"><span class="article-card-cat">AI</span><time datetime="2026-12-24">2026.12.24</time></span><strong>Google官方：2026年最实用的70条技巧和提示词</strong></div>
+      </a>
       <a class="article-card" href="/ai/trends/altman-federal-ai-regulator">
         <img class="article-card-thumb" src="/images/2026-12-24-altman-federal-ai-regulator-cover-scrapbook.jpg" alt="奥特曼要求政府给AI智力设上限，人类要留控制权" loading="lazy" decoding="async" />
         <div class="article-card-body"><span class="article-card-meta"><span class="article-card-cat">AI</span><time datetime="2026-12-24">2026.12.24</time></span><strong>奥特曼要求政府给AI智力设上限，人类要留控制权</strong></div>
-      </a>
-      <a class="article-card" href="/ai/trends/intel-crescent-island-china-commitments">
-        <img class="article-card-thumb" src="/images/intel-crescent-island-china-commitments/cover.jpg" alt="字节阿里腾讯承诺购买200多万颗英特尔芯片" loading="lazy" decoding="async" />
-        <div class="article-card-body"><span class="article-card-meta"><span class="article-card-cat">AI</span><time datetime="2026-12-24">2026.12.24</time></span><strong>字节阿里腾讯承诺购买200多万颗英特尔芯片</strong></div>
       </a>
       <a class="article-card" href="/ai/trends/claude-search-surge">
         <img class="article-card-thumb" src="/images/claude-search-surge/fig01_gt_compare.png" alt="Claude 搜索热度是 OpenAI 的 13 倍？开发者为什么都在用 Claude" loading="lazy" decoding="async" />
@@ -98,12 +98,12 @@ onUnmounted(() => { if (hcStop) hcStop() })
       </a>
     </div>
     <ul class="latest-rows">
+      <li><a href="/ai/trends/intel-crescent-island-china-commitments"><span class="latest-row-head"><span class="latest-row-title">字节阿里腾讯承诺购买200多万颗英特尔芯片</span><span class="latest-row-date">· <time datetime="2026-12-24">2026.12.24</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/intel-crescent-island-china-commitments/cover.jpg" alt="字节阿里腾讯承诺购买200多万颗英特尔芯片" loading="lazy" decoding="async" /><span class="latest-row-desc">路透社援引知情人士称，字节、阿里、腾讯承诺采购超200万颗英特尔Crescent Island，潜在价值160亿至220亿美元。但承诺不等于订单：芯片2027年第二季度才量产，年供应目标最高100万颗，出口管制也是变量。</span></span></a></li>
       <li><a href="/ai/trends/lenny-suno-jack-brody"><span class="latest-row-head"><span class="latest-row-title">Lenny访谈Suno产品官：AI不必只选一个窄人群</span><span class="latest-row-date">· <time datetime="2026-12-24">2026.12.24</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/2026-12-24-lenny-suno-jack-brody-cover-scrapbook.jpg" alt="Lenny访谈Suno产品官：AI不必只选一个窄人群" loading="lazy" decoding="async" /><span class="latest-row-desc">Suno 是史上增长最快的消费级公司之一，首席产品官 Jack Brody 说，AI 产品不必再只选一个窄人群。同一个模型同时服务从没做过音乐的新手和格莱美制作人，两端还会互相强化。他还讲了与华纳等唱片公司重训模型、向版权方分成，每次生成给两个版本攒偏好数据。以及工程师产出放大之后，为什么每名工程师反而需要配更多产品经理。</span></span></a></li>
       <li><a href="/ai/trends/sky-zhang-1m-users-agent"><span class="latest-row-head"><span class="latest-row-title">Sky Zhang：AI产品半年100万真用户，靠Agent选你</span><span class="latest-row-date">· <time datetime="2026-12-24">2026.12.24</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/2026-12-24-sky-zhang-1m-users-agent-cover-shitu.jpg" alt="Sky Zhang：AI产品半年100万真用户，靠Agent选你" loading="lazy" decoding="async" /><span class="latest-row-desc">TinyFish 6月10日上线核心产品，半年用户过100万，涨了约30倍。注册用户里真正在用的超过70%，多数人是经 agent 找上门的。人没在信息流里刷到它，是 agent 干活干到一半把它选了出来。文末附一张8个维度的自查清单，可以拿去给自己的产品打分。</span></span></a></li>
       <li><a href="/ai/trends/va1ag-chinese-already-won"><span class="latest-row-head"><span class="latest-row-title">Valag：中国人已经赢了</span><span class="latest-row-date">· <time datetime="2026-12-23">2026.12.23</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/2026-12-23-va1ag-chinese-already-won-cover-scrapbook.jpg" alt="Valag：中国人已经赢了" loading="lazy" decoding="async" /><span class="latest-row-desc">作者时隔七年重访中国，认为中国已经赢了，未来几个世纪难有国家能与之竞争。他从历史、差距、新机会、未来已成日常、美国梦消退和西方吃老本谈起，又谈信息不对称、赢的代价、中国制造、中国最大的对手是自己，以及中国正被模仿，最后落在乐观的复利和皇帝的信上，劝西方人亲自来看看，别重蹈覆辙。</span></span></a></li>
       <li><a href="/ai/trends/heypcb-oura-ring-open-source"><span class="latest-row-head"><span class="latest-row-title">HeyPCB把Oura戒指开源了，处理器传感器都能自己选</span><span class="latest-row-date">· <time datetime="2026-12-22">2026.12.22</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/heypcb-oura-ring-open-source/cover.jpg" alt="HeyPCB把Oura戒指开源了，处理器传感器都能自己选" loading="lazy" decoding="async" /><span class="latest-row-desc">HeyPCB照着Oura Ring 4重构了一枚智能戒指Aura，连同无线充电盒一起从电子元件到机械装配全部开源。买戒指通常只能选尺寸和颜色，这次处理器、传感器、电池都能自己选，设计可以直接在浏览器里fork、编辑。</span></span></a></li>
       <li><a href="/ai/trends/jacob-eiting-stop-selling-software"><span class="latest-row-head"><span class="latest-row-title">Jacob Eiting：别再卖软件了，2027年规则全变了</span><span class="latest-row-date">· <time datetime="2026-12-22">2026.12.22</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/2026-12-22-jacob-eiting-stop-selling-software-cover-scrapbook.jpg" alt="Jacob Eiting：别再卖软件了，2027年规则全变了" loading="lazy" decoding="async" /><span class="latest-row-desc">RevenueCat CEO Jacob Eiting说，写代码的价格跌掉几个数量级后，软件本身不再带来定价权，纯软件的利润将趋近于零。他用RevenueCat的数据讲供给暴涨、每个应用分到的钱被摊薄，再借Helmer的《7 Powers》列出网络、品牌、锁定等还能守住利润的来源，最后劝大家别再卖软件。</span></span></a></li>
-      <li><a href="/ai/trends/codard-ai-renaissance-make-money"><span class="latest-row-head"><span class="latest-row-title">我们正处在AI文艺复兴中间，普通人怎么从中赚钱</span><span class="latest-row-date">· <time datetime="2026-12-22">2026.12.22</time></span></span><span class="latest-row-body"><img class="latest-row-thumb" src="/images/2026-12-22-codard-ai-renaissance-cover-scrapbook.jpg" alt="我们正处在AI文艺复兴中间，普通人怎么从中赚钱" loading="lazy" decoding="async" /><span class="latest-row-desc">Codard把AI比作古腾堡的印刷机：发财的不是发明机器的人，而是用它做出人们想要的东西的人。作者给出七条没有粉丝也能做的赚钱路径，从给本地商家做AI前台、召回老客户，到给小团队做AI部署培训，每条带例子、起步步骤和可复制提示词。</span></span></a></li>
     </ul>
     <!-- LATEST-END -->
   </section>
