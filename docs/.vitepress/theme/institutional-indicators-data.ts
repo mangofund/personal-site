@@ -1,7 +1,7 @@
 // 机构指标：35 个指标（S 级 21、A 级 14；核实于 2026-12-01，按机构指标空间 2026-12-02 精简结果同步；2026-12-03 新增聪明钱 4 项，与空间一致）
 // 数据来源：~/workspace/research_notes/institutional-indicators-buy-sell-20261201-0954/report.md
 // 逐项照搬报告；报告未给当前读数的项 reading 为 null，不编数。
-// 读数随每日 08:30 机构指标简报更新，最新刷新 2026-12-25，非实时。
+// 读数随每日 08:30 机构指标简报更新，最新刷新 2026-12-26，非实时。
 // 本文件只作静态数据，不联网。
 
 export type IndicatorGroupCode =
@@ -71,8 +71,8 @@ export const SNAPSHOT_READINGS: SnapshotReading[] = [
   { label: '美元指数', value: '约 106.06', note: '12月24日' }
 ]
 
-// 今日简报（2026-12-25 快照值，与机构指标空间一致）
-export const BRIEFING_DATE = '2026-12-25'
+// 今日简报（2026-12-26 快照值，与机构指标空间一致）
+export const BRIEFING_DATE = '2026-12-26'
 export const BRIEFING_SIGNALS: string[] = [
   'VIX 14.82（12月24日收盘，-5.5%），VIX/VIX3M 0.79 升水未倒挂。',
   '高收益利差 3.55%（12月23日），收窄 3bp，仍在 3–5% 正常区间。',
@@ -82,7 +82,7 @@ export const BRIEFING_SIGNALS: string[] = [
 ]
 export const BRIEFING_TRIGGER =
   '标普 12月24日收 7,430.93，站上 200 日线；VIX 跌破 15、HY 利差收窄 3bp，状态转为风险偏好，期限结构升水未倒挂。'
-export const BRIEFING_COPY = `机构指标简报 · 2026年12月25日
+export const BRIEFING_COPY = `机构指标简报 · 2026年12月26日
 状态：风险偏好
 - VIX 14.82（12月24日收盘，-5.5%），VIX/VIX3M 0.79 升水未倒挂。
 - 高收益利差 3.55%（12月23日），收窄 3bp，仍在 3–5% 正常区间。
