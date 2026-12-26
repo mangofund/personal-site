@@ -815,6 +815,12 @@
 /ai/trends/tencent-ai-native-reorg/
   Cache-Control: public, max-age=0, must-revalidate
 
+/ai/trends/tencent-youtu-lab-closure
+  Cache-Control: public, max-age=0, must-revalidate
+
+/ai/trends/tencent-youtu-lab-closure/
+  Cache-Control: public, max-age=0, must-revalidate
+
 /ai/trends/tesla-cybertruck-winddown
   Cache-Control: public, max-age=0, must-revalidate
 

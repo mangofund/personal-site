@@ -10,6 +10,7 @@ updated: 2026-12-03
 
 ## 文章列表
 
+- [腾讯单季烧掉691亿现金流，优图实验室先被撤牌](/ai/trends/tencent-youtu-lab-closure) · 2026.12.26
 - [Google70条里挑10条，普通人今天就能抄的提示词](/ai/trends/google-10-prompts) · 2026.12.26
 - [Anthropic从亚洲买走了851吨纸质书，汲取精华后全部销毁](/ai/trends/anthropic-851t-books) · 2026.12.25
 - [美国不是没钱采稀土，是采一座山要先杀死一座山](/ai/trends/nuradu-rare-earth) · 2026.12.25
